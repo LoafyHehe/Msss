@@ -1,3 +1,4 @@
+
 name: Unzip and Upload Files
 
 on:
@@ -27,6 +28,58 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y unzip
 
+      - name: Download ms.zip from MediaFire
+        run: |
+          python3 << 'PYTHON'
+          import urllib.request
+          from html.parser import HTMLParser
+          import zipfile
+
+          url = "https://www.mediafire.com/file/4fh9um40ca81vo9/ms.zip/file?dkey=r8vogqb5md3&r=1028"
+
+          class DownloadParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.download_url = None
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "a" and attrs.get("id") == "downloadButton":
+                      self.download_url = attrs.get("href")
+
+          print("Getting MediaFire download link...")
+
+          request = urllib.request.Request(
+              url,
+              headers={"User-Agent": "Mozilla/5.0"}
+          )
+
+          with urllib.request.urlopen(request) as response:
+              html = response.read().decode("utf-8", errors="replace")
+
+          parser = DownloadParser()
+          parser.feed(html)
+
+          if not parser.download_url:
+              raise Exception("Could not find the MediaFire download link.")
+
+          print("Downloading ms.zip...")
+
+          request = urllib.request.Request(
+              parser.download_url,
+              headers={"User-Agent": "Mozilla/5.0"}
+          )
+
+          with urllib.request.urlopen(request) as response:
+              with open("ms.zip", "wb") as file:
+                  file.write(response.read())
+
+          if not zipfile.is_zipfile("ms.zip"):
+              raise Exception("Downloaded file is not a valid ZIP archive.")
+
+          print("ms.zip downloaded successfully!")
+          PYTHON
+
       - name: Extract ZIP
         run: |
           mkdir -p extracted
@@ -38,14 +91,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Upload Extracted Files in Batches
+      - name: Upload Extracted Files in 20MB Batches
         run: |
           python3 << 'PYTHON'
           import os
           import subprocess
 
           folder = "extracted"
-          max_size = 50 * 1024 * 1024  # 50 MB per batch
+          max_size = 20 * 1024 * 1024
 
           files = []
 
