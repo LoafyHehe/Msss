@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-  <item android:icon="@0x7f080156" android:id="@0x7f0a02dd" android:title="@0x7f130277">
-  </item>
-  <item android:icon="@0x7f080152" android:id="@0x7f0a030b" android:title="@0x7f13027b">
-  </item>
-</menu>

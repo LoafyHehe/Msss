@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.appcompat.widget.ButtonBarLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x50" android:orientation="0" android:id="@0x7f0a00c4" android:paddingLeft="0xc01" android:paddingTop="0x401" android:paddingRight="0xc01" android:paddingBottom="0x401" android:layout_width="-1" android:layout_height="-2" android:layoutDirection="3">
-  <Button android:id="@0x0102001b" android:layout_width="-2" android:layout_height="-2" android:layout_weight="1.0" style="?0x7f0400a6">
-  </Button>
-  <Button android:id="@0x0102001a" android:layout_width="-2" android:layout_height="-2" android:layout_weight="1.0" style="?0x7f0400a5">
-  </Button>
-  <Button android:id="@0x01020019" android:layout_width="-2" android:layout_height="-2" android:layout_weight="1.0" style="?0x7f0400a7">
-  </Button>
-</androidx.appcompat.widget.ButtonBarLayout>

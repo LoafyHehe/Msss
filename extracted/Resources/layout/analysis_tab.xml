@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
-  <com.google.android.material.tabs.TabLayout android:layout_gravity="0x30" android:id="@0x7f0a04b5" android:background="@0x7f08008f" android:layout_width="-1" android:layout_height="-2" app:tabGravity="0" app:tabIndicatorHeight="0x401" app:tabMinWidth="0x6901" app:tabMode="1" app:tabSelectedTextColor="@0x7f060451" app:tabTextColor="@0x7f060450">
-  </com.google.android.material.tabs.TabLayout>
-</LinearLayout>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="?0x0101042c">
-  <item android:id="@0x0102002e" android:drawable="@0x7f0800ac">
-  </item>
-  <item android:drawable="@0x7f0800ae">
-  </item>
-</ripple>
