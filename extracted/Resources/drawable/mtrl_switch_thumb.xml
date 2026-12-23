@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:height="@0x7f07044c" android:width="@0x7f07044c">
+  <item android:state_pressed="true" android:id="@0x7f0a03d2" android:drawable="@0x7f0802d5">
+  </item>
+  <item android:state_checked="true" android:id="@0x7f0a00f2" android:drawable="@0x7f0802d2">
+  </item>
+  <item android:id="@0x7f0a053b" android:drawable="@0x7f0802d2" app:state_with_icon="true">
+  </item>
+  <item android:id="@0x7f0a0512" android:drawable="@0x7f0802d8">
+  </item>
+  <transition android:drawable="@0x7f0802d6" android:toId="@0x7f0a00f2" android:fromId="@0x7f0a03d2">
+  </transition>
+  <transition android:drawable="@0x7f0802d6" android:toId="@0x7f0a053b" android:fromId="@0x7f0a03d2">
+  </transition>
+  <transition android:drawable="@0x7f0802d7" android:toId="@0x7f0a0512" android:fromId="@0x7f0a03d2">
+  </transition>
+  <transition android:drawable="@0x7f0802d3" android:toId="@0x7f0a03d2" android:fromId="@0x7f0a00f2">
+  </transition>
+  <transition android:drawable="@0x7f0802d4" android:toId="@0x7f0a0512" android:fromId="@0x7f0a00f2">
+  </transition>
+  <transition android:drawable="@0x7f0802d3" android:toId="@0x7f0a03d2" android:fromId="@0x7f0a053b">
+  </transition>
+  <transition android:drawable="@0x7f0802da" android:toId="@0x7f0a03d2" android:fromId="@0x7f0a0512">
+  </transition>
+  <transition android:drawable="@0x7f0802d9" android:toId="@0x7f0a00f2" android:fromId="@0x7f0a0512">
+  </transition>
+</animated-selector>

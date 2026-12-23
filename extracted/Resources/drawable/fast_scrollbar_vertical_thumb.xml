@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_pressed="true">
+    <layer-list>
+      <item android:left="0xe01" android:right="0x1">
+        <shape android:shape="0">
+          <padding android:left="0x1801">
+          </padding>
+          <solid android:color="@0x7f0600e0">
+          </solid>
+          <size android:height="0x3001" android:width="0x801">
+          </size>
+        </shape>
+      </item>
+    </layer-list>
+  </item>
+  <item>
+    <layer-list>
+      <item android:left="0xe01" android:right="0x1">
+        <shape android:shape="0">
+          <padding android:left="0x1801">
+          </padding>
+          <solid android:color="@0x7f0600df">
+          </solid>
+          <size android:height="0x3001" android:width="0x801">
+          </size>
+        </shape>
+      </item>
+    </layer-list>
+  </item>
+</selector>

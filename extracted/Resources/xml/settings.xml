@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:key="root">
+  <PreferenceCategory android:title="@0x7f130442" android:key="settings_payment" app:iconSpaceReserved="false">
+    <PreferenceScreen android:title="@0x7f130449" android:key="payment_screen" app:iconSpaceReserved="false">
+    </PreferenceScreen>
+    <ListPreference android:entries="@0x7f030013" android:title="@0x7f130446" android:key="night_mode" android:defaultValue="1" android:entryValues="@0x7f030015" app:iconSpaceReserved="false">
+    </ListPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f1301d8" app:iconSpaceReserved="false">
+    <PreferenceScreen android:title="@0x7f1303e5" android:key="defaults_screen" app:iconSpaceReserved="false">
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@0x7f13007f" android:key="built_in_apps_screen" app:iconSpaceReserved="false">
+      <PreferenceCategory android:title="@0x7f13007f" android:key="settings_built_in_apps" app:iconSpaceReserved="false">
+        <CheckBoxPreference android:title="@0x7f1301f0" android:key="use_internal_image_viewer" android:defaultValue="true" app:iconSpaceReserved="false">
+        </CheckBoxPreference>
+        <CheckBoxPreference android:title="@0x7f130465" android:key="use_internal_video_player" android:defaultValue="true" app:iconSpaceReserved="false">
+        </CheckBoxPreference>
+        <CheckBoxPreference android:title="@0x7f13034c" android:key="use_internal_music_player" android:defaultValue="true" app:iconSpaceReserved="false">
+        </CheckBoxPreference>
+        <CheckBoxPreference android:title="@0x7f13042f" android:key="use_internal_text_editor" android:defaultValue="true" app:iconSpaceReserved="false">
+        </CheckBoxPreference>
+      </PreferenceCategory>
+      <PreferenceCategory android:title="@0x7f130039" android:key="settings_app_specific" app:iconSpaceReserved="false">
+        <Preference android:title="@0x7f130467" android:key="video_player_settings" android:dependency="use_internal_video_player" app:iconSpaceReserved="false">
+        </Preference>
+      </PreferenceCategory>
+    </PreferenceScreen>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f13042d" android:key="settings_temporary_files_level1" app:iconSpaceReserved="false">
+    <Preference android:title="@0x7f13042d" android:key="temporary_files_screen" app:iconSpaceReserved="false">
+    </Preference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f1303a9" android:key="settings_recycle_bin" app:iconSpaceReserved="false">
+    <CheckBoxPreference android:title="@0x7f130456" android:key="use_recycle_bin" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303a7" android:key="recycle_bin_confirmation_2" android:dependency="use_recycle_bin" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f130363" android:key="settings_notification" app:iconSpaceReserved="false">
+    <ListPreference android:entries="@0x7f030020" android:title="@0x7f130361" android:key="storage_full_threshold" android:defaultValue="97" android:entryValues="@0x7f030021" app:iconSpaceReserved="false">
+    </ListPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f13002a" android:key="settings_advanced" app:iconSpaceReserved="false">
+    <CheckBoxPreference android:title="@0x7f1303d8" android:key="show_drawer_always" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303d9" android:key="detect_usb_attached" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303e1" android:key="show_system" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:visibility="2" android:title="@0x7f1303dd" android:key="root_access_mode" android:dependency="show_system" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303df" android:key="show_dual_apps" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <ListPreference android:entries="@0x7f03000c" android:title="@0x7f1303da" android:key="file_size_unit" android:defaultValue="0" android:entryValues="@0x7f03000d" app:iconSpaceReserved="false">
+    </ListPreference>
+    <ListPreference android:entries="@0x7f030011" android:title="@0x7f1303dc" android:key="music_player_engine" android:defaultValue="0" android:entryValues="@0x7f030012" app:iconSpaceReserved="false">
+    </ListPreference>
+    <ListPreference android:entries="@0x7f03000f" android:title="@0x7f1303db" android:key="list_date_format" android:defaultValue="0" android:entryValues="@0x7f030010" app:iconSpaceReserved="false">
+    </ListPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f130374" android:key="settings_other_level1" app:iconSpaceReserved="false">
+    <PreferenceScreen android:title="@0x7f130374" android:key="other_settings_screen" app:iconSpaceReserved="false">
+      <PreferenceCategory android:title="@0x7f130374" android:key="settings_other_level2" app:iconSpaceReserved="false">
+        <CheckBoxPreference android:title="@0x7f1303e0" android:key="show_history" android:defaultValue="true" app:iconSpaceReserved="false">
+        </CheckBoxPreference>
+        <CheckBoxPreference android:title="@0x7f1303e2" android:key="tap_icon_to_select" android:defaultValue="@0x7f050004" app:iconSpaceReserved="false">
+        </CheckBoxPreference>
+        <ListPreference android:entries="@0x7f030000" android:title="@0x7f130035" android:key="app_backup_storage" android:defaultValue="0" android:entryValues="@0x7f030001" app:iconSpaceReserved="false">
+        </ListPreference>
+      </PreferenceCategory>
+    </PreferenceScreen>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f1303f1" android:key="show_advacned_menus" app:iconSpaceReserved="false">
+    <CheckBoxPreference android:title="@0x7f130277" android:key="show_add_to_favorite" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f13027b" android:key="show_add_to_home_screen" android:defaultValue="@0x7f050003" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303e9" android:key="show_hide_unhide" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1302a4" android:key="show_open_as" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f13001b" android:key="settings_about" app:iconSpaceReserved="false">
+    <Preference android:title="@0x7f13001b" android:key="about_screen" app:iconSpaceReserved="false">
+    </Preference>
+  </PreferenceCategory>
+</PreferenceScreen>

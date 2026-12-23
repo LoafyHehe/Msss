@@ -1,0 +1,115 @@
+{
+    "projectId": "app-com.cxinventor.file.explorer",
+    "name": "Cx File Explorer (2.8.3)",
+    "packageName": "com.cxinventor.file.explorer",
+    "versionName": "2.8.3",
+    "sha256": "db3b6b96a41eab131cadfecb4dfe65d62c64c313dc67a875d7d288292b115a09",
+    "fileSizeBytes": 18155523,
+    "primaryLanguage": "Java / Dalvik",
+    "languageScores": {
+        "Java / Dalvik": 0.95,
+        "C / C++ (ELF)": 0.59
+    },
+    "primaryFramework": "Java Android",
+    "detectedFrameworks": [
+        "Java Android",
+        "Native C++ (NDK)"
+    ],
+    "isUnityIl2Cpp": null,
+    "dexFiles": [
+        {
+            "dexEntryName": "classes.dex",
+            "version": "035",
+            "fileSizeBytes": 8202800,
+            "stringCount": 39787,
+            "typeCount": 11893,
+            "protoCount": 16251,
+            "fieldCount": 30602,
+            "methodCount": 63695,
+            "classCount": 9374,
+            "kotlinAnnotatedCount": 0,
+            "composeClassCount": 0
+        },
+        {
+            "dexEntryName": "classes2.dex",
+            "version": "035",
+            "fileSizeBytes": 4744848,
+            "stringCount": 26124,
+            "typeCount": 8161,
+            "protoCount": 9393,
+            "fieldCount": 19126,
+            "methodCount": 37582,
+            "classCount": 6288,
+            "kotlinAnnotatedCount": 0,
+            "composeClassCount": 0
+        },
+        {
+            "dexEntryName": "classes3.dex",
+            "version": "035",
+            "fileSizeBytes": 535672,
+            "stringCount": 2628,
+            "typeCount": 990,
+            "protoCount": 1312,
+            "fieldCount": 1303,
+            "methodCount": 6208,
+            "classCount": 687,
+            "kotlinAnnotatedCount": 0,
+            "composeClassCount": 0
+        }
+    ],
+    "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+    ],
+    "manifestPermissions": [
+        "moe.shizuku.manager.permission.API_V23",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.CHANGE_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_WIFI_STATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "com.android.launcher.permission.INSTALL_SHORTCUT",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.GET_ACCOUNTS",
+        "android.permission.PACKAGE_USAGE_STATS",
+        "android.permission.REQUEST_DELETE_PACKAGES",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.MANAGE_EXTERNAL_STORAGE",
+        "android.permission.QUERY_ALL_PACKAGES",
+        "com.google.android.gms.permission.AD_ID",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+        "android.permission.VIBRATE",
+        "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+        "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+        "android.permission.ACCESS_ADSERVICES_AD_ID",
+        "com.cxinventor.file.explorer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "confidence": {
+        "overallScore": 0.8276,
+        "packageHierarchyScore": 0.9,
+        "frameworkMatchScore": 0.85,
+        "sourceRecoveryScore": 0.65999997,
+        "resourceClassificationScore": 0.88,
+        "assetExtractionScore": 0.96,
+        "notes": [
+            "Original recovered: 37 • Decompiled: 7330 • Metadata: 1 • Binary/Generated: 5",
+            "Native .so ELF symbols and JNI entrypoints are inspected honestly without fabricating C++ bodies.",
+            "Original comments, local variable names, and exact source formatting were stripped during compilation."
+        ]
+    },
+    "corpusVersion": "1.0.0",
+    "evidence": [
+        "3 DEX file(s) with 16349 indexed class defs",
+        "4 native .so library(s) across arm64-v8a, armeabi-v7a, x86, x86_64",
+        "Standard Dalvik bytecode without Kotlin @Metadata",
+        "Corpus match [fp-native-cpp]: 4 path / 0 symbol marker(s)"
+    ]
+}

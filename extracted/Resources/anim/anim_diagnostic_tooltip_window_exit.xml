@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android" android:shareInterpolator="false">
+  <translate android:duration="180" android:fromXDelta="0x0" android:toXDelta="0x0" android:fromYDelta="0x0" android:toYDelta="0x19999a30">
+  </translate>
+  <alpha android:duration="180" android:fromAlpha="1.0" android:toAlpha="0.0">
+  </alpha>
+</set>

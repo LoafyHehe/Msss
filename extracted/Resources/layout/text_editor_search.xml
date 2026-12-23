@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x10" android:orientation="0" android:id="@0x7f0a04cf" android:background="?0x01010031" android:paddingLeft="0x801" android:paddingRight="0x801" android:visibility="2" android:layout_width="-1" android:layout_height="-2">
+  <EditText android:id="@0x7f0a04d4" android:saveEnabled="false" android:layout_width="0x1" android:layout_height="-2" android:hint="@0x7f1302b8" android:singleLine="true" android:layout_weight="1.0" android:inputType="0x80001" android:imeOptions="0x10000003">
+  </EditText>
+  <TextView android:textSize="0xc02" android:textColor="?0x01010038" android:ellipsize="3" android:id="@0x7f0a04d1" android:layout_width="-2" android:layout_height="-2" android:maxWidth="0x6001" android:singleLine="true" android:paddingStart="0x401" android:paddingEnd="0x401">
+  </TextView>
+  <androidx.appcompat.widget.AppCompatImageButton android:id="@0x7f0a04d3" android:background="?0x7f040495" android:layout_width="0x3001" android:layout_height="0x3001" android:contentDescription="@0x7f130436" app:srcCompat="@0x7f0801b0" app:tint="?0x01010036">
+  </androidx.appcompat.widget.AppCompatImageButton>
+  <androidx.appcompat.widget.AppCompatImageButton android:id="@0x7f0a04d2" android:background="?0x7f040495" android:layout_width="0x3001" android:layout_height="0x3001" android:contentDescription="@0x7f130435" app:srcCompat="@0x7f0801ae" app:tint="?0x01010036">
+  </androidx.appcompat.widget.AppCompatImageButton>
+  <androidx.appcompat.widget.AppCompatImageButton android:id="@0x7f0a04d0" android:background="?0x7f040495" android:layout_width="0x3001" android:layout_height="0x3001" android:contentDescription="@0x7f130433" app:srcCompat="@0x7f080191" app:tint="?0x01010036">
+  </androidx.appcompat.widget.AppCompatImageButton>
+</LinearLayout>

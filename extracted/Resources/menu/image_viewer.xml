@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <item android:icon="@0x7f080173" android:id="@0x7f0a030c" android:visible="false" android:orderInCategory="100" android:title="@0x7f1302bf" app:showAsAction="0x0">
+  </item>
+  <item android:icon="@0x7f08015b" android:id="@0x7f0a02e1" android:visible="false" android:orderInCategory="105" android:title="@0x7f13028c" app:showAsAction="0x0">
+  </item>
+  <item android:icon="@0x7f080178" android:id="@0x7f0a0307" android:orderInCategory="110" android:title="@0x7f1303d7" app:showAsAction="0x0">
+  </item>
+  <item android:icon="@0x7f080168" android:id="@0x7f0a02f2" android:orderInCategory="120" android:title="@0x7f1302a7" app:showAsAction="0x0">
+  </item>
+  <item android:icon="@0x7f080168" android:id="@0x7f0a02f0" android:visible="false" android:orderInCategory="130" android:title="@0x7f1302a7" app:showAsAction="0x0">
+  </item>
+</menu>

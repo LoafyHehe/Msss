@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:card_view="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x11" android:focusable="false" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x801" android:layout_marginTop="0x801" android:layout_marginRight="0x801" card_view:cardBackgroundColor="@0x7f060056" card_view:cardCornerRadius="0x201" card_view:contentPaddingLeft="@0x7f070053" card_view:contentPaddingRight="@0x7f070053" card_view:contentPaddingTop="0x401">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+    <include android:layout_width="-1" android:layout_height="-2" layout="@0x7f0d003b">
+    </include>
+    <TextView android:textAppearance="?0x01010042" android:textColor="@0x7f060356" android:id="@0x7f0a00d8" android:padding="0x401" android:layout_width="-1" android:layout_height="-2">
+    </TextView>
+    <LinearLayout android:orientation="1" android:id="@0x7f0a0215" android:paddingTop="0x401" android:paddingBottom="0x401" android:layout_width="-1" android:layout_height="-2">
+    </LinearLayout>
+    <include android:layout_width="-1" android:layout_height="-2" layout="@0x7f0d0039">
+    </include>
+  </LinearLayout>
+</androidx.cardview.widget.CardView>

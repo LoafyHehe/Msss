@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alphainventor.filemanager.widget.BlockTouchRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@0x7f0a0092" android:background="@0x7f08007e" android:paddingTop="0x501" android:paddingBottom="0x501" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:minHeight="@0x7f0700a5">
+  <LinearLayout android:orientation="0" android:id="@0x7f0a008b" android:descendantFocusability="1" android:layout_width="-1" android:layout_height="-2">
+  </LinearLayout>
+  <View android:id="@0x7f0a031f" android:layout_width="0x1" android:layout_height="0x1" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+  </View>
+</com.alphainventor.filemanager.widget.BlockTouchRelativeLayout>

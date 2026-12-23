@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="0" android:layout_width="-1" android:layout_height="-2">
+  <TextView android:textAppearance="?0x01010042" android:textColor="@0x7f060356" android:gravity="0x3" android:id="@0x7f0a020f" android:layout_width="-2" android:layout_height="-2" android:maxWidth="0xa001" android:layout_weight="1.0" android:textIsSelectable="false">
+  </TextView>
+  <TextView android:textAppearance="?0x01010042" android:textColor="@0x7f060356" android:gravity="0x11" android:id="@0x7f0a01ec" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_marginRight="0x401" android:maxWidth="0x7801" android:singleLine="true" android:textIsSelectable="false">
+  </TextView>
+  <TextView android:textAppearance="?0x01010042" android:textColor="@0x7f060356" android:gravity="0x5" android:id="@0x7f0a01eb" android:layout_width="-2" android:layout_height="-2" android:maxWidth="0xa001" android:singleLine="true" android:layout_weight="1.0" android:textIsSelectable="false">
+  </TextView>
+</LinearLayout>

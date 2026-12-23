@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x10" android:paddingRight="?0x01010063" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-2" android:minHeight="?0x0101004d" android:paddingEnd="?0x01010063">
+  <ImageView android:layout_gravity="0x11" android:id="@0x01020006" android:layout_width="-2" android:layout_height="-2" android:minWidth="@0x7f070478">
+  </ImageView>
+  <RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x1001" android:layout_marginTop="0x601" android:layout_marginRight="0x801" android:layout_marginBottom="0x601" android:layout_weight="1.0" android:layout_marginStart="0x1001" android:layout_marginEnd="0x801">
+    <TextView android:textAppearance="?0x01010041" android:ellipsize="4" android:id="@0x01020016" android:fadingEdge="0x1000" android:layout_width="-2" android:layout_height="-2" android:singleLine="true">
+    </TextView>
+    <TextView android:textAppearance="?0x01010042" android:textColor="?0x01010038" android:id="@0x01020010" android:layout_width="-2" android:layout_height="-2" android:maxLines="4" android:layout_below="@0x01020016" android:layout_alignLeft="@0x01020016" android:layout_alignStart="@0x01020016">
+    </TextView>
+    <androidx.preference.UnPressableLinearLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-2" android:layout_below="@0x01020010" android:layout_alignLeft="@0x01020016" android:layout_alignStart="@0x01020016">
+      <SeekBar android:id="@0x7f0a0418" android:background="@0x00000000" android:paddingLeft="@0x7f070479" android:paddingRight="0x1601" android:focusable="false" android:clickable="false" android:layout_width="0x1" android:layout_height="-2" android:layout_weight="1.0" android:paddingStart="@0x7f070479" android:paddingEnd="0x1601">
+      </SeekBar>
+      <TextView android:textAppearance="?0x01010041" android:ellipsize="4" android:gravity="0x15" android:id="@0x7f0a0419" android:fadingEdge="0x1000" android:layout_width="@0x7f07047b" android:layout_height="-1" android:singleLine="true" android:fontFamily="sans-serif-condensed">
+      </TextView>
+    </androidx.preference.UnPressableLinearLayout>
+  </RelativeLayout>
+</LinearLayout>

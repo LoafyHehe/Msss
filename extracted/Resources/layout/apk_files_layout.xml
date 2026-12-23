@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@0x7f0a0066" android:layout_width="-1" android:layout_height="-1">
+    <com.alphainventor.filemanager.widget.FileListView android:id="@0x7f0a0064" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1" android:choiceMode="3">
+    </com.alphainventor.filemanager.widget.FileListView>
+  </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  <TextView android:gravity="0x11" android:id="@0x7f0a0065" android:padding="0x2001" android:layout_width="-1" android:layout_height="-1">
+  </TextView>
+</merge>

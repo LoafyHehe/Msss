@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-2" style="@0x7f1403bc">
+  <TextView android:textAppearance="?0x01010041" android:id="@0x7f0a0144" android:layout_width="-1" android:layout_height="-2">
+  </TextView>
+  <TextView android:textAppearance="?0x01010042" android:id="@0x7f0a0143" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0xc01">
+  </TextView>
+  <CheckBox android:id="@0x7f0a00f0" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0xc01" android:text="@0x7f1302a9">
+  </CheckBox>
+</LinearLayout>
