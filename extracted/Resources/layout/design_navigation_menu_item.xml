@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <CheckedTextView android:textAppearance="@0x7f140228" android:gravity="0x800013" android:id="@0x7f0a014b" android:duplicateParentState="true" android:layout_width="0x1" android:layout_height="-1" android:maxLines="1" android:drawablePadding="@0x7f07008a" android:layout_weight="1.0">
+  </CheckedTextView>
+  <ViewStub android:id="@0x7f0a014a" android:layout="@0x7f0d0049" android:inflatedId="@0x7f0a0149" android:layout_width="-2" android:layout_height="-1">
+  </ViewStub>
+</merge>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="0" android:id="@0x7f0a0319" android:paddingTop="@0x7f0703e1" android:paddingBottom="@0x7f0703df" android:layout_width="-1" android:layout_height="-2">
+  <FrameLayout android:layout_width="0x1" android:layout_height="-1" android:layout_weight="1.0">
+    <com.google.android.material.button.MaterialButton android:gravity="0x800013" android:layout_gravity="0x800003" android:id="@0x7f0a031a" android:layout_width="-2" android:layout_height="@0x7f0703e0" android:insetTop="0x1" android:insetBottom="0x1" android:accessibilityLiveRegion="1" app:icon="@0x7f0802b4" app:iconGravity="0x4" app:iconPadding="0x401" style="?0x7f04038c">
+    </com.google.android.material.button.MaterialButton>
+  </FrameLayout>
+  <com.google.android.material.button.MaterialButton android:gravity="0x11" android:id="@0x7f0a031c" android:layout_width="@0x7f070415" android:layout_height="@0x7f0703e0" android:insetTop="0x1" android:insetBottom="0x1" android:contentDescription="@0x7f13031a" app:icon="@0x7f0802b2" style="?0x7f040389">
+  </com.google.android.material.button.MaterialButton>
+  <com.google.android.material.button.MaterialButton android:gravity="0x11" android:id="@0x7f0a031b" android:layout_width="@0x7f070415" android:layout_height="@0x7f0703e0" android:insetTop="0x1" android:insetBottom="0x1" android:contentDescription="@0x7f130319" app:icon="@0x7f0802b1" style="?0x7f040389">
+  </com.google.android.material.button.MaterialButton>
+</LinearLayout>

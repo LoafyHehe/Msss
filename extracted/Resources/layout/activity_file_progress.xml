@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alphainventor.filemanager.widget.WindowInsetsFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@0x7f0a03fb" android:background="?0x01010031" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+    <androidx.appcompat.widget.Toolbar android:id="@0x7f0a04f2" android:layout_width="-1" android:layout_height="?0x7f040005" android:minHeight="?0x7f040005" app:navigationContentDescription="@0x7f130001" style="@0x7f1403ad">
+    </androidx.appcompat.widget.Toolbar>
+    <View android:background="@0x7f060028" android:layout_width="-1" android:layout_height="0x101">
+    </View>
+    <ListView android:id="@0x7f0a01ff" android:layout_width="-1" android:layout_height="-1" android:layout_weight="1.0">
+    </ListView>
+    <TextView android:textAppearance="?0x01010040" android:gravity="0x11" android:id="@0x7f0a0203" android:layout_width="-1" android:layout_height="-1" android:text="@0x7f130139" android:layout_weight="1.0">
+    </TextView>
+  </LinearLayout>
+</com.alphainventor.filemanager.widget.WindowInsetsFrameLayout>

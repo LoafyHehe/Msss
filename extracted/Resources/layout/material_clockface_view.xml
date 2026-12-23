@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x11" android:id="@0x7f0a02c2" android:layout_width="0x10001" android:layout_height="0x10001">
+  <com.google.android.material.timepicker.ClockHandView android:id="@0x7f0a02c3" android:tag="skip" android:layout_width="-1" android:layout_height="-1" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" app:selectorSize="0x1801">
+  </com.google.android.material.timepicker.ClockHandView>
+</merge>

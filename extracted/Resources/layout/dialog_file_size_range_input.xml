@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1" style="@0x7f1403bc">
+  <com.google.android.material.textfield.TextInputLayout android:id="@0x7f0a0232" android:layout_width="-2" android:layout_height="-2" app:hintEnabled="true" app:layout_constraintEnd_toStartOf="@0x7f0a0233" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@0x7f14054b">
+    <com.google.android.material.textfield.TextInputEditText android:gravity="0x11" android:id="@0x7f0a0231" android:layout_width="0x7801" android:layout_height="-2" android:hint="@0x7f13020a" android:maxLength="4" android:inputType="0x2">
+    </com.google.android.material.textfield.TextInputEditText>
+  </com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.textfield.TextInputLayout android:id="@0x7f0a0233" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="0x401" app:hintEnabled="true" app:layout_constraintStart_toEndOf="@0x7f0a0232" app:layout_constraintTop_toTopOf="0" style="@0x7f14054c">
+    <AutoCompleteTextView android:id="@0x7f0a0234" android:layout_width="0x6401" android:layout_height="-2" android:inputType="0x0">
+    </AutoCompleteTextView>
+  </com.google.android.material.textfield.TextInputLayout>
+  <View android:gravity="0x11" android:id="@0x7f0a0420" android:layout_width="0x1" android:layout_height="0x101" app:layout_constraintEnd_toEndOf="@0x7f0a0233" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@0x7f0a0233">
+  </View>
+  <com.google.android.material.textfield.TextInputLayout android:id="@0x7f0a04e8" android:layout_width="-2" android:layout_height="-2" app:hintEnabled="true" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@0x7f0a0420" style="@0x7f14054b">
+    <com.google.android.material.textfield.TextInputEditText android:gravity="0x11" android:id="@0x7f0a04e7" android:layout_width="0x7801" android:layout_height="-2" android:hint="@0x7f130209" android:maxLength="4" android:inputType="0x2">
+    </com.google.android.material.textfield.TextInputEditText>
+  </com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.textfield.TextInputLayout android:id="@0x7f0a04ed" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="0x401" app:hintEnabled="true" app:layout_constraintStart_toEndOf="@0x7f0a04e8" app:layout_constraintTop_toBottomOf="@0x7f0a0420" style="@0x7f14054c">
+    <AutoCompleteTextView android:id="@0x7f0a04ee" android:layout_width="0x6401" android:layout_height="-2" android:inputType="0x0">
+    </AutoCompleteTextView>
+  </com.google.android.material.textfield.TextInputLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

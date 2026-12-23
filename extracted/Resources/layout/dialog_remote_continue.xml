@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-2" style="@0x7f1403be">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+    <TextView android:textAppearance="?0x01010041" android:id="@0x7f0a0311" android:paddingLeft="0x401" android:paddingRight="0x401" android:paddingBottom="0x401" android:layout_width="-1" android:layout_height="-2" android:text="@0x7f130307">
+    </TextView>
+  </LinearLayout>
+</ScrollView>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+  <size android:height="0x2601" android:width="0x2601">
+  </size>
+  <solid android:color="0xffffffff">
+  </solid>
+  <stroke android:width="@0x7f070399" android:color="0xffcccccc">
+  </stroke>
+  <corners android:radius="0x501">
+  </corners>
+  <padding android:left="0x501" android:top="0x501" android:right="0x501" android:bottom="0x501">
+  </padding>
+</shape>

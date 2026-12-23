@@ -1,0 +1,58 @@
+// ByteLab JavaBackend — PRE-LOADED DISK STREAM
+// Target: ax.c3.o0$a (classes.dex)
+
+// ByteLab Fast Java Decompiler (Zero-JADX High-Speed Engine)
+// Source: Dalvik bytecode directly reconstructed into clean Java
+
+package ax.c3;
+
+import ax.f3.p;
+import ax.f3.r;
+import ax.j2.k0;
+import ax.j2.s;
+
+final class o0$a extends r {
+
+    private final k0 b;
+
+    public o0$a(p p0, k0 p1) {
+        super(p0);
+        this.b = p1;
+        return;
+    }
+
+    public k0 b() {
+        return this.b;
+    }
+
+    public boolean equals(Object p0) {
+        boolean var1 = super.equals(p0);
+        if (var1) {
+            if ((p0 instanceof o0$a)) {
+                boolean var2 = this.b.equals(p0.b);
+                return var2;
+            }
+        }
+        return false;
+    }
+
+    public s f(int p0) {
+        p var1 = this.u();
+        int var2 = var1.h(p0);
+        s var3 = this.b.b(var2);
+        return var3;
+    }
+
+    public int hashCode() {
+        int var1 = super.hashCode();
+        int var2 = this.b.hashCode();
+        return (var2 + (var1 * 31));
+    }
+
+    public s m() {
+        p var1 = this.u();
+        int var2 = var1.l();
+        s var3 = this.b.b(var2);
+        return var3;
+    }
+}

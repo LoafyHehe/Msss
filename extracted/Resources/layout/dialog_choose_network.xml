@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+  <com.google.android.material.tabs.TabLayout android:id="@0x7f0a04b5" android:background="@0x7f08009a" android:layout_width="-1" android:layout_height="-2" app:tabGravity="0" app:tabIconTint="@0x7f0600c8" app:tabIndicatorHeight="0x401" app:tabMinWidth="0x6401" app:tabMode="1" app:tabTextColor="@0x7f0600c8">
+  </com.google.android.material.tabs.TabLayout>
+  <androidx.viewpager.widget.ViewPager android:id="@0x7f0a052b" android:layout_width="-1" android:layout_height="0xfa01">
+    <ListView android:id="@0x7f0a02a8" android:padding="0x501" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1">
+    </ListView>
+    <ListView android:id="@0x7f0a02a9" android:padding="0x501" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1">
+    </ListView>
+  </androidx.viewpager.widget.ViewPager>
+</LinearLayout>

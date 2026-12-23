@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:paddingTop="0x201" android:paddingRight="0x801" android:paddingBottom="0x201" android:layout_width="-2" android:layout_height="-2" android:paddingEnd="0x801">
+  <LinearLayout android:orientation="0" android:id="@0x7f0a02a3" android:paddingTop="0x601" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="@0x7f070464" android:layout_marginStart="@0x7f070464">
+    <TextView android:textAppearance="@0x7f14025f" android:ellipsize="4" android:id="@0x7f0a04e0" android:fadingEdge="0x1000" android:layout_width="-1" android:layout_height="-2" android:singleLine="true" android:layout_weight="1.0">
+    </TextView>
+    <DateTimeView android:textAppearance="@0x7f14025d" android:layout_gravity="0x11" android:id="@0x7f0a04df" android:paddingLeft="0x801" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:layout_weight="0.0" android:paddingStart="0x801">
+    </DateTimeView>
+    <Chronometer android:textAppearance="@0x7f14025d" android:layout_gravity="0x11" android:id="@0x7f0a00fa" android:paddingLeft="0x801" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:layout_weight="0.0" android:paddingStart="0x801">
+    </Chronometer>
+  </LinearLayout>
+  <TextView android:textAppearance="@0x7f14025a" android:ellipsize="4" android:id="@0x7f0a04c7" android:visibility="2" android:fadingEdge="0x1000" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="@0x7f070464" android:layout_marginTop="0xfffffe01" android:layout_marginBottom="0xfffffe01" android:singleLine="true" android:layout_marginStart="@0x7f070464">
+  </TextView>
+  <LinearLayout android:gravity="0x10" android:orientation="0" android:id="@0x7f0a02a5" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="@0x7f070464" android:layout_marginStart="@0x7f070464">
+    <TextView android:textAppearance="@0x7f14025b" android:ellipsize="4" android:layout_gravity="0x11" android:id="@0x7f0a04c6" android:fadingEdge="0x1000" android:layout_width="0x1" android:layout_height="-2" android:singleLine="true" android:layout_weight="1.0">
+    </TextView>
+    <TextView android:textAppearance="@0x7f140258" android:gravity="0x11" android:layout_gravity="0x11" android:id="@0x7f0a0274" android:paddingLeft="0x801" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:layout_weight="0.0" android:paddingStart="0x801">
+    </TextView>
+  </LinearLayout>
+</LinearLayout>

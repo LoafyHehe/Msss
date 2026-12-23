@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <FrameLayout android:addStatesFromChildren="true" android:layout_width="-2" android:layout_height="-2" android:layout_margin="0x1" style="@0x7f140145">
+    <Button android:id="@0x7f0a01b9" android:background="@0x7f080128" android:layout_marginLeft="0x1" android:layout_marginRight="0x1" android:singleLine="false" style="@0x7f140146">
+    </Button>
+  </FrameLayout>
+</merge>

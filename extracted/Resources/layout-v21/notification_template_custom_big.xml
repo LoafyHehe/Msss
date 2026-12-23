@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@0x7f0a0353" android:layout_width="-1" android:layout_height="-2">
+  <include android:layout_width="@0x7f070466" android:layout_height="@0x7f070465" layout="@0x7f0d0106">
+  </include>
+  <LinearLayout android:layout_gravity="0x30" android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_marginStart="@0x7f070466">
+    <LinearLayout android:orientation="0" android:id="@0x7f0a0355" android:layout_width="-1" android:layout_height="-2" android:minHeight="@0x7f070465">
+      <FrameLayout android:id="@0x7f0a0354" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="0x801" android:layout_weight="1.0" android:layout_marginEnd="0x801">
+      </FrameLayout>
+      <FrameLayout android:id="@0x7f0a03f8" android:paddingTop="@0x7f07046a" android:layout_width="-2" android:layout_height="-2" android:layout_marginEnd="0x801">
+        <ViewStub android:layout_gravity="0x800035" android:id="@0x7f0a04df" android:visibility="2" android:layout="@0x7f0d010b" android:layout_width="-2" android:layout_height="-2">
+        </ViewStub>
+        <ViewStub android:layout_gravity="0x800035" android:id="@0x7f0a00fa" android:visibility="2" android:layout="@0x7f0d010a" android:layout_width="-2" android:layout_height="-2">
+        </ViewStub>
+        <TextView android:textAppearance="@0x7f140257" android:layout_gravity="0x800055" android:id="@0x7f0a0274" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0x1401" android:singleLine="true">
+        </TextView>
+      </FrameLayout>
+    </LinearLayout>
+    <ImageView android:id="@0x7f0a003d" android:background="0x29000000" android:visibility="2" android:layout_width="-1" android:layout_height="0x101">
+    </ImageView>
+    <LinearLayout android:orientation="0" android:id="@0x7f0a0045" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginStart="0xfffff801">
+    </LinearLayout>
+  </LinearLayout>
+</FrameLayout>

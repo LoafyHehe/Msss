@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@0x7f06002d">
+  <item android:id="@0x0102002e">
+    <inset xmlns:android="http://schemas.android.com/apk/res/android" android:insetLeft="@0x7f070065" android:insetRight="@0x7f070065" android:insetTop="@0x7f070066" android:insetBottom="@0x7f070066">
+      <shape android:shape="0">
+        <corners android:radius="@0x7f070069">
+        </corners>
+        <solid android:color="@0x0106000b">
+        </solid>
+        <padding android:left="@0x7f070067" android:top="@0x7f070068" android:right="@0x7f070067" android:bottom="@0x7f070068">
+        </padding>
+      </shape>
+    </inset>
+  </item>
+</ripple>

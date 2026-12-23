@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.FitWindowsLinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:id="@0x7f0a0037" android:fitsSystemWindows="true" android:layout_width="-1" android:layout_height="-1">
+  <androidx.appcompat.widget.ViewStubCompat android:id="@0x7f0a0042" android:layout="@0x7f0d0004" android:inflatedId="@0x7f0a0041" android:layout_width="-1" android:layout_height="-2">
+  </androidx.appcompat.widget.ViewStubCompat>
+  <include layout="@0x7f0d0014">
+  </include>
+</androidx.appcompat.widget.FitWindowsLinearLayout>
