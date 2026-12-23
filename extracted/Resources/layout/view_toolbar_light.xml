@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.MaterialToolbar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@0x7f0a04f2" android:layout_width="-1" android:layout_height="-1" android:minHeight="?0x7f040005" style="@0x7f1403ae">
+  <FrameLayout android:id="@0x7f0a04e2" android:layout_width="-2" android:layout_height="-1">
+    <LinearLayout android:layout_gravity="0x800013" android:orientation="1" android:background="@0x7f08009d" android:paddingTop="0x401" android:paddingRight="0x401" android:paddingBottom="0x401" android:layout_width="-2" android:layout_height="-2" android:paddingEnd="0x401">
+      <TextView android:textAppearance="@0x7f1403b7" android:ellipsize="3" android:id="@0x7f0a04e0" android:layout_width="-2" android:layout_height="-2" android:singleLine="true">
+      </TextView>
+      <TextView android:textAppearance="@0x7f1403b3" android:ellipsize="3" android:id="@0x7f0a04ac" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0xfffffd01" android:singleLine="true">
+      </TextView>
+    </LinearLayout>
+  </FrameLayout>
+  <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="0x800003" android:id="@0x7f0a006f" android:visibility="2" android:layout_width="-2" android:layout_height="-2" app:srcCompat="@0x7f080180" app:tint="@0x7f0604bf">
+  </androidx.appcompat.widget.AppCompatImageView>
+  <ProgressBar android:layout_gravity="0x800005" android:id="@0x7f0a04f4" android:visibility="2" android:layout_width="0x1801" android:layout_height="0x1801" android:layout_marginRight="0x601" android:indeterminate="true" android:layout_marginEnd="0x601" android:indeterminateTint="@0x7f0604bf" android:indeterminateTintMode="5">
+  </ProgressBar>
+</com.google.android.material.appbar.MaterialToolbar>

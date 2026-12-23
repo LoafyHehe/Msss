@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:background="@0x7f060055" android:layout_width="-1" android:layout_height="-1">
+  <View android:id="@0x7f0a04f5" android:background="@0x7f060028" android:layout_width="-1" android:layout_height="0x101">
+  </View>
+  <LinearLayout android:orientation="1" android:id="@0x7f0a04fa" android:layout_width="-1" android:layout_height="-2" android:layout_below="@0x7f0a04f5">
+  </LinearLayout>
+  <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@0x7f0a04b1" android:layout_width="-1" android:layout_height="-1" android:layout_below="@0x7f0a04fa">
+    <androidx.viewpager.widget.ViewPager android:id="@0x7f0a052b" android:layout_width="-1" android:layout_height="-1" android:layout_below="@0x7f0a04fa">
+    </androidx.viewpager.widget.ViewPager>
+  </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  <TextView android:textSize="0xe02" android:id="@0x7f0a03d9" android:paddingLeft="0x2801" android:paddingRight="0x2801" android:layout_width="-2" android:layout_height="-2" android:layout_centerInParent="true">
+  </TextView>
+  <TextView android:textSize="0xa02" android:id="@0x7f0a03db" android:paddingLeft="0x2801" android:paddingRight="0x2801" android:layout_width="-2" android:layout_height="-2" android:layout_below="@0x7f0a03d9" android:layout_centerHorizontal="true">
+  </TextView>
+  <TextView android:textSize="0x1802" android:id="@0x7f0a0193" android:paddingLeft="0x2801" android:paddingRight="0x2801" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f130139" android:layout_centerInParent="true">
+  </TextView>
+</RelativeLayout>

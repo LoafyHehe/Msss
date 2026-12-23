@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:id="@0x7f0a04f7" android:layout_width="-1" android:layout_height="-2">
+  <LinearLayout android:id="@0x7f0a04e4" style="?0x7f040376">
+    <ImageView android:id="@0x01020006" style="?0x7f040375">
+    </ImageView>
+    <androidx.appcompat.widget.DialogTitle android:id="@0x7f0a0056" style="?0x7f040377">
+    </androidx.appcompat.widget.DialogTitle>
+  </LinearLayout>
+  <android.widget.Space android:id="@0x7f0a04e1" android:visibility="2" android:layout_width="-1" android:layout_height="@0x7f07010f">
+  </android.widget.Space>
+</LinearLayout>

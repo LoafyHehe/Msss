@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alphainventor.filemanager.widget.ActivatableFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:descendantFocusability="2" android:layout_width="-1" android:layout_height="-2" style="@0x7f140564">
+  <LinearLayout android:orientation="0" android:id="@0x7f0a028f" android:background="@0x7f08009d" android:paddingLeft="0x401" android:layout_width="-1" android:layout_height="-2" android:minHeight="@0x7f0700f4" android:paddingStart="0x401">
+    <FrameLayout android:layout_gravity="0x11" android:id="@0x7f0a0262" android:padding="@0x7f0700f0" android:layout_width="@0x7f0700f2" android:layout_height="@0x7f0700f2" android:layout_marginLeft="0x201" android:layout_marginRight="0x201">
+      <ImageView android:id="@0x7f0a0261" android:layout_width="-1" android:layout_height="-1" android:scaleType="6">
+      </ImageView>
+      <ImageView android:layout_gravity="0x11" android:id="@0x7f0a02bc" android:visibility="2" android:layout_width="0x1401" android:layout_height="0x1401" android:src="@0x7f0801b8" android:scaleType="7">
+      </ImageView>
+      <include layout="@0x7f0d0095">
+      </include>
+      <ProgressBar android:layout_gravity="0x50" android:id="@0x7f0a03ac" android:background="@0x7f06003b" android:visibility="2" android:layout_width="-1" android:layout_height="0x601" android:progressDrawable="@0x7f0802f4" style="@0x7f1403fb">
+      </ProgressBar>
+      <ImageView android:id="@0x7f0a0449" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" app:srcCompat="@0x7f080223">
+      </ImageView>
+      <ImageView android:layout_gravity="0x800053" android:id="@0x7f0a02ad" android:background="@0x7f080098" android:padding="0x101" android:visibility="2" android:layout_width="0x1201" android:layout_height="0x1201">
+      </ImageView>
+      <ImageView android:layout_gravity="0x800055" android:id="@0x7f0a04a2" android:background="@0x7f080098" android:padding="0x101" android:visibility="2" android:layout_width="0x1201" android:layout_height="0x1201">
+      </ImageView>
+      <ImageView android:layout_gravity="0x800033" android:id="@0x7f0a0124" android:visibility="2" android:layout_width="0x901" android:layout_height="0x901" android:layout_marginLeft="0x101" android:layout_marginTop="0x101" android:scaleType="3" android:layout_marginStart="0x101" app:srcCompat="@0x7f08019b">
+      </ImageView>
+    </FrameLayout>
+    <LinearLayout android:layout_gravity="0x11" android:orientation="1" android:id="@0x7f0a007c" android:background="@0x7f08029e" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_marginRight="0x401" android:layout_weight="1.0">
+      <FrameLayout android:layout_width="-1" android:layout_height="-2">
+        <View android:id="@0x7f0a041d" android:visibility="2" android:layout_width="-1" android:layout_height="0x501" android:layout_marginTop="0xffffff01" android:contentDescription="@0x7f13020f">
+        </View>
+        <TextView android:textAppearance="?0x01010041" android:textSize="@0x7f0700eb" android:textColor="@0x7f060355" android:id="@0x7f0a0211" android:layout_width="-1" android:layout_height="-2" android:textIsSelectable="false">
+        </TextView>
+      </FrameLayout>
+      <TextView android:textAppearance="?0x01010042" android:ellipsize="3" android:id="@0x7f0a01f4" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:singleLine="true" android:textIsSelectable="false">
+      </TextView>
+      <TextView android:textSize="0xc02" android:textColor="@0x7f060352" android:id="@0x7f0a01f0" android:background="@0x7f080088" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:textIsSelectable="false" android:importantForAccessibility="2">
+      </TextView>
+      <include layout="@0x7f0d0097">
+      </include>
+    </LinearLayout>
+    <ViewStub android:layout_gravity="0x11" android:id="@0x7f0a04a0" android:layout="@0x7f0d0096" android:layout_width="-2" android:layout_height="-1">
+    </ViewStub>
+    <ViewStub android:layout_gravity="0x11" android:id="@0x7f0a049f" android:layout="@0x7f0d0094" android:layout_width="0x2801" android:layout_height="-1">
+    </ViewStub>
+    <View android:id="@0x7f0a019b" android:layout_width="0x401" android:layout_height="-1">
+    </View>
+  </LinearLayout>
+</com.alphainventor.filemanager.widget.ActivatableFrameLayout>

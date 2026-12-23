@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <CheckBoxPreference android:title="@0x7f1300c6" android:key="apply_to_all" android:defaultValue="false" app:iconSpaceReserved="false" app:persistent="false">
+  </CheckBoxPreference>
+  <PreferenceCategory android:title="@0x7f1303ee" android:key="settings_view" app:iconSpaceReserved="false">
+    <com.alphainventor.filemanager.RadioGroupPreference android:layout="@0x7f0d0124" android:key="view_type" app:iconSpaceReserved="false">
+    </com.alphainventor.filemanager.RadioGroupPreference>
+    <com.alphainventor.filemanager.RadioGroupPreference android:layout="@0x7f0d011e" android:key="icon_size" app:iconSpaceReserved="false">
+    </com.alphainventor.filemanager.RadioGroupPreference>
+    <CheckBoxPreference android:title="@0x7f1303e8" android:key="hide_grid_filename" android:defaultValue="false" app:iconSpaceReserved="false" app:isPreferenceVisible="false">
+    </CheckBoxPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f1303ea" android:key="settings_sort" app:iconSpaceReserved="false">
+    <ListPreference android:entries="@0x7f03001d" android:title="@0x7f1303ec" android:key="sort_type" android:dialogTitle="@0x7f1303ec" android:entryValues="@0x7f03001e" app:iconSpaceReserved="false">
+    </ListPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f1303e6" android:key="settings_etc" app:iconSpaceReserved="false">
+    <CheckBoxPreference android:title="@0x7f1303e7" android:key="show_hidden" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303ed" android:key="show_thumbnails" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+  </PreferenceCategory>
+</PreferenceScreen>

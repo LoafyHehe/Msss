@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="@0x7f0b0036" android:layout_width="-2" android:layout_height="-1">
+  <include layout="@0x7f0d00ec">
+  </include>
+  <LinearLayout android:orientation="1" android:id="@0x7f0a0326" android:layout_width="-2" android:layout_height="-1">
+    <androidx.fragment.app.FragmentContainerView android:id="@0x7f0a0325" android:paddingLeft="@0x7f0703c9" android:paddingRight="@0x7f0703c9" android:paddingBottom="@0x7f0703c8" android:layout_width="-1" android:layout_height="0x1" android:layout_weight="1.0" android:paddingStart="@0x7f0703c9" android:paddingEnd="@0x7f0703c9">
+    </androidx.fragment.app.FragmentContainerView>
+    <include android:layout_width="-1" android:layout_height="@0x7f0703c6" layout="@0x7f0d00e9">
+    </include>
+  </LinearLayout>
+</LinearLayout>

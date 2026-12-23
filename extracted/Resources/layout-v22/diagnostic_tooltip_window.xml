@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="@0x7f0802ab" android:clipChildren="true" android:layout_width="-1" android:layout_height="-2" android:outlineProvider="0">
+  <ScrollView android:id="@0x7f0a0154" android:padding="0x801" android:layout_width="-2" android:layout_height="-2">
+    <LinearLayout android:orientation="1" android:layout_width="-2" android:layout_height="-2">
+      <TextView android:id="@0x7f0a0156" android:layout_width="-2" android:layout_height="-2" style="?0x01010041">
+      </TextView>
+      <TextView android:id="@0x7f0a0157" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0x801" style="?0x01010042">
+      </TextView>
+    </LinearLayout>
+  </ScrollView>
+  <HorizontalScrollView android:id="@0x7f0a0155" android:background="0x11000000" android:layout_width="-1" android:layout_height="-2">
+    <LinearLayout android:orientation="0" android:paddingLeft="0x401" android:paddingRight="0x401" android:layout_width="-2" android:layout_height="-2" android:paddingHorizontal="0x401">
+      <Button android:textColor="@0x01060012" android:id="@0x7f0a0159" android:layout_width="-2" android:layout_height="-2" android:textAllCaps="false" style="?0x0101032f">
+      </Button>
+      <Button android:textColor="@0x01060012" android:id="@0x7f0a0158" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f1303fb" android:textAllCaps="false" style="?0x0101032f">
+      </Button>
+    </LinearLayout>
+  </HorizontalScrollView>
+</LinearLayout>
