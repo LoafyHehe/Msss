@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" android:drawable="@0x7f0800be">
+  <target android:name="ring_outer" android:animation="@0x7f01001a">
+  </target>
+  <target android:name="ring_outer_path" android:animation="@0x7f01001b">
+  </target>
+  <target android:name="dot_group" android:animation="@0x7f010019">
+  </target>
+</animated-vector>

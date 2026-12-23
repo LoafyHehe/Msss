@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:card_view="http://schemas.android.com/apk/res-auto" android:layout_gravity="0x11" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x801" android:layout_marginTop="0x801" android:layout_marginRight="0x801" card_view:cardBackgroundColor="@0x7f060056" card_view:cardCornerRadius="0x201" card_view:contentPadding="0x401">
+  <LinearLayout android:orientation="1" android:id="@0x7f0a0311" android:paddingTop="0x1401" android:paddingBottom="0x1401" android:layout_width="-1" android:layout_height="-2">
+    <TextView android:textAppearance="?0x01010040" android:layout_gravity="0x11" android:id="@0x7f0a02b9" android:layout_width="-2" android:layout_height="-2">
+    </TextView>
+    <TextView android:textAppearance="?0x01010041" android:layout_gravity="0x11" android:id="@0x7f0a04a1" android:layout_width="-2" android:layout_height="-2">
+    </TextView>
+  </LinearLayout>
+</androidx.cardview.widget.CardView>

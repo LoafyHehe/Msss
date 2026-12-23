@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <com.alphainventor.filemanager.widget.FileListView android:id="@0x7f0a02a7" android:layout_width="-1" android:layout_height="-1" android:checkMark="?0x0101021a" android:divider="@0x7f080142" android:fastScrollEnabled="false">
+  </com.alphainventor.filemanager.widget.FileListView>
+  <com.alphainventor.filemanager.widget.FileGridView android:scrollbarStyle="0x2000000" android:gravity="0x11" android:id="@0x7f0a0240" android:padding="@0x7f0700e7" android:visibility="1" android:layout_width="-1" android:layout_height="-1" android:horizontalSpacing="@0x7f0700e4" android:verticalSpacing="@0x7f0700e9" android:stretchMode="2" android:columnWidth="@0x7f0700df" android:numColumns="-1">
+  </com.alphainventor.filemanager.widget.FileGridView>
+  <RelativeLayout android:id="@0x7f0a0311" android:visibility="1" android:layout_width="-1" android:layout_height="-1">
+    <TextView android:textAppearance="?0x01010040" android:id="@0x7f0a02b9" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f13013a" android:layout_centerInParent="true">
+    </TextView>
+    <TextView android:textAppearance="?0x01010041" android:id="@0x7f0a04a1" android:layout_width="-2" android:layout_height="-2" android:layout_below="@0x7f0a02b9" android:layout_centerHorizontal="true">
+    </TextView>
+  </RelativeLayout>
+</merge>

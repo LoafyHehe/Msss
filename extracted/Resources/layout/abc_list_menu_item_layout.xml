@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.view.menu.ListMenuItemView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="?0x7f040360">
+  <RelativeLayout android:layout_gravity="0x10" android:duplicateParentState="true" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="?0x7f040362" android:layout_marginRight="?0x7f040363" android:layout_weight="1.0">
+    <TextView android:textAppearance="?0x7f040571" android:ellipsize="4" android:id="@0x7f0a04e0" android:fadingEdge="0x1000" android:duplicateParentState="true" android:layout_width="-1" android:layout_height="-2" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+    </TextView>
+    <TextView android:textAppearance="?0x01010042" android:id="@0x7f0a0449" android:duplicateParentState="true" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" android:layout_below="@0x7f0a04e0" android:layout_alignParentLeft="true">
+    </TextView>
+  </RelativeLayout>
+</androidx.appcompat.view.menu.ListMenuItemView>

@@ -1,0 +1,59 @@
+// ByteLab JavaBackend — PRE-LOADED DISK STREAM
+// Target: ax.ca.l (classes.dex)
+
+// ByteLab Fast Java Decompiler (Zero-JADX High-Speed Engine)
+// Source: Dalvik bytecode directly reconstructed into clean Java
+
+package ax.ca;
+
+public class l {
+
+    protected final long a;
+    protected final long b;
+
+    public l(long p0, long p1) {
+        super();
+        this.a = p0;
+        this.b = p1;
+        return;
+    }
+
+    public String a() {
+        String var1 = l$a.b.j(this, true);
+        return var1;
+    }
+
+    public boolean equals(Object p0) {
+        if (p0 == this) {
+            return true;
+        }
+        if (p0 == null) {
+            return false;
+        }
+        Class var1 = p0.getClass();
+        Class var2 = this.getClass();
+        boolean var3 = var1.equals(var2);
+        if (var3) {
+            if (r6 == 0) {
+                if (p0 == null) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    public int hashCode() {
+        Long var1 = Long.valueOf(this.a);
+        Long var2 = Long.valueOf(this.b);
+        new Object[2][0] = var1;
+        new Object[2][1] = var2;
+        int var3 = Arrays.hashCode(new Object[2]);
+        return var3;
+    }
+
+    public String toString() {
+        String var1 = l$a.b.j(this, false);
+        return var1;
+    }
+}

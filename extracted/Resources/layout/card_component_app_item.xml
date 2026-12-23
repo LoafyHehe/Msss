@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:paddingLeft="0x401" android:paddingTop="0x401" android:paddingRight="0x401" android:layout_width="-1" android:layout_height="0x1e01">
+  <ImageView android:id="@0x7f0a0261" android:layout_width="0x1801" android:layout_height="0x1801" android:layout_marginRight="0x801" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:srcCompat="@0x7f080238">
+  </ImageView>
+  <TextView android:textAppearance="?0x01010042" android:textColor="?0x7f040118" android:ellipsize="3" android:id="@0x7f0a0451" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="0x801" android:singleLine="true" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+  </TextView>
+  <TextView android:textAppearance="?0x01010042" android:textColor="@0x7f060355" android:ellipsize="3" android:id="@0x7f0a033a" android:layout_width="-1" android:layout_height="-2" android:singleLine="true" android:layout_toLeftOf="@0x7f0a0451" android:layout_toRightOf="@0x7f0a0261" android:layout_centerVertical="true">
+  </TextView>
+</RelativeLayout>

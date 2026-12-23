@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@0x7f060457" android:layout_width="-2" android:layout_height="-2">
+  <View android:background="0x44666666" android:layout_width="-1" android:layout_height="0x101">
+  </View>
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+    <LinearLayout android:gravity="0x10" android:orientation="0" android:id="@0x7f0a03b9" android:visibility="2" android:layout_width="-1" android:layout_height="0x3001" android:paddingStart="0xc01" android:paddingEnd="0x401">
+      <TextView android:textColor="@0x7f060459" android:ellipsize="3" android:gravity="0x10" android:id="@0x7f0a0126" android:background="@0x7f0800a1" android:layout_width="0x1" android:layout_height="-1" android:text="@0x7f13034d" android:maxLines="2" android:drawablePadding="0x801" android:layout_weight="1.0" app:drawableTint="@0x0106000b">
+      </TextView>
+      <TextView android:textColor="@0x7f06045b" android:id="@0x7f0a03bd" android:layout_width="-2" android:layout_height="-2" android:layout_marginStart="0xc01">
+      </TextView>
+      <ImageButton android:id="@0x7f0a044e" android:background="@0x7f0800a1" android:padding="0xc01" android:layout_width="0x3001" android:layout_height="0x3001" android:contentDescription="@0x7f13034e" android:layout_marginStart="0x401" app:srcCompat="@0x7f0801f2" app:tint="@0x0106000b">
+      </ImageButton>
+    </LinearLayout>
+    <RelativeLayout android:id="@0x7f0a04fa" android:background="@0x7f080094" android:paddingTop="0x201" android:nextFocusRight="@0x7f0a03ab" android:layout_width="-2" android:layout_height="-2">
+      <ProgressBar android:layout_gravity="0x11" android:id="@0x7f0a03ac" android:background="@0x7f06045a" android:layout_width="-1" android:layout_height="@0x7f07006d" android:progressDrawable="@0x7f0802f4" style="@0x7f1403fb">
+      </ProgressBar>
+      <ImageView android:id="@0x7f0a0055" android:layout_width="@0x7f07006c" android:layout_height="@0x7f07006c" android:layout_marginTop="@0x7f07006d" android:scaleType="6" android:layout_alignParentLeft="true" android:contentDescription="@0x7f1300bd" android:layout_alignParentStart="true">
+      </ImageView>
+      <ProgressBar android:id="@0x7f0a03d5" android:padding="0x1001" android:visibility="2" android:layout_width="@0x7f07006c" android:layout_height="@0x7f07006c" android:layout_marginTop="@0x7f07006d" style="@0x7f1403fa">
+      </ProgressBar>
+      <LinearLayout android:orientation="1" android:id="@0x7f0a0112" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="@0x7f070474" android:layout_marginTop="@0x7f07006d" android:layout_toLeftOf="@0x7f0a03ab" android:layout_toRightOf="@0x7f0a0055" android:layout_centerVertical="true" android:layout_marginStart="@0x7f070474" android:layout_toStartOf="@0x7f0a03ab" android:layout_toEndOf="@0x7f0a0055">
+        <TextView android:textAppearance="?0x01010041" android:textColor="@0x7f060459" android:ellipsize="4" android:id="@0x7f0a04e0" android:layout_width="-1" android:layout_height="-2" android:singleLine="true" android:marqueeRepeatLimit="1">
+        </TextView>
+        <TextView android:textAppearance="?0x01010042" android:textColor="@0x7f06045b" android:ellipsize="3" android:id="@0x7f0a0070" android:layout_width="-2" android:layout_height="-2" android:maxLines="1">
+        </TextView>
+        <TextView android:textAppearance="?0x01010042" android:textColor="@0x7f06045b" android:ellipsize="3" android:id="@0x7f0a01e7" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:maxLines="1">
+        </TextView>
+      </LinearLayout>
+      <ImageButton android:id="@0x7f0a03ab" android:background="@0x7f0800a1" android:padding="0x801" android:nextFocusLeft="@0x7f0a04fa" android:layout_width="0x3401" android:layout_height="0x3401" android:layout_marginTop="@0x7f07006d" android:layout_toLeftOf="@0x7f0a0499" android:layout_centerVertical="true" android:layout_alignWithParentIfMissing="true" android:contentDescription="@0x7f130388" android:layout_toStartOf="@0x7f0a0499" android:tintMode="5" app:srcCompat="@0x7f0801e9" app:tint="@0x0106000b">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a0499" android:background="@0x7f0800a1" android:padding="0x801" android:layout_width="0x3401" android:layout_height="0x3401" android:layout_marginTop="@0x7f07006d" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@0x7f13038c" android:layout_alignParentEnd="true" android:tintMode="5" app:srcCompat="@0x7f080214" app:tint="@0x0106000b">
+      </ImageButton>
+    </RelativeLayout>
+  </LinearLayout>
+  <com.alphainventor.filemanager.widget.TouchExclusionSeekBar android:id="@0x7f0a03ad" android:background="@0x00000000" android:paddingLeft="0xc01" android:paddingTop="0x1" android:paddingRight="0xc01" android:paddingBottom="0x1" android:visibility="2" android:layout_width="-1" android:layout_height="0x2801" android:progressDrawable="@0x0106000d" android:thumb="@0x7f0802ef" android:thumbOffset="0x401" android:splitTrack="false" android:thumbTint="@0x7f060082">
+  </com.alphainventor.filemanager.widget.TouchExclusionSeekBar>
+</FrameLayout>

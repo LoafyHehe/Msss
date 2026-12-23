@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <PreferenceCategory android:title="@0x7f130465" android:key="settings_video_player" app:iconSpaceReserved="false">
+    <CheckBoxPreference android:title="@0x7f130450" android:key="use_custom_codec" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <PreferenceScreen android:title="@0x7f130425" android:key="video_subtitles_screen" app:iconSpaceReserved="false">
+      <PreferenceCategory android:title="@0x7f130425" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat android:title="@0x7f130426" android:key="subtitles_on_default" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <Preference android:title="@0x7f130424" android:key="subtitle_size" app:iconSpaceReserved="false">
+        </Preference>
+        <ListPreference android:title="@0x7f130423" android:key="subtitle_language" android:defaultValue="default" app:iconSpaceReserved="false" app:useSimpleSummaryProvider="true">
+        </ListPreference>
+      </PreferenceCategory>
+    </PreferenceScreen>
+    <PreferenceScreen android:title="@0x7f1301d9" android:key="gesture_control_screen" app:iconSpaceReserved="false">
+      <PreferenceCategory android:title="@0x7f1301d9" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat android:title="@0x7f13045d" android:key="use_zoom_gesture" android:summary="@0x7f13045e" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <SwitchPreferenceCompat android:title="@0x7f13045b" android:key="use_volume_gesture" android:summary="@0x7f13045c" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <SwitchPreferenceCompat android:title="@0x7f13044c" android:key="use_brightness_gesture" android:summary="@0x7f13044d" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <SwitchPreferenceCompat android:title="@0x7f13044e" android:key="use_double_speed_gesture" android:summary="@0x7f13044f" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <SwitchPreferenceCompat android:title="@0x7f130451" android:key="use_half_speed_gesture" android:summary="@0x7f130452" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <SwitchPreferenceCompat android:title="@0x7f130459" android:key="use_seek_swipe" android:summary="@0x7f13045a" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <SwitchPreferenceCompat android:title="@0x7f130457" android:key="use_seek_double_tap" android:summary="@0x7f130458" android:defaultValue="true" app:iconSpaceReserved="false">
+        </SwitchPreferenceCompat>
+        <ListPreference android:entries="@0x7f030018" android:title="@0x7f130131" android:key="double_tap_seek_time" android:defaultValue="10" android:entryValues="@0x7f030018" app:iconSpaceReserved="false" app:useSimpleSummaryProvider="true">
+        </ListPreference>
+      </PreferenceCategory>
+    </PreferenceScreen>
+    <ListPreference android:entries="@0x7f030003" android:title="@0x7f130466" android:key="controls_timeout" android:defaultValue="5" android:entryValues="@0x7f030004" app:iconSpaceReserved="false" app:useSimpleSummaryProvider="true">
+    </ListPreference>
+    <SwitchPreferenceCompat android:title="@0x7f1303bb" android:key="resume_playback" android:defaultValue="true" app:iconSpaceReserved="false">
+    </SwitchPreferenceCompat>
+  </PreferenceCategory>
+</PreferenceScreen>

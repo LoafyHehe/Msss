@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alphainventor.filemanager.widget.WindowInsetsFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@0x7f0a03fb" android:background="?0x01010031" android:layout_width="-1" android:layout_height="-1">
+  <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="-1" android:layout_height="-1">
+    <FrameLayout android:id="@0x7f0a04f3" android:layout_width="-1" android:layout_height="?0x7f040005" app:layout_constraintBottom_toTopOf="@0x7f0a022d" app:layout_constraintTop_toTopOf="0">
+    </FrameLayout>
+    <FrameLayout android:id="@0x7f0a022d" android:layout_width="-1" android:layout_height="0x1" app:layout_constraintBottom_toTopOf="@0x7f0a0394" app:layout_constraintTop_toBottomOf="@0x7f0a04f3">
+    </FrameLayout>
+    <com.alphainventor.filemanager.widget.BlockTouchView android:id="@0x7f0a0395" android:visibility="2" android:layout_width="-1" android:layout_height="@0x7f070057" android:importantForAccessibility="2" app:layout_constraintBottom_toTopOf="@0x7f0a0394">
+    </com.alphainventor.filemanager.widget.BlockTouchView>
+    <include android:id="@0x7f0a0394" android:layout_width="-1" android:layout_height="-2" app:layout_constraintBottom_toTopOf="@0x7f0a03ae" app:layout_constraintTop_toBottomOf="@0x7f0a022d" layout="@0x7f0d00be">
+    </include>
+    <include android:id="@0x7f0a03ae" android:layout_width="-1" android:layout_height="-2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@0x7f0a0394" layout="@0x7f0d0116">
+    </include>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <View android:id="@0x7f0a017b" android:layout_width="-1" android:layout_height="-1">
+  </View>
+</com.alphainventor.filemanager.widget.WindowInsetsFrameLayout>

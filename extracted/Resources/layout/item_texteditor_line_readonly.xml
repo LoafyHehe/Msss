@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EditText xmlns:android="http://schemas.android.com/apk/res/android" android:textSize="0xe02" android:typeface="3" android:gravity="0x800033" android:id="@0x7f0a018a" android:background="@0x00000000" android:paddingLeft="0x801" android:paddingRight="0x801" android:layout_width="-1" android:layout_height="-2" android:layout_margin="0x1" android:editable="false" android:inputType="0x0" android:textIsSelectable="true">
+</EditText>

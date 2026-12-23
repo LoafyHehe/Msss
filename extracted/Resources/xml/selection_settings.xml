@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <PreferenceCategory android:title="@0x7f1303a9" android:key="settings_recycle_bin" app:iconSpaceReserved="false">
+    <CheckBoxPreference android:title="@0x7f130456" android:key="use_recycle_bin" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303a7" android:key="recycle_bin_confirmation_2" android:dependency="use_recycle_bin" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+  </PreferenceCategory>
+  <PreferenceCategory android:title="@0x7f1303f1" android:key="show_advacned_menus" app:iconSpaceReserved="false">
+    <CheckBoxPreference android:title="@0x7f130277" android:key="show_add_to_favorite" android:defaultValue="true" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f13027b" android:key="show_add_to_home_screen" android:defaultValue="@0x7f050003" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1303e9" android:key="show_hide_unhide" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+    <CheckBoxPreference android:title="@0x7f1302a4" android:key="show_open_as" android:defaultValue="false" app:iconSpaceReserved="false">
+    </CheckBoxPreference>
+  </PreferenceCategory>
+</PreferenceScreen>

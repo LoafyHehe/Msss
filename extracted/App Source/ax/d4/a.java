@@ -1,0 +1,57 @@
+// ByteLab JavaBackend — PRE-LOADED DISK STREAM
+// Target: ax.d4.a (classes.dex)
+
+// ByteLab Fast Java Decompiler (Zero-JADX High-Speed Engine)
+// Source: Dalvik bytecode directly reconstructed into clean Java
+
+package ax.d4;
+
+import ax.k3.i;
+
+final class a extends i implements e {
+
+    private final long h;
+    private final int i;
+    private final int j;
+    private final boolean k;
+    private final long l;
+
+    public a(long p0, long p1, int p2, int p3, boolean p4) {
+        super(p0, p1, p2, p3, p4);
+        this.h = p1;
+        this.i = p2;
+        this.j = p3;
+        this.k = p4;
+        if (p2 != 0) {
+        }
+        this.l = -1L;
+        return;
+    }
+
+    public a(long p0, long p1, d0$a p2, boolean p3) {
+        this(p0, p1, p2.f, p2.c, p3);
+        return;
+    }
+
+    public a d(long p0) {
+        a var1 = new a(p0, this.h, this.i, this.j, this.k);
+        return var1;
+    }
+
+    public long e() {
+        return this.l;
+    }
+
+    public long f() {
+        return this.h;
+    }
+
+    public long i(long p0) {
+        long var1 = this.b(p0);
+        return var1;
+    }
+
+    public int m() {
+        return this.i;
+    }
+}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:scrollbarStyle="0x2000000" android:layout_width="-1" android:layout_height="-1" android:fadeScrollbars="false" style="@0x7f1403bc">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+    <ProgressBar android:id="@0x7f0a0273" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:indeterminate="true" style="?0x01010078">
+    </ProgressBar>
+    <LinearLayout android:orientation="0" android:id="@0x7f0a033b" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x201">
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f1300e9" android:layout_weight="3.0">
+      </TextView>
+      <TextView android:textAppearance="@0x7f14023c" android:textStyle="0x1" android:textColor="@0x7f060356" android:id="@0x7f0a0068" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_weight="7.0" android:textIsSelectable="false">
+      </TextView>
+    </LinearLayout>
+    <LinearLayout android:orientation="0" android:id="@0x7f0a0455" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x201">
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f1300f8" android:layout_weight="3.0">
+      </TextView>
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:id="@0x7f0a020f" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_weight="7.0" android:textIsSelectable="false">
+      </TextView>
+    </LinearLayout>
+    <LinearLayout android:orientation="0" android:id="@0x7f0a013a" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x201">
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f1300e8" android:layout_weight="3.0">
+      </TextView>
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:id="@0x7f0a01eb" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_weight="7.0" android:textIsSelectable="false">
+      </TextView>
+    </LinearLayout>
+    <LinearLayout android:orientation="0" android:id="@0x7f0a01e1" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x201">
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:id="@0x7f0a01e2" android:layout_width="0x1" android:layout_height="-2" android:layout_weight="3.0">
+      </TextView>
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:id="@0x7f0a01e3" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_weight="7.0" android:textIsSelectable="true">
+      </TextView>
+    </LinearLayout>
+    <LinearLayout android:orientation="0" android:id="@0x7f0a01e4" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x201">
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:id="@0x7f0a01e5" android:layout_width="0x1" android:layout_height="-2" android:layout_weight="3.0">
+      </TextView>
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:id="@0x7f0a01e6" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_weight="7.0" android:textIsSelectable="false">
+      </TextView>
+    </LinearLayout>
+    <LinearLayout android:orientation="0" android:id="@0x7f0a027e" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x201">
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f1300e5" android:layout_weight="3.0">
+      </TextView>
+      <TextView android:textAppearance="@0x7f14023c" android:textColor="@0x7f060356" android:layout_gravity="0x10" android:id="@0x7f0a027f" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x401" android:layout_weight="7.0" android:textIsSelectable="false">
+      </TextView>
+    </LinearLayout>
+    <TextView android:textAppearance="@0x7f14023c" android:textStyle="0x1" android:textColor="@0x7f060356" android:id="@0x7f0a0322" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x401" android:text="@0x7f1302f1" android:textIsSelectable="false">
+    </TextView>
+    <Button android:id="@0x7f0a00b8" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x801" android:text="@0x7f130299" style="@0x7f1404f5">
+    </Button>
+    <Button android:id="@0x7f0a00b5" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x401" android:layout_marginBottom="0x1401" android:text="@0x7f1300c7" style="@0x7f140150">
+    </Button>
+  </LinearLayout>
+</ScrollView>

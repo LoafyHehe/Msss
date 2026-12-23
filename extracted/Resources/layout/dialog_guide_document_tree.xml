@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" style="@0x7f1403bc">
+    <TextView android:textColor="@0x7f060471" android:id="@0x7f0a0170" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="0x401">
+    </TextView>
+    <TextView android:textColor="@0x7f060355" android:id="@0x7f0a0254" android:layout_width="-1" android:layout_height="-2">
+    </TextView>
+    <LinearLayout android:orientation="1" android:id="@0x7f0a0171" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x401">
+      <TextView android:textColor="@0x7f060471" android:id="@0x7f0a0255" android:visibility="2" android:layout_width="-1" android:layout_height="-2">
+      </TextView>
+      <TextView android:id="@0x7f0a0256" android:layout_width="-1" android:layout_height="-2">
+      </TextView>
+      <TextView android:id="@0x7f0a0257" android:layout_width="-1" android:layout_height="-2">
+      </TextView>
+      <TextView android:id="@0x7f0a0258" android:layout_width="-1" android:layout_height="-2">
+      </TextView>
+    </LinearLayout>
+    <ImageView android:id="@0x7f0a024b" android:background="0xffff0000" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x801" android:src="@0x7f08014a" android:scaleType="3" android:adjustViewBounds="true" android:contentDescription="@0x7f13011f">
+    </ImageView>
+  </LinearLayout>
+</ScrollView>

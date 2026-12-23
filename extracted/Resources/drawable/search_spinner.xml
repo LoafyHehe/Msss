@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-rotate xmlns:android="http://schemas.android.com/apk/res/android" android:drawable="@0x7f0802ff" android:pivotX="0x40000030" android:pivotY="0x40000030">
+</animated-rotate>
