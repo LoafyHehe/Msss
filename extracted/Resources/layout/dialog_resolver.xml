@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1" style="@0x7f1403bc">
-  <view android:id="@0x7f0a02a7" android:scrollbars="0x200" android:fadingEdge="0x0" android:clipToPadding="false" android:layout_width="-1" android:layout_height="0x1" android:cacheColorHint="@0x00000000" android:divider="?0x7f040359" android:choiceMode="1" android:layout_weight="1.0" android:overScrollMode="1" android:textAlignment="5" app:paddingBottomNoButtons="@0x7f070020" app:paddingTopNoTitle="@0x7f070021" class="androidx.appcompat.app.AlertController$RecycleListView" style="@0x7f1403f4">
-  </view>
-</LinearLayout>

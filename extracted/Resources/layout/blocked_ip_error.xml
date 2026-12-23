@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:orientation="1" android:background="@0x0106000b" android:layout_width="-1" android:layout_height="-1" android:fillViewport="true">
-  <LinearLayout android:gravity="0x11" android:layout_gravity="0x11" android:orientation="1" android:paddingLeft="0x2801" android:paddingTop="0xa01" android:paddingRight="0x2801" android:paddingBottom="0x2801" android:layout_width="-1" android:layout_height="-2">
-    <TextView android:gravity="0x1" android:id="@0x7f0a049a" android:paddingBottom="0x1401" android:layout_width="-1" android:layout_height="-2" android:text="@0x7f130045" android:singleLine="false" style="@0x7f1402d8">
-    </TextView>
-    <Button android:id="@0x7f0a0359" android:paddingLeft="0x1401" android:paddingRight="0x1401" android:layout_width="-1" android:layout_height="-2" android:layout_marginBottom="0xa01" android:text="@0x7f13005c" style="@0x7f1402d9">
-    </Button>
-  </LinearLayout>
-</ScrollView>

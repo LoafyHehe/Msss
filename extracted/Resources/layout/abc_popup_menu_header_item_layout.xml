@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:paddingLeft="0x1001" android:paddingRight="0x1001" android:layout_width="-1" android:layout_height="?0x7f0401e7" android:minWidth="0xc401">
-  <TextView android:textAppearance="?0x7f040573" android:ellipsize="4" android:layout_gravity="0x10" android:id="@0x01020016" android:fadingEdge="0x1000" android:layout_width="-1" android:layout_height="-2" android:singleLine="true" android:textAlignment="5">
-  </TextView>
-</FrameLayout>

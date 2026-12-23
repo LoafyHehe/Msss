@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:textAppearance="?0x01010041" android:textColor="?0x01010036" android:ellipsize="4" android:gravity="0x10" android:id="@0x7f0a02a0" android:paddingLeft="0xf01" android:paddingRight="0xf01" android:fadingEdge="0x1000" android:layout_width="-2" android:layout_height="-2" android:minHeight="?0x7f04035e" android:singleLine="true" android:paddingStart="0xf01" android:paddingEnd="0xf01">
-</TextView>
