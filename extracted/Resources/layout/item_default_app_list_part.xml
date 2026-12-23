@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x601" android:layout_marginBottom="0x601">
+  <ImageView android:id="@0x7f0a0261" android:layout_width="0x2c01" android:layout_height="0x2c01" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </ImageView>
+  <TextView android:textAppearance="?0x01010041" android:textColor="?0x01010036" android:ellipsize="4" android:gravity="0x10" android:id="@0x7f0a0049" android:fadingEdge="0x1000" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x801" android:singleLine="true" android:layout_marginStart="0x801" app:layout_constraintBottom_toTopOf="@0x7f0a0068" app:layout_constraintStart_toEndOf="@0x7f0a0261" app:layout_constraintTop_toTopOf="0">
+  </TextView>
+  <TextView android:textAppearance="?0x01010042" android:textColor="?0x01010038" android:ellipsize="4" android:gravity="0x10" android:id="@0x7f0a0068" android:fadingEdge="0x1000" android:layout_width="0x1" android:layout_height="-2" android:layout_marginLeft="0x801" android:singleLine="true" android:layout_marginStart="0x801" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toEndOf="@0x7f0a0261" app:layout_constraintTop_toBottomOf="@0x7f0a0049">
+  </TextView>
+  <ImageButton android:id="@0x7f0a00fc" android:background="@0x7f08009d" android:layout_width="0x2401" android:layout_height="0x2401" android:contentDescription="@0x7f130282" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0" app:srcCompat="@0x7f080191" app:tint="@0x7f060471">
+  </ImageButton>
+</androidx.constraintlayout.widget.ConstraintLayout>

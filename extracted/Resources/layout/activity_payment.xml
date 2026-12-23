@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alphainventor.filemanager.widget.WindowInsetsFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@0x7f0a03fb" android:background="?0x01010031" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+    <androidx.appcompat.widget.Toolbar android:id="@0x7f0a04f2" android:layout_width="-1" android:layout_height="?0x7f040005" android:minHeight="?0x7f040005" app:navigationContentDescription="@0x7f130001" style="@0x7f1403ad">
+    </androidx.appcompat.widget.Toolbar>
+    <View android:background="@0x7f060028" android:layout_width="-1" android:layout_height="0x101">
+    </View>
+    <RelativeLayout android:background="?0x01010031" android:layout_width="-1" android:layout_height="-1">
+      <ScrollView android:id="@0x7f0a0409" android:layout_width="-1" android:layout_height="-1" android:fadeScrollbars="false">
+        <LinearLayout android:orientation="1" android:id="@0x7f0a039a" android:layout_width="-1" android:layout_height="-1">
+          <LinearLayout android:orientation="1" android:id="@0x7f0a04a6" android:layout_width="-1" android:layout_height="-2">
+            <RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x1401" android:layout_marginTop="0x401" android:layout_marginRight="0x1401" android:layout_marginBottom="0x501">
+              <TextView android:textAppearance="?0x01010041" android:layout_gravity="0x800005" android:id="@0x7f0a04a9" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="0x101" android:layout_marginBottom="0xfffffe01" android:layout_alignParentRight="true" android:layout_marginEnd="0x101" android:layout_alignParentEnd="true">
+              </TextView>
+              <TextView android:textAppearance="?0x01010040" android:id="@0x7f0a04aa" android:layout_width="-2" android:layout_height="-2" android:layout_below="@0x7f0a04a9" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+              </TextView>
+              <TextView android:textAppearance="?0x01010040" android:layout_width="-1" android:layout_height="-2" android:layout_marginRight="0x401" android:text="@0x7f130380" android:singleLine="true" android:layout_toLeftOf="@0x7f0a04aa" android:layout_below="@0x7f0a04a9" android:layout_alignParentLeft="true" android:layout_alignWithParentIfMissing="true" android:layout_marginEnd="0x401" android:layout_toStartOf="@0x7f0a04aa" android:layout_alignParentStart="true">
+              </TextView>
+            </RelativeLayout>
+            <TextView android:textAppearance="?0x01010042" android:gravity="0x10" android:id="@0x7f0a04a7" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x1401" android:layout_marginRight="0x1401" android:layout_marginBottom="0x501" android:text="@0x7f130381">
+            </TextView>
+            <LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x501" android:layout_marginRight="0x501">
+              <Button android:gravity="0x11" android:id="@0x7f0a04a5" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f13037b" android:layout_weight="1.0" style="@0x7f1404f5">
+              </Button>
+              <Button android:gravity="0x11" android:id="@0x7f0a04a8" android:visibility="2" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f13037c" android:layout_weight="1.0" style="@0x7f1404f5">
+              </Button>
+              <Button android:gravity="0x11" android:id="@0x7f0a04ab" android:visibility="2" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f13037f" android:layout_weight="1.0" style="@0x7f1404f5">
+              </Button>
+            </LinearLayout>
+            <View android:background="0xff888888" android:layout_width="-1" android:layout_height="@0x7f070399" android:layout_margin="0x601">
+            </View>
+          </LinearLayout>
+          <LinearLayout android:orientation="1" android:id="@0x7f0a035e" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x401">
+            <RelativeLayout android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x1401" android:layout_marginTop="0x401" android:layout_marginRight="0x1401" android:layout_marginBottom="0x501">
+              <TextView android:textAppearance="?0x01010041" android:layout_gravity="0x800005" android:id="@0x7f0a0361" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="0x101" android:layout_marginBottom="0xfffffe01" android:layout_alignParentRight="true" android:layout_marginEnd="0x101" android:layout_alignParentEnd="true">
+              </TextView>
+              <TextView android:textAppearance="?0x01010040" android:id="@0x7f0a0362" android:layout_width="-2" android:layout_height="-2" android:layout_below="@0x7f0a0361" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+              </TextView>
+              <TextView android:textAppearance="?0x01010040" android:layout_width="-1" android:layout_height="-2" android:layout_marginRight="0x401" android:text="@0x7f13037d" android:singleLine="true" android:layout_toLeftOf="@0x7f0a0362" android:layout_below="@0x7f0a0361" android:layout_alignParentLeft="true" android:layout_alignWithParentIfMissing="true" android:layout_marginEnd="0x401" android:layout_toStartOf="@0x7f0a0362" android:layout_alignParentStart="true">
+              </TextView>
+            </RelativeLayout>
+            <TextView android:textAppearance="?0x01010042" android:gravity="0x10" android:id="@0x7f0a035f" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x1401" android:layout_marginRight="0x1401" android:layout_marginBottom="0x501" android:text="@0x7f13037e">
+            </TextView>
+            <LinearLayout android:orientation="0" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x501" android:layout_marginRight="0x501">
+              <Button android:gravity="0x11" android:id="@0x7f0a035d" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f13037b" android:layout_weight="1.0" style="@0x7f1404f5">
+              </Button>
+              <Button android:gravity="0x11" android:id="@0x7f0a0360" android:visibility="2" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f13037c" android:layout_weight="1.0" style="@0x7f1404f5">
+              </Button>
+              <Button android:gravity="0x11" android:id="@0x7f0a0363" android:visibility="2" android:layout_width="0x1" android:layout_height="-2" android:text="@0x7f13037f" android:layout_weight="1.0" style="@0x7f1404f5">
+              </Button>
+            </LinearLayout>
+            <View android:background="0xff888888" android:layout_width="-1" android:layout_height="@0x7f070399" android:layout_margin="0x601">
+            </View>
+          </LinearLayout>
+          <LinearLayout android:orientation="1" android:id="@0x7f0a039b" android:layout_width="-1" android:layout_height="-2">
+            <TextView android:textAppearance="?0x01010040" android:id="@0x7f0a039c" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x1401" android:layout_marginTop="0x1401" android:layout_marginRight="0x1401" android:layout_marginBottom="0x501" android:text="@0x7f130442">
+            </TextView>
+            <TextView android:textAppearance="?0x01010041" android:id="@0x7f0a039d" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x1401" android:layout_marginTop="0x501" android:layout_marginRight="0x1401" android:layout_marginBottom="0x501">
+            </TextView>
+            <Button android:gravity="0x11" android:id="@0x7f0a02ba" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0xf01" android:layout_marginRight="0xf01" android:text="@0x7f13025c" style="@0x7f1404f5">
+            </Button>
+          </LinearLayout>
+          <TextView android:textAppearance="?0x01010040" android:paddingLeft="0x1401" android:paddingRight="0x1401" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x1401" android:text="@0x7f130443">
+          </TextView>
+          <LinearLayout android:orientation="0" android:paddingLeft="0x1401" android:paddingRight="0x1401" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="0x1401">
+            <ImageView android:layout_gravity="0x11" android:layout_width="0x2401" android:layout_height="-2" android:scaleType="2" app:srcCompat="@0x7f080181">
+            </ImageView>
+            <LinearLayout android:orientation="1" android:layout_width="0x1" android:layout_height="-2" android:layout_weight="1.0">
+              <TextView android:textAppearance="?0x01010041" android:textColor="@0x7f060355" android:layout_width="-1" android:layout_height="-2" android:text="@0x7f1301b0">
+              </TextView>
+              <TextView android:textAppearance="?0x01010042" android:layout_width="-1" android:layout_height="-2" android:text="@0x7f1301af">
+              </TextView>
+            </LinearLayout>
+          </LinearLayout>
+          <LinearLayout android:orientation="0" android:paddingLeft="0x1401" android:paddingRight="0x1401" android:layout_width="-1" android:layout_height="-1" android:layout_marginTop="0x1401">
+            <ImageView android:layout_gravity="0x11" android:layout_width="0x2401" android:layout_height="-2" android:scaleType="2" app:srcCompat="@0x7f0801dd">
+            </ImageView>
+            <LinearLayout android:orientation="1" android:layout_width="0x1" android:layout_height="-2" android:layout_weight="1.0">
+              <TextView android:textAppearance="?0x01010041" android:textColor="@0x7f060355" android:layout_width="-1" android:layout_height="-2" android:text="@0x7f1301b4">
+              </TextView>
+              <TextView android:textAppearance="?0x01010042" android:layout_width="-1" android:layout_height="-2" android:text="@0x7f1301b3">
+              </TextView>
+            </LinearLayout>
+          </LinearLayout>
+        </LinearLayout>
+      </ScrollView>
+      <RelativeLayout android:id="@0x7f0a019f" android:visibility="2" android:layout_width="-1" android:layout_height="-1">
+        <TextView android:textAppearance="?0x01010041" android:textColor="@0x7f060471" android:gravity="0x11" android:id="@0x7f0a01a0" android:paddingLeft="0x1e01" android:paddingRight="0x1e01" android:paddingBottom="0xa01" android:layout_width="-1" android:layout_height="-2" android:layout_centerInParent="true">
+        </TextView>
+        <TextView android:gravity="0x11" android:id="@0x7f0a01a1" android:paddingLeft="0x1e01" android:paddingRight="0x1e01" android:paddingBottom="0xa01" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_below="@0x7f0a01a0">
+        </TextView>
+        <Button android:id="@0x7f0a03f2" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f1303bc" android:layout_below="@0x7f0a01a1" android:layout_centerHorizontal="true" style="@0x7f1404f5">
+        </Button>
+      </RelativeLayout>
+      <com.google.android.material.progressindicator.CircularProgressIndicator android:id="@0x7f0a03d5" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:indeterminate="true" android:layout_centerInParent="true">
+      </com.google.android.material.progressindicator.CircularProgressIndicator>
+    </RelativeLayout>
+  </LinearLayout>
+</com.alphainventor.filemanager.widget.WindowInsetsFrameLayout>

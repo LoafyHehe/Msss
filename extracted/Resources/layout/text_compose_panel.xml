@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x10" android:orientation="0" android:id="@0x7f0a0386" android:layout_width="-2" android:layout_height="-1">
+  <HorizontalScrollView android:id="@0x7f0a0385" android:layout_width="-2" android:layout_height="-1">
+    <LinearLayout android:gravity="0x10" android:orientation="0" android:layout_width="-2" android:layout_height="-1">
+      <ImageButton android:id="@0x7f0a0384" android:background="?0x0101030e" android:layout_width="0x2d01" android:layout_height="0x2d01" android:src="@0x7f0802f9" android:contentDescription="@0x0104000d">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a0380" android:background="?0x0101030e" android:layout_width="0x2d01" android:layout_height="0x2d01" android:src="@0x7f0802f5" android:contentDescription="@0x01040001">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a0383" android:background="?0x0101030e" android:layout_width="0x2d01" android:layout_height="0x2d01" android:src="@0x7f0802f7" android:contentDescription="@0x0104000b">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a0382" android:background="?0x0101030e" android:layout_width="0x2d01" android:layout_height="0x2d01" android:src="@0x7f0800ec" android:contentDescription="@0x7f130400">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a0381" android:background="?0x0101030e" android:layout_width="0x2d01" android:layout_height="0x2d01" android:src="@0x7f0802f6" android:contentDescription="@0x01040003">
+      </ImageButton>
+    </LinearLayout>
+  </HorizontalScrollView>
+</LinearLayout>

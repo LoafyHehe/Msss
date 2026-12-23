@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="-1" android:layout_height="-1">
+    <TextView android:textSize="0x1002" android:textColor="@0x7f06047d" android:gravity="0x11" android:id="@0x7f0a03e0" android:background="@0x7f080096" android:padding="0x501" android:layout_width="-1" android:layout_height="-2" app:layout_constraintBottom_toTopOf="@0x7f0a02a7" app:layout_constraintTop_toTopOf="0">
+    </TextView>
+    <com.alphainventor.filemanager.widget.FileListView android:id="@0x7f0a02a7" android:layout_width="-1" android:layout_height="0x1" android:divider="@0x7f080142" app:layout_constraintBottom_toTopOf="@0x7f0a0462" app:layout_constraintTop_toBottomOf="@0x7f0a03e0">
+    </com.alphainventor.filemanager.widget.FileListView>
+    <LinearLayout android:orientation="1" android:id="@0x7f0a0192" android:visibility="2" android:layout_width="-1" android:layout_height="-2" app:layout_constraintBottom_toTopOf="@0x7f0a0462" app:layout_constraintTop_toBottomOf="@0x7f0a03e0">
+      <TextView android:textAppearance="?0x01010040" android:textColor="@0x7f060355" android:gravity="0x11" android:id="@0x7f0a0350" android:layout_width="-1" android:layout_height="-2" android:text="@0x7f130359">
+      </TextView>
+      <Button android:gravity="0x11" android:layout_gravity="0x11" android:id="@0x7f0a00c1" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0x401" android:text="@0x7f130301" style="@0x7f1404f7">
+      </Button>
+    </LinearLayout>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@0x7f0a0462" android:layout_width="-1" android:layout_height="-2" app:layout_constraintBottom_toTopOf="@0x7f0a0092" app:layout_constraintTop_toBottomOf="@0x7f0a02a7">
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <com.alphainventor.filemanager.widget.BlockTouchView android:id="@0x7f0a009d" android:visibility="2" android:layout_width="-1" android:layout_height="@0x7f070057" android:importantForAccessibility="2" app:layout_constraintBottom_toTopOf="@0x7f0a0092">
+    </com.alphainventor.filemanager.widget.BlockTouchView>
+    <include android:id="@0x7f0a0092" android:layout_width="-1" android:layout_height="-2" app:layout_constraintBottom_toTopOf="@0x7f0a022f" app:layout_constraintTop_toBottomOf="@0x7f0a0462" layout="@0x7f0d00be">
+    </include>
+    <FrameLayout android:id="@0x7f0a022f" android:layout_width="-1" android:layout_height="-2" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@0x7f0a0092">
+    </FrameLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.alphainventor.filemanager.widget.RefreshProgressBar android:id="@0x7f0a03dd" android:visibility="2" android:layout_width="-1" android:layout_height="0x401" app:barHeight="0x1400021">
+  </com.alphainventor.filemanager.widget.RefreshProgressBar>
+</RelativeLayout>

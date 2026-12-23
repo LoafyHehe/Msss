@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@0x7f0a0245" android:layout_width="-1" android:layout_height="0x1" android:layout_weight="1.0">
+      <com.alphainventor.filemanager.widget.DesktopGridView android:scrollbarStyle="0x2000000" android:gravity="0x11" android:id="@0x7f0a0240" android:padding="@0x7f0700ab" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1" android:horizontalSpacing="@0x7f0700a9" android:verticalSpacing="0x501" android:stretchMode="2" android:columnWidth="@0x7f0700a8" android:numColumns="-1">
+      </com.alphainventor.filemanager.widget.DesktopGridView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@0x7f0a0462" android:layout_width="-1" android:layout_height="-2">
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <FrameLayout android:id="@0x7f0a022f" android:layout_width="-1" android:layout_height="0x1">
+    </FrameLayout>
+  </LinearLayout>
+  <com.alphainventor.filemanager.widget.RefreshProgressBar android:id="@0x7f0a03dd" android:visibility="2" android:layout_width="-1" android:layout_height="0x401" app:barHeight="0x1400021">
+  </com.alphainventor.filemanager.widget.RefreshProgressBar>
+</RelativeLayout>

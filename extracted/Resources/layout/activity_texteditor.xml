@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alphainventor.filemanager.widget.WindowInsetsFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@0x7f0a03fb" android:background="?0x01010031" android:layout_width="-1" android:layout_height="-1">
+  <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+    <androidx.appcompat.widget.Toolbar android:id="@0x7f0a04f2" android:layout_width="-1" android:layout_height="?0x7f040005" android:minHeight="?0x7f040005" app:navigationContentDescription="@0x7f130001" style="@0x7f1403ad">
+    </androidx.appcompat.widget.Toolbar>
+    <include layout="@0x7f0d0137">
+    </include>
+    <View android:background="@0x7f060028" android:layout_width="-1" android:layout_height="0x101">
+    </View>
+    <RelativeLayout android:paddingLeft="0x801" android:paddingTop="0x501" android:paddingRight="0x801" android:clipChildren="false" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1" android:paddingStart="0x801" android:paddingEnd="0x801">
+      <com.alphainventor.filemanager.texteditor.TextEditorView android:id="@0x7f0a04ce" android:layout_width="-1" android:layout_height="-1">
+      </com.alphainventor.filemanager.texteditor.TextEditorView>
+      <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@0x7f0a03d5" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginLeft="0x2001" android:layout_marginRight="0x2001" android:indeterminate="true" android:layout_centerInParent="true" app:indicatorColor="?0x7f040118" app:trackCornerRadius="0x401" app:trackThickness="0xa01">
+      </com.google.android.material.progressindicator.LinearProgressIndicator>
+    </RelativeLayout>
+  </LinearLayout>
+</com.alphainventor.filemanager.widget.WindowInsetsFrameLayout>

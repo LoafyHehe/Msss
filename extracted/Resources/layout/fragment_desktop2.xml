@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <RelativeLayout android:id="@0x7f0a00da" android:background="@0x7f0600bb" android:layout_width="-1" android:layout_height="0xc001">
+    <ImageView android:layout_width="-1" android:layout_height="-2" android:scaleType="1" android:layout_alignParentBottom="true" app:srcCompat="@0x7f0800a2">
+    </ImageView>
+    <RelativeLayout android:id="@0x7f0a00db" android:layout_width="-1" android:layout_height="0xb401">
+      <com.alphainventor.filemanager.widget.NoChildScrollViewPager android:id="@0x7f0a00dd" android:layout_width="-1" android:layout_height="0x8c01">
+      </com.alphainventor.filemanager.widget.NoChildScrollViewPager>
+      <com.google.android.material.tabs.TabLayout android:id="@0x7f0a00dc" android:background="@0x7f0604c3" android:layout_width="-1" android:layout_height="0x2801" android:layout_alignParentBottom="true" app:tabBackground="@0x7f080299" app:tabGravity="1" app:tabIndicatorHeight="0x1" app:tabMinWidth="0x1e01">
+      </com.google.android.material.tabs.TabLayout>
+    </RelativeLayout>
+  </RelativeLayout>
+  <com.google.android.material.tabs.TabLayout android:id="@0x7f0a04b5" android:background="@0x7f080083" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0xfffff401" app:tabGravity="0" app:tabIndicatorColor="@0x7f0600c1" app:tabIndicatorHeight="0x401" app:tabMode="1" app:tabSelectedTextColor="@0x7f0600c3" app:tabTextColor="@0x7f0600c2">
+  </com.google.android.material.tabs.TabLayout>
+  <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@0x7f0a0245" android:layout_width="-1" android:layout_height="0x1">
+  </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  <com.alphainventor.filemanager.widget.NoChildScrollViewPager android:id="@0x7f0a04b7" android:layout_width="-1" android:layout_height="0x1" android:layout_weight="1.0">
+    <com.alphainventor.filemanager.widget.DesktopGridView android:scrollbarStyle="0x2000000" android:gravity="0x11" android:id="@0x7f0a0241" android:padding="@0x7f0700ab" android:clipToPadding="false" android:layout_width="-1" android:layout_height="0x1" android:horizontalSpacing="@0x7f0700a9" android:verticalSpacing="0x501" android:stretchMode="2" android:columnWidth="@0x7f0700a2" android:numColumns="-1">
+    </com.alphainventor.filemanager.widget.DesktopGridView>
+    <com.alphainventor.filemanager.widget.DesktopGridView android:scrollbarStyle="0x2000000" android:gravity="0x11" android:id="@0x7f0a0242" android:padding="@0x7f0700ab" android:clipToPadding="false" android:layout_width="-1" android:layout_height="0x1" android:horizontalSpacing="@0x7f0700a9" android:verticalSpacing="0x501" android:stretchMode="2" android:columnWidth="@0x7f0700a2" android:numColumns="-1">
+    </com.alphainventor.filemanager.widget.DesktopGridView>
+    <com.alphainventor.filemanager.widget.DesktopGridView android:scrollbarStyle="0x2000000" android:gravity="0x11" android:id="@0x7f0a0243" android:padding="@0x7f0700ab" android:clipToPadding="false" android:layout_width="-1" android:layout_height="0x1" android:horizontalSpacing="@0x7f0700a9" android:verticalSpacing="0x501" android:stretchMode="2" android:columnWidth="@0x7f0700a2" android:numColumns="-1">
+    </com.alphainventor.filemanager.widget.DesktopGridView>
+  </com.alphainventor.filemanager.widget.NoChildScrollViewPager>
+  <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@0x7f0a0462" android:layout_width="-1" android:layout_height="-2">
+  </androidx.coordinatorlayout.widget.CoordinatorLayout>
+  <FrameLayout android:id="@0x7f0a022f" android:layout_width="-1" android:layout_height="0x1">
+  </FrameLayout>
+</LinearLayout>

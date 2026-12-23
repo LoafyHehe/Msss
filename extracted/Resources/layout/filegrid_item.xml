@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.alphainventor.filemanager.widget.ActivatableFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:padding="0x201" android:descendantFocusability="2" android:layout_width="-1" android:layout_height="-2" style="@0x7f140564">
+  <LinearLayout android:gravity="0x1" android:orientation="1" android:id="@0x7f0a028f" android:layout_width="-1" android:layout_height="-1">
+    <FrameLayout android:id="@0x7f0a0262" android:layout_width="-1" android:layout_height="-2">
+      <com.alphainventor.filemanager.widget.SquareImageView android:id="@0x7f0a0261" android:layout_width="-1" android:layout_height="-2" android:scaleType="6">
+      </com.alphainventor.filemanager.widget.SquareImageView>
+      <ImageView android:layout_gravity="0x11" android:id="@0x7f0a02bc" android:visibility="2" android:layout_width="0x1401" android:layout_height="0x1401" android:src="@0x7f0801b8" android:scaleType="7">
+      </ImageView>
+      <include layout="@0x7f0d0092">
+      </include>
+      <ProgressBar android:layout_gravity="0x50" android:id="@0x7f0a03ac" android:background="@0x7f06003b" android:visibility="2" android:layout_width="-1" android:layout_height="0x601" android:progressDrawable="@0x7f0802f4" style="@0x7f1403fb">
+      </ProgressBar>
+      <ImageView android:id="@0x7f0a0449" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="6" app:srcCompat="@0x7f080223">
+      </ImageView>
+      <ImageView android:layout_gravity="0x800053" android:id="@0x7f0a02ad" android:background="@0x7f080098" android:padding="0x101" android:visibility="2" android:layout_width="0x1201" android:layout_height="0x1201">
+      </ImageView>
+      <ImageView android:layout_gravity="0x800055" android:id="@0x7f0a04a2" android:background="@0x7f080098" android:padding="0x101" android:visibility="2" android:layout_width="0x1201" android:layout_height="0x1201">
+      </ImageView>
+      <ImageView android:layout_gravity="0x800033" android:id="@0x7f0a0124" android:visibility="2" android:layout_width="0x901" android:layout_height="0x901" android:layout_marginLeft="0x101" android:layout_marginTop="0x101" android:scaleType="3" android:layout_marginStart="0x101" app:srcCompat="@0x7f08019b">
+      </ImageView>
+      <View android:id="@0x7f0a041d" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:contentDescription="@0x7f13020f">
+      </View>
+    </FrameLayout>
+    <com.alphainventor.filemanager.widget.GridFilenameTextView android:textSize="@0x7f0700e8" android:textColor="@0x7f060355" android:ellipsize="3" android:gravity="0x1" android:id="@0x7f0a0211" android:layout_width="-1" android:layout_height="-2" android:maxLines="2" android:minLines="2" android:textAlignment="4">
+    </com.alphainventor.filemanager.widget.GridFilenameTextView>
+  </LinearLayout>
+</com.alphainventor.filemanager.widget.ActivatableFrameLayout>

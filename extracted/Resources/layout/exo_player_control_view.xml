@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+  <View android:id="@0x7f0a01b3" android:background="@0x7f0600d8" android:layout_width="0x1" android:layout_height="0x1">
+  </View>
+  <FrameLayout android:layout_gravity="0x50" android:id="@0x7f0a01ac" android:background="@0x7f0600da" android:layout_width="-1" android:layout_height="@0x7f0700d0" android:layout_marginTop="@0x7f0700d1" android:layoutDirection="0">
+    <LinearLayout android:layout_gravity="0x800013" android:id="@0x7f0a01d7" android:paddingLeft="@0x7f0700d2" android:paddingRight="@0x7f0700d2" android:layout_width="-2" android:layout_height="-2" android:layoutDirection="0" android:paddingStart="@0x7f0700d2" android:paddingEnd="@0x7f0700d2">
+      <TextView android:id="@0x7f0a01c8" style="@0x7f14014e">
+      </TextView>
+      <TextView style="@0x7f14014f">
+      </TextView>
+      <TextView android:id="@0x7f0a01b4" style="@0x7f14014d">
+      </TextView>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="0x800015" android:id="@0x7f0a01ab" android:layout_width="-2" android:layout_height="-2" android:layoutDirection="0">
+      <ImageButton android:id="@0x7f0a01d9" style="@0x7f140144">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a01d1" style="@0x7f140143">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a01cc" style="@0x7f140141">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a01d4" style="@0x7f14013c">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a01cf" style="@0x7f140142">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a01ba" style="@0x7f14013d">
+      </ImageButton>
+      <ImageButton android:id="@0x7f0a01c2" style="@0x7f14013f">
+      </ImageButton>
+    </LinearLayout>
+    <HorizontalScrollView android:layout_gravity="0x800015" android:id="@0x7f0a01b7" android:visibility="1" android:layout_width="-2" android:layout_height="-2">
+      <LinearLayout android:id="@0x7f0a01b6" android:layout_width="-2" android:layout_height="-2" android:layoutDirection="0">
+        <ImageButton android:id="@0x7f0a01c1" style="@0x7f14013e">
+        </ImageButton>
+      </LinearLayout>
+    </HorizontalScrollView>
+  </FrameLayout>
+  <View android:layout_gravity="0x50" android:id="@0x7f0a01cb" android:layout_width="-1" android:layout_height="@0x7f0700d8" android:layout_marginBottom="@0x7f0700d9">
+  </View>
+  <LinearLayout android:gravity="0x10" android:layout_gravity="0x800055" android:orientation="0" android:id="@0x7f0a01be" android:layout_width="-2" android:layout_height="-2" android:layout_marginBottom="@0x7f0700d4" android:layoutDirection="0">
+    <ImageButton android:id="@0x7f0a01bf" style="@0x7f14013d">
+    </ImageButton>
+  </LinearLayout>
+  <LinearLayout android:gravity="0x11" android:layout_gravity="0x11" android:id="@0x7f0a01ae" android:background="@0x0106000d" android:padding="@0x7f0700d3" android:clipToPadding="false" android:layout_width="-2" android:layout_height="-2" android:layoutDirection="0">
+    <ImageButton android:id="@0x7f0a01c9" style="@0x7f140149">
+    </ImageButton>
+    <include layout="@0x7f0d0085">
+    </include>
+    <ImageButton android:id="@0x7f0a01c6" style="@0x7f140148">
+    </ImageButton>
+    <include layout="@0x7f0d0084">
+    </include>
+    <ImageButton android:id="@0x7f0a01c0" style="@0x7f140147">
+    </ImageButton>
+  </LinearLayout>
+</merge>

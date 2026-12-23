@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+  <selector>
+    <item android:state_enabled="true" android:state_pressed="true">
+      <set>
+        <objectAnimator android:duration="@0x7f0b0035" android:valueTo="@0x7f070408" android:valueType="0" android:propertyName="translationZ">
+        </objectAnimator>
+        <objectAnimator android:duration="0" android:valueTo="@0x7f0703fc" android:valueType="0" android:propertyName="elevation">
+        </objectAnimator>
+      </set>
+    </item>
+    <item android:state_enabled="true" android:state_hovered="true">
+      <set>
+        <objectAnimator android:duration="@0x7f0b0035" android:valueTo="@0x7f070407" android:valueType="0" android:propertyName="translationZ">
+        </objectAnimator>
+        <objectAnimator android:duration="0" android:valueTo="@0x7f0703fc" android:valueType="0" android:propertyName="elevation">
+        </objectAnimator>
+      </set>
+    </item>
+    <item android:state_focused="true" android:state_enabled="true">
+      <set>
+        <objectAnimator android:duration="@0x7f0b0035" android:valueTo="@0x7f070407" android:valueType="0" android:propertyName="translationZ">
+        </objectAnimator>
+        <objectAnimator android:duration="0" android:valueTo="@0x7f0703fc" android:valueType="0" android:propertyName="elevation">
+        </objectAnimator>
+      </set>
+    </item>
+    <item android:state_enabled="true">
+      <set>
+        <objectAnimator android:duration="@0x7f0b0035" android:valueTo="@0x7f070406" android:valueType="0" android:propertyName="translationZ" android:startDelay="@0x7f0b0034">
+        </objectAnimator>
+        <objectAnimator android:duration="0" android:valueTo="@0x7f0703fc" android:valueType="0" android:propertyName="elevation">
+        </objectAnimator>
+      </set>
+    </item>
+    <item>
+      <set>
+        <objectAnimator android:duration="0" android:valueTo="@0x7f0703fb" android:valueType="0" android:propertyName="translationZ">
+        </objectAnimator>
+        <objectAnimator android:duration="0" android:valueTo="@0x7f0703fa" android:valueType="0" android:propertyName="elevation">
+        </objectAnimator>
+      </set>
+    </item>
+  </selector>
+</set>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="@0x0106000f" android:layout_width="-2" android:layout_height="-2">
+  <TextView android:id="@0x7f0a041a" android:layout_width="-2" android:layout_height="-2" android:layout_margin="0x401" android:text="@0x7f1300d4">
+  </TextView>
+  <RadioGroup android:orientation="1" android:id="@0x7f0a00e1" android:layout_width="-2" android:layout_height="-2">
+    <RadioButton android:id="@0x7f0a00e4" android:layout_width="-2" android:layout_height="-2" android:checked="true" android:text="@0x7f1300da">
+    </RadioButton>
+    <RadioButton android:id="@0x7f0a00e2" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f1300d8">
+    </RadioButton>
+    <RadioButton android:id="@0x7f0a00e5" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f1300dc">
+    </RadioButton>
+    <RadioButton android:id="@0x7f0a00e3" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f1300d9">
+    </RadioButton>
+    <RadioButton android:id="@0x7f0a00e0" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f1300d7">
+    </RadioButton>
+    <RadioButton android:id="@0x7f0a00df" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f1300d5">
+    </RadioButton>
+  </RadioGroup>
+</LinearLayout>

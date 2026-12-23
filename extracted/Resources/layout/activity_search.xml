@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-1">
+  <androidx.appcompat.widget.Toolbar android:id="@0x7f0a04f2" android:layout_width="-1" android:layout_height="?0x7f040005" android:minHeight="?0x7f040005" app:navigationContentDescription="@0x7f130001" style="@0x7f1403ad">
+    <ProgressBar android:layout_gravity="0x5" android:id="@0x7f0a03dc" android:visibility="2" android:layout_width="0x1e01" android:layout_height="0x1e01" android:layout_marginRight="0xa01" android:indeterminate="true">
+    </ProgressBar>
+  </androidx.appcompat.widget.Toolbar>
+  <TextView android:textSize="0x1001" android:textColor="@0x7f060451" android:gravity="0x11" android:id="@0x7f0a03e0" android:background="@0x7f08008f" android:padding="0x501" android:layout_width="-1" android:layout_height="-2">
+  </TextView>
+  <ListView android:id="@0x7f0a02a7" android:layout_width="-1" android:layout_height="-1" android:divider="@0x7f080142">
+  </ListView>
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1" android:defaultFocusHighlightEnabled="false">
+  <com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView android:id="@0x7f0a0403" android:visibility="2" android:layout_width="-1" android:layout_height="-1">
+  </com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView>
+  <com.android.ex.photo.views.PhotoView android:id="@0x7f0a03a6" android:visibility="2" android:layout_width="-1" android:layout_height="-1">
+  </com.android.ex.photo.views.PhotoView>
+  <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@0x7f0a01a6" android:layout_width="-1" android:layout_height="-1">
+    <include android:id="@0x7f0a00a5" android:visibility="1" app:behavior_hideable="true" app:layout_behavior="@0x7f130046" layout="@0x7f0d00aa">
+    </include>
+  </androidx.coordinatorlayout.widget.CoordinatorLayout>
+  <FrameLayout android:id="@0x7f0a03a4" android:layout_width="-1" android:layout_height="-1" android:layout_centerInParent="true">
+    <ImageView android:layout_gravity="0x11" android:id="@0x7f0a03a5" android:visibility="2" android:layout_width="-1" android:layout_height="-1" android:scaleType="3">
+    </ImageView>
+    <ProgressBar android:layout_gravity="0x30" android:id="@0x7f0a0273" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="?0x7f040005" android:indeterminate="true" style="?0x01010078">
+    </ProgressBar>
+    <ProgressBar android:layout_gravity="0x30" android:id="@0x7f0a0152" android:visibility="2" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="?0x7f040005" android:indeterminate="false" style="?0x01010078">
+    </ProgressBar>
+  </FrameLayout>
+  <ImageView android:id="@0x7f0a011c" android:visibility="2" android:layout_width="0xa001" android:layout_height="0xa001" android:scaleType="5" android:layout_centerInParent="true" android:defaultFocusHighlightEnabled="false" app:srcCompat="@0x7f080199">
+  </ImageView>
+  <TextView android:textColor="@0x0106000b" android:id="@0x7f0a0194" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0x801" android:layout_centerInParent="true" android:layout_centerHorizontal="true">
+  </TextView>
+  <TextView android:textColor="0xffff0000" android:id="@0x7f0a01a2" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0x801" android:layout_below="@0x7f0a0194" android:layout_centerHorizontal="true">
+  </TextView>
+  <include layout="@0x7f0d0115">
+  </include>
+</RelativeLayout>

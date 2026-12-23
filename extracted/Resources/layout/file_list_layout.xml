@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="-1" android:layout_height="-1">
+  <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@0x7f0a02ac" android:layout_width="-1" android:layout_height="-1">
+    <com.alphainventor.filemanager.widget.FileListView android:id="@0x7f0a02a7" android:layout_width="-1" android:layout_height="-1" android:checkMark="?0x0101021a" android:divider="@0x7f080142" android:fastScrollEnabled="false">
+    </com.alphainventor.filemanager.widget.FileListView>
+  </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@0x7f0a0245" android:visibility="1" android:layout_width="-1" android:layout_height="-1">
+    <com.alphainventor.filemanager.widget.FileGridView android:scrollbarStyle="0x2000000" android:gravity="0x11" android:id="@0x7f0a0240" android:padding="@0x7f0700e7" android:clipToPadding="false" android:layout_width="-1" android:layout_height="-1" android:horizontalSpacing="@0x7f0700e4" android:verticalSpacing="@0x7f0700e9" android:stretchMode="2" android:columnWidth="@0x7f0700df" android:numColumns="-1" android:fastScrollEnabled="false">
+    </com.alphainventor.filemanager.widget.FileGridView>
+  </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@0x7f0a0314" android:visibility="1" android:layout_width="-1" android:layout_height="-1">
+    <RelativeLayout android:id="@0x7f0a0311" android:padding="0xa01" android:layout_width="-1" android:layout_height="-1">
+      <LinearLayout android:orientation="1" android:layout_width="-1" android:layout_height="-2" android:layout_centerInParent="true">
+        <TextView android:textAppearance="?0x01010040" android:textColor="@0x7f060355" android:layout_gravity="0x11" android:id="@0x7f0a02b9" android:layout_width="-2" android:layout_height="-2" android:text="@0x7f13013a">
+        </TextView>
+        <TextView android:textAppearance="?0x01010041" android:textColor="@0x7f060356" android:layout_gravity="0x11" android:id="@0x7f0a04a1" android:layout_width="-2" android:layout_height="-2">
+        </TextView>
+        <Button android:layout_gravity="0x11" android:id="@0x7f0a00ff" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0x401" android:text="@0x7f13036a" style="@0x7f1404f7">
+        </Button>
+      </LinearLayout>
+    </RelativeLayout>
+  </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+  <ViewStub android:id="@0x7f0a0236" android:layout="@0x7f0d010d" android:layout_width="-1" android:layout_height="-1">
+  </ViewStub>
+</RelativeLayout>

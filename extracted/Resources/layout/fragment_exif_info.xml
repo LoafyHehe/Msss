@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:id="@0x7f0a0112" android:layout_width="-1" android:layout_height="-1">
+  <androidx.gridlayout.widget.GridLayout android:padding="0xa01" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0xa01" android:layout_marginBottom="0xa01" app:alignmentMode="0" app:columnCount="4" app:useDefaultMargins="false">
+    <ImageView android:padding="0x401" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="0xa01" android:layout_marginEnd="0xa01" app:srcCompat="@0x7f080186" app:tint="@0x7f06008e">
+    </ImageView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a01a5" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" app:layout_columnSpan="3">
+    </TextView>
+    <ImageView android:id="@0x7f0a0276" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0xa01" android:layout_marginRight="0xa01" android:layout_marginEnd="0xa01" app:layout_rowSpan="3" app:srcCompat="@0x7f0801e4" app:tint="@0x7f06008e">
+    </ImageView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a01f4" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" app:layout_columnSpan="3">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a01f2" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" app:layout_columnSpan="3">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a026f" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="0xa01" android:layout_marginEnd="0xa01">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a020f" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" android:layout_marginRight="0xa01" android:layout_marginEnd="0xa01">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a0182" android:padding="0x401" android:layout_width="-2" android:layout_height="-2">
+    </TextView>
+    <ImageView android:id="@0x7f0a0151" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0xa01" android:layout_marginRight="0xa01" android:layout_marginEnd="0xa01" app:layout_rowSpan="3" app:srcCompat="@0x7f0801e5" app:tint="@0x7f06008e">
+    </ImageView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a01a4" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" app:layout_columnSpan="3">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a014d" android:padding="0x401" android:layout_width="-2" android:layout_height="-2">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a014e" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" app:layout_columnSpan="2">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a014f" android:padding="0x401" android:layout_width="-2" android:layout_height="-2">
+    </TextView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a0150" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" app:layout_columnSpan="2">
+    </TextView>
+    <ImageView android:id="@0x7f0a023b" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" android:layout_marginTop="0xa01" android:layout_marginRight="0xa01" android:layout_marginEnd="0xa01" app:srcCompat="@0x7f0801c7" app:tint="@0x7f06008e">
+    </ImageView>
+    <TextView android:textColor="@0x7f06008e" android:id="@0x7f0a023c" android:padding="0x401" android:layout_width="-2" android:layout_height="-2" app:layout_columnSpan="3">
+    </TextView>
+  </androidx.gridlayout.widget.GridLayout>
+</LinearLayout>

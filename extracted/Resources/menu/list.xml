@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+  <group android:id="@0x7f0a0247">
+    <item android:icon="@0x7f080150" android:id="@0x7f0a02eb" android:orderInCategory="100" android:title="@0x7f1302a0" app:showAsAction="0x0">
+      <menu>
+        <item android:icon="@0x7f08015e" android:id="@0x7f0a02ec" android:orderInCategory="10" android:title="@0x7f1302a1">
+        </item>
+        <item android:icon="@0x7f080160" android:id="@0x7f0a02ed" android:orderInCategory="20" android:title="@0x7f1302a2">
+        </item>
+      </menu>
+    </item>
+    <item android:icon="@0x7f080177" android:id="@0x7f0a0310" android:orderInCategory="150" android:title="@0x7f1302c9" app:showAsAction="0x1">
+    </item>
+    <item android:icon="@0x7f080153" android:id="@0x7f0a02db" android:visible="false" android:orderInCategory="190" android:title="@0x7f13002f" app:showAsAction="0x0">
+    </item>
+    <item android:icon="@0x7f08016d" android:id="@0x7f0a02f9" android:orderInCategory="200" android:title="@0x7f1302ae" app:showAsAction="0x0">
+    </item>
+  </group>
+  <item android:icon="@0x7f080170" android:id="@0x7f0a0301" android:orderInCategory="100" android:title="@0x7f1302b8" app:actionLayout="@0x7f0d013e" app:showAsAction="0x9">
+  </item>
+  <group android:id="@0x7f0a0248">
+    <item android:icon="@0x7f080164" android:id="@0x7f0a0302" android:visible="false" android:orderInCategory="101" android:title="@0x7f1301f6" app:showAsAction="0x1">
+    </item>
+  </group>
+</menu>

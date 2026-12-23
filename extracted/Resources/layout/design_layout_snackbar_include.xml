@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<view xmlns:android="http://schemas.android.com/apk/res/android" android:theme="@0x7f140331" android:layout_gravity="0x50" android:layout_width="-1" android:layout_height="-2" class="com.google.android.material.snackbar.SnackbarContentLayout">
+  <TextView android:textAppearance="@0x7f140268" android:ellipsize="3" android:layout_gravity="0x800013" android:id="@0x7f0a0463" android:paddingLeft="@0x7f070099" android:paddingTop="@0x7f07009a" android:paddingRight="@0x7f070099" android:paddingBottom="@0x7f07009a" android:layout_width="-2" android:layout_height="-2" android:maxLines="@0x7f0b0006" android:layout_weight="1.0" android:textAlignment="5">
+  </TextView>
+  <Button android:textColor="?0x7f040118" android:layout_gravity="0x800015" android:id="@0x7f0a0461" android:visibility="2" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="@0x7f070096" android:minWidth="0x3001" android:layout_marginStart="@0x7f070096" style="?0x7f040090">
+  </Button>
+</view>

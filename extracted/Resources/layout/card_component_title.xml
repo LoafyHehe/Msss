@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="0" android:paddingLeft="0x401" android:paddingTop="0x601" android:paddingRight="0x401" android:paddingBottom="0x601" android:layout_width="-1" android:layout_height="-2">
+  <TextView android:textAppearance="?0x01010040" android:textColor="@0x7f060355" android:ellipsize="3" android:id="@0x7f0a04e0" android:layout_width="-2" android:layout_height="-2" android:singleLine="true" app:layout_constrainedWidth="true" app:layout_constraintEnd_toStartOf="@0x7f0a0458" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintHorizontal_chainStyle="2" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+  </TextView>
+  <TextView android:textSize="0x1202" android:textColor="?0x7f040118" android:ellipsize="3" android:id="@0x7f0a0458" android:layout_width="-2" android:layout_height="-2" android:layout_marginLeft="0x801" android:singleLine="true" app:layout_constraintBaseline_toBaselineOf="@0x7f0a04e0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@0x7f0a04e0">
+  </TextView>
+</androidx.constraintlayout.widget.ConstraintLayout>
