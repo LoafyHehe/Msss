@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-  <item android:icon="@0x7f08016f" android:id="@0x7f0a0300" android:orderInCategory="200" android:title="@0x7f1302b7" app:showAsAction="0x1">
-  </item>
-</menu>

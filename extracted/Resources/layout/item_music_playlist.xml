@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="0x10" android:orientation="0" android:background="@0x7f08008d" android:descendantFocusability="2" android:layout_width="-1" android:layout_height="-2" android:minHeight="0x3801" android:paddingStart="0x1001" android:paddingEnd="0xa01">
-  <TextView android:textAppearance="?0x01010041" android:textColor="@0x7f060439" android:ellipsize="3" android:id="@0x7f0a03b4" android:paddingTop="0xc01" android:paddingBottom="0xc01" android:duplicateParentState="true" android:layout_width="0x1" android:layout_height="-2" android:maxLines="2" android:drawablePadding="0xc01" android:layout_weight="1.0" app:drawableTint="@0x7f06045e">
-  </TextView>
-  <androidx.appcompat.widget.AppCompatImageButton android:id="@0x7f0a03b3" android:background="?0x7f040495" android:padding="0xc01" android:focusable="false" android:layout_width="0x3001" android:layout_height="0x3001" android:contentDescription="@0x7f13029c" app:srcCompat="@0x7f0801cf" app:tint="@0x7f06045e">
-  </androidx.appcompat.widget.AppCompatImageButton>
-</LinearLayout>

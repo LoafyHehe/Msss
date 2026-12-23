@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
-  <item android:id="@0x7f0a02f4" android:title="@0x7f1302aa">
-  </item>
-  <item android:id="@0x7f0a02fa" android:title="@0x7f1302af">
-  </item>
-  <item android:id="@0x7f0a0308" android:title="@0x7f1302bd">
-  </item>
-</menu>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@0x7f0a00d9" android:layout_width="-1" android:layout_height="-1">
-  <LinearLayout android:orientation="1" android:id="@0x7f0a00d7" android:layout_width="-1" android:layout_height="-2">
-  </LinearLayout>
-</androidx.core.widget.NestedScrollView>

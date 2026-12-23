@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-2" style="@0x7f1403bc">
-  <GridView android:gravity="0x11" android:id="@0x7f0a0244" android:layout_width="-1" android:layout_height="-1" android:horizontalSpacing="0x401" android:verticalSpacing="0x401" android:stretchMode="2" android:columnWidth="0x10001" android:numColumns="-1">
-  </GridView>
-</LinearLayout>
