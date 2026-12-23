@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - 'CXSrc'
+      - 'CXSrc.zip'
 
 permissions:
   contents: write
@@ -30,20 +30,16 @@ jobs:
 
       - name: Validate and Extract ZIP
         run: |
-          if [ ! -f "CXSrc" ]; then
-            echo "ERROR: CXSrc was not found in the repository."
+          if [ ! -f "CXSrc.zip" ]; then
+            echo "ERROR: CXSrc.zip not found!"
             exit 1
           fi
 
-          if ! unzip -t "CXSrc"; then
-            echo "ERROR: CXSrc is not a valid ZIP archive."
-            exit 1
-          fi
-
+          unzip -t CXSrc.zip
           mkdir -p extracted
-          unzip -o "CXSrc" -d extracted
+          unzip -o CXSrc.zip -d extracted
 
-          echo "Extraction completed successfully!"
+          echo "Extraction completed!"
 
       - name: Configure Git
         run: |
