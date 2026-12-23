@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-  <item>
-    <shape android:shape="3" android:useLevel="false" android:innerRadius="0x1" android:thickness="0x401">
-      <solid android:color="@0x7f06001b">
-      </solid>
-    </shape>
-  </item>
-</layer-list>

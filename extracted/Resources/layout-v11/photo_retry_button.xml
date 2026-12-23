@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ImageView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@0x7f0a03f2" android:background="?0x0101030e" android:visibility="2" android:layout_width="@0x7f07047e" android:layout_height="@0x7f07047e" android:src="@0x7f0801cd" android:scaleType="5" android:layout_below="@0x7f0a0194" android:layout_centerHorizontal="true">
-</ImageView>

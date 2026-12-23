@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<set xmlns:android="http://schemas.android.com/apk/res/android" android:interpolator="?0x7f0403dc" android:duration="275">
-  <translate android:fromXDelta="0.0" android:toXDelta="0x100">
-  </translate>
-</set>

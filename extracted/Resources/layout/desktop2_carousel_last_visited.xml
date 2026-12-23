@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="-1" android:layout_height="-1">
-  <GridView android:id="@0x7f0a0240" android:padding="0x401" android:layout_width="0x1" android:layout_height="-1" android:horizontalSpacing="0x401" android:verticalSpacing="0x401" android:numColumns="2" android:layout_centerHorizontal="true" app:layout_constraintLeft_toLeftOf="0" app:layout_constraintRight_toRightOf="0" app:layout_constraintWidth_default="2" app:layout_constraintWidth_min="0x12c01" app:layout_constraintWidth_percent="0.9">
-  </GridView>
-</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:padding="0x401" android:layout_width="-1" android:layout_height="-1">
-  <EditText android:textColor="?0x01010036" android:id="@0x7f0a0188" android:background="@0x7f080076" android:layout_width="-1" android:layout_height="-1" android:hint="@0x7f1303c8" android:cursorVisible="true" android:inputType="0x1" android:imeOptions="0x3">
-  </EditText>
-</RelativeLayout>

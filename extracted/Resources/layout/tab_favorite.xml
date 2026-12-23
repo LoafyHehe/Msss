@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:background="@0x7f06043a" android:layout_width="-1" android:layout_height="-1">
-  <androidx.recyclerview.widget.RecyclerView android:id="@0x7f0a03e6" android:layout_width="-1" android:layout_height="0x1" android:layout_weight="1.0" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager">
-  </androidx.recyclerview.widget.RecyclerView>
-  <View android:background="@0x7f06043d" android:layout_width="-1" android:layout_height="0x201">
-  </View>
-  <Button android:id="@0x7f0a0088" android:layout_width="-1" android:layout_height="-2" android:minHeight="0x3001" android:text="@0x7f13028c" style="@0x7f1404f9">
-  </Button>
-</LinearLayout>

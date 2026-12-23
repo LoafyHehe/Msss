@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:layout_width="-1" android:layout_height="-2">
-  <TextView android:gravity="0x800013" android:id="@0x7f0a031d" android:focusable="true" android:layout_width="-1" android:layout_height="@0x7f0703cb" style="?0x7f040388">
-  </TextView>
-  <include layout="@0x7f0d00e0">
-  </include>
-</LinearLayout>
