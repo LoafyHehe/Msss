@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="1" android:background="@0x7f06043a" android:layout_width="-1" android:layout_height="-1">
-  <ListView android:id="@0x7f0a02a7" android:layout_width="-1" android:layout_height="0x1" android:divider="@0x7f0802de" android:layout_weight="1.0">
-  </ListView>
-  <View android:background="@0x7f06043d" android:layout_width="-1" android:layout_height="0x201" android:importantForAccessibility="2">
-  </View>
-  <Button android:layout_gravity="0x11" android:id="@0x7f0a0088" android:layout_width="-2" android:layout_height="-2" android:minHeight="0x3001" android:text="@0x7f130449" android:drawablePadding="0x401" style="@0x7f1404f9">
-  </Button>
-</LinearLayout>

@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="1" android:layout_width="-1" android:layout_height="-2" style="@0x7f1403bd">
-  <TextView android:gravity="0x10" android:id="@0x7f0a04ad" android:layout_width="-1" android:layout_height="0x4402" android:layout_margin="0x401" android:text="@0x7f130422" android:maxLines="1" android:includeFontPadding="false">
-  </TextView>
-  <SeekBar android:id="@0x7f0a04ae" android:layout_width="-1" android:layout_height="-2" android:layout_marginTop="0x401" android:layout_marginBottom="0x401">
-  </SeekBar>
-</LinearLayout>

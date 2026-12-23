@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="0" android:id="@0x7f0a02c0" android:layout_width="-2" android:layout_height="-2" android:baselineAligned="false" android:layoutDirection="0">
-  <include android:id="@0x7f0a02c9" layout="@0x7f0d00d0">
-  </include>
-  <include layout="@0x7f0d00c9">
-  </include>
-  <include android:id="@0x7f0a02cc" layout="@0x7f0d00d0">
-  </include>
-</LinearLayout>

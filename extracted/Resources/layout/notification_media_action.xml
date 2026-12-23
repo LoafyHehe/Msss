@@ -1,3 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<ImageButton xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="0x11" android:id="@0x7f0a0030" android:layout_width="0x3001" android:layout_height="-1" android:layout_marginLeft="0x201" android:layout_marginRight="0x201" android:layout_weight="1.0" style="?0x0101032b">
-</ImageButton>
