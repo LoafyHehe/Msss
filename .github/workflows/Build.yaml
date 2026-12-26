@@ -1,0 +1,83 @@
+name: Build Godot Android APK
+
+on:
+  workflow_dispatch:   # Manual trigger only
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # ---------------------------------------------------------------
+      # 1. Check that a real Godot project exists before doing any heavy setup
+      # ---------------------------------------------------------------
+      - name: Verify Godot project
+        run: |
+          if [ ! -f "extracted/Godot Project/project.godot" ]; then
+            echo "ERROR: extracted/Godot Project/project.godot not found."
+            echo "This repository contains a decompiled APK, not a complete"
+            echo "Godot source project. A project.godot file is required to export."
+            exit 1
+          fi
+          echo "Godot project found."
+
+      # ---------------------------------------------------------------
+      # 2. Install JDK 17 (required by Godot's Android export and Gradle)
+      # ---------------------------------------------------------------
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      # ---------------------------------------------------------------
+      # 3. Install Android SDK command‑line tools and required packages
+      # ---------------------------------------------------------------
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: |
+            platform-tools
+            build-tools;34.0.0
+            platforms;android-34
+
+      # ---------------------------------------------------------------
+      # 4. Download Godot 4.4.1 (Linux headless) – adjust version if needed
+      # ---------------------------------------------------------------
+      - name: Download Godot
+        run: |
+          GODOT_VERSION="4.4.1"
+          GODOT_DIR="$HOME/godot"
+          mkdir -p "$GODOT_DIR"
+          curl -L -o "$GODOT_DIR/godot.zip" \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q "$GODOT_DIR/godot.zip" -d "$GODOT_DIR"
+          chmod +x "$GODOT_DIR/Godot_v${GODOT_VERSION}-stable_linux.x86_64"
+          echo "$GODOT_DIR" >> $GITHUB_PATH
+
+      # ---------------------------------------------------------------
+      # 5. Export the project to Android (release build)
+      #    Requires an export preset named "Android" in export_presets.cfg
+      # ---------------------------------------------------------------
+      - name: Export Android APK
+        working-directory: "extracted/Godot Project"
+        run: |
+          GODOT_BIN="$HOME/godot/Godot_v4.4.1-stable_linux.x86_64"
+          "$GODOT_BIN" --headless --export-release "Android" build/app.apk
+          ls -lh build/app.apk
+
+      # ---------------------------------------------------------------
+      # 6. Upload the resulting APK as a downloadable artifact
+      # ---------------------------------------------------------------
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-release-apk
+          path: "extracted/Godot Project/build/app.apk"
+          if-no-files-found: error
