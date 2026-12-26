@@ -1,0 +1,172 @@
+name: Generate File Listing
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generate FILE_LISTING.txt
+        env:
+          GH_SERVER: ${{ github.server_url }}
+          GH_REPO:   ${{ github.repository }}
+          GH_BRANCH: ${{ github.ref_name }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import urllib.parse
+          from pathlib import Path
+
+          SERVER = os.environ["GH_SERVER"]
+          REPO   = os.environ["GH_REPO"]
+          BRANCH = os.environ["GH_BRANCH"]
+          ROOT   = Path.cwd()
+
+          MAX_PER_CAT = 3000
+          MAX_DIRS    = 2000
+
+          CATEGORIES = [
+              ("CONFIG",   {".cfg", ".godot", ".json", ".xml", ".gradle",
+                            ".properties", ".manifest", ".pro", ".toml",
+                            ".ini", ".yml", ".yaml"}),
+              ("SCRIPT",   {".gd", ".cs", ".sh", ".py", ".bat", ".ps1",
+                            ".java", ".kt", ".smali"}),
+              ("SCENE",    {".tscn", ".unity", ".prefab"}),
+              ("RESOURCE", {".tres", ".shader", ".gdshader", ".gdshaderinc",
+                            ".glsl", ".hlsl"}),
+              ("DOC",      {".md", ".txt", ".rst"}),
+          ]
+          SPECIAL_NAMES = {
+              "project.godot", "export_presets.cfg",
+              "Makefile", "Dockerfile", "AndroidManifest.xml",
+          }
+          SKIP_DIRS = {
+              ".git", ".godot", "node_modules", "__pycache__",
+              ".venv", "venv", ".gradle", ".idea", ".vscode",
+          }
+          SKIP_EXT = {
+              ".import", ".uid",
+              ".png", ".jpg", ".jpeg", ".webp", ".svg", ".ico",
+              ".ogg", ".wav", ".mp3", ".flac", ".mp4", ".webm", ".ogv",
+              ".ttf", ".otf", ".woff", ".woff2",
+              ".so", ".dll", ".dex", ".apk", ".aab", ".jar", ".zip",
+              ".7z", ".gz", ".tar", ".rar",
+              ".bin", ".dat", ".pak", ".res", ".scn", ".pck",
+              ".log", ".lock", ".map",
+              ".exe", ".dmg", ".iso",
+          }
+
+          def is_skipped(rel: Path) -> bool:
+              for part in rel.parts:
+                  if part in SKIP_DIRS:
+                      return True
+              return rel.suffix.lower() in SKIP_EXT
+
+          def cat_of(rel: Path) -> str:
+              if rel.name in SPECIAL_NAMES:
+                  return "CONFIG"
+              s = rel.suffix.lower()
+              for name, exts in CATEGORIES:
+                  if s in exts:
+                      return name
+              return "OTHER"
+
+          def url_for(rel: Path, is_dir: bool = False) -> str:
+              kind = "tree" if is_dir else "blob"
+              encoded = "/".join(urllib.parse.quote(seg)
+                                 for seg in rel.as_posix().split("/"))
+              return f"{SERVER}/{REPO}/{kind}/{BRANCH}/{encoded}"
+
+          files_by_cat = {"CONFIG": [], "SCRIPT": [], "SCENE": [],
+                          "RESOURCE": [], "DOC": [], "OTHER": []}
+          dirs = []
+
+          for p in sorted(ROOT.rglob("*")):
+              rel = p.relative_to(ROOT)
+              if rel == Path("."):
+                  continue
+              if is_skipped(rel):
+                  continue
+              if p.is_file():
+                  try:
+                      size = p.stat().st_size
+                  except OSError:
+                      size = 0
+                  files_by_cat[cat_of(rel)].append((rel, size))
+              elif p.is_dir():
+                  dirs.append(rel)
+
+          out = []
+          out.append("# FILE_LISTING.txt")
+          out.append(f"# Repo:    {REPO}")
+          out.append(f"# Branch:  {BRANCH}")
+          out.append(f"# Server:  {SERVER}")
+          out.append("")
+          total = sum(len(v) for v in files_by_cat.values())
+          out.append("## Summary")
+          out.append(f"Relevant files: {total}")
+          out.append(f"Directories:    {len(dirs)}")
+          out.append("")
+          for name in ["CONFIG", "SCRIPT", "SCENE",
+                       "RESOURCE", "DOC", "OTHER"]:
+              n = len(files_by_cat[name])
+              if n:
+                  out.append(f"  {name:<10} {n}")
+          out.append("")
+          out.append("## Format: <size_bytes>  <path>  <github_url>")
+          out.append("")
+
+          for name in ["CONFIG", "SCRIPT", "SCENE",
+                       "RESOURCE", "DOC", "OTHER"]:
+              items = files_by_cat[name]
+              if not items:
+                  continue
+              out.append("")
+              out.append(f"## {name} ({len(items)})")
+              out.append("")
+              for rel, size in items[:MAX_PER_CAT]:
+                  out.append(f"{size:>10}  {rel.as_posix()}  {url_for(rel)}")
+              if len(items) > MAX_PER_CAT:
+                  out.append(f"  ... {len(items) - MAX_PER_CAT} more "
+                             f"(capped at {MAX_PER_CAT})")
+
+          out.append("")
+          out.append(f"## Directories ({len(dirs)})")
+          out.append("")
+          for d in dirs[:MAX_DIRS]:
+              out.append(f"  {d.as_posix()}  {url_for(d, is_dir=True)}")
+          if len(dirs) > MAX_DIRS:
+              out.append(f"  ... {len(dirs) - MAX_DIRS} more")
+
+          Path("FILE_LISTING.txt").write_text("\n".join(out) + "\n")
+          print(f"Wrote FILE_LISTING.txt: {len(out)} lines")
+          PY
+
+      - name: Commit FILE_LISTING.txt
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add FILE_LISTING.txt
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Update FILE_LISTING.txt"
+            git push
+          fi
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: file-listing
+          path: FILE_LISTING.txt
+          if-no-files-found: error
