@@ -33,7 +33,7 @@ jobs:
         run: |
           curl -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
             -o CXSrc.zip \
-            "https://download1503.mediafire.com/y9zfllzduz9gxbeTm3h39vQehqmv86K2UFObic2GTQSPcfZar7pOl4Rd5Q0FflKWd8Dm1KcR52TnRi02qNit0Kz5wKPHG7-IP9RPrLNKzYcl7tPN4hGGqPtn3wIW9kkbZPE7Bq9h2dgmb3Obxt56XF57EWET3h5khFiE34yJcbw/hr0evc5r5p7w9jj/CXSrc.zip"
+            "https://download1580.mediafire.com/vqgdsz1zf9xgnVMPf-oMLjqrIVXNaCbJqRhw6KFHCPSeFQfzqUnuGhKfYikD9p1UbgLqrDQ8MBCUi_O5MlcYAMjAvEvsIZZHr6pXHbVrs2LQl3MEmoJ02tcufRCB__NmcQ6rFE4_QbAciRjSmiAkNvf2X1BwrI1OOYq_7ChXUv0/hr0evc5r5p7w9jj/CXSrc.zip"
 
           # Fail the job if the download did not produce a real file
           if [ ! -s "CXSrc.zip" ]; then
