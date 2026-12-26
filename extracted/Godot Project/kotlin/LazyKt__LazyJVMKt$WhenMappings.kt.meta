@@ -1,0 +1,38 @@
+// =====================================================================
+// ByteLab KotlinBackend — @kotlin.Metadata SIGNATURES + DECOMPILED LOGIC
+// Metadata   : kotlinx-metadata-jvm (Synthetic Class (lambda / suspend state machine))
+// Bytecode   : JADX 1.5.6 (disk-cache (classes.dex))
+// Note       : Reconstructed from compiled DEX — not verbatim original .kt
+// =====================================================================
+
+package kotlin
+
+// Synthetic compiler-generated Kotlin class {
+}
+
+// ---------------------------------------------------------------------
+// DECOMPILED IMPLEMENTATION BODY (JADX 1.5.6)
+// ---------------------------------------------------------------------
+// ByteLab Fast Java Decompiler (Zero-JADX High-Speed Engine)
+// Source: Dalvik bytecode directly reconstructed into clean Java
+
+package kotlin;
+
+@Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
+public final class LazyKt__LazyJVMKt$WhenMappings {
+
+    public static final int[] $EnumSwitchMapping$0;
+
+    static {
+        LazyThreadSafetyMode[] var1 = LazyThreadSafetyMode.values();
+        int var2 = LazyThreadSafetyMode.SYNCHRONIZED.ordinal();
+        new int[var1.length][var2] = 1;
+        int var3 = LazyThreadSafetyMode.PUBLICATION.ordinal();
+        new int[var1.length][var3] = 2;
+        int var4 = LazyThreadSafetyMode.NONE.ordinal();
+        new int[var1.length][var4] = 3;
+        LazyKt__LazyJVMKt$WhenMappings.$EnumSwitchMapping$0 = new int[var1.length];
+        return;
+    }
+}
+

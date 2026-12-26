@@ -1,0 +1,4088 @@
+{
+	"characters": {
+		"CH01": {
+			"display_name": "Frieren",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Escenario Uno",
+					"scenes": {
+						"scene01": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Eso es bastante torpe, {playerName}.",
+											"Mis hombros no están muy tensos. Tu toque es un poco irregular.",
+											"Mantén las manos más firmes, {playerName}."
+										],
+										"bonus_green": [
+											"...Tu mano es sorprendentemente suave, {playerName}.",
+											"Está más caliente de lo que esperaba. Es una sensación agradable.",
+											"Mm. No me importa si continúas un poco más."
+										],
+										"bonus_yellow": [
+											"...Este toque es aceptable, {playerName}.",
+											"No es demasiado tosco. Estás encontrando un ritmo constante.",
+											"Hmm. Eso es cercano a lo que considero normal."
+										],
+										"idle": [
+											"...Me quedo quieta, {playerName}. Quiero ver qué haces.",
+											"Mi hombro no es un lugar muy interesante para tocar. Y sin embargo, lo elegiste.",
+											"...Adelante. Observaré tu mano."
+										],
+										"loop": [
+											"...Tu toque es lento. Noto el movimiento de tus dedos.",
+											"Mm. El calor de tu mano se extiende ligeramente.",
+											"...Esto es... extrañamente reconfortante. No me lo esperaba."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Por favor, ten cuidado cerca de mis oídos. Son bastante sensibles.",
+											"Eso fue un poco torpe, {playerName}. No lo aprecio.",
+											"Hmm. Deberías mover tu mano con más suavidad."
+										],
+										"bonus_green": [
+											"...Notaste bastante rápido que mis oídos son sensibles, {playerName}.",
+											"Mm... esa es una sensación muy extraña. Mis coletas se balancean.",
+											"...No esperaba que mi cuerpo reaccionara a un toque aquí."
+										],
+										"bonus_yellow": [
+											"...Esto no es desagradable, {playerName}.",
+											"Por favor, muévete con un poco más de cuidado. Mi mejilla se está calentando.",
+											"Hmm. Estás intentando encontrar el punto correcto."
+										],
+										"idle": [
+											"...¿Vas a tocar mi oreja, {playerName}? Mis coletas están quietas.",
+											"Veo que tu mano se acerca a mi cara. No me moveré.",
+											"...Es un área pequeña. Estoy esperando a que te decidas."
+										],
+										"loop": [
+											"...Ah. Eso es... más molesto de lo que esperaba.",
+											"Estás acariciando cerca de mi oreja. Puedo sentir el roce de tu piel.",
+											"...Mm. Es una sensación muy peculiar. Mis mejillas están rojas."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Eso es demasiado repentino. Tu mano fue directo bajo mi falda.",
+											"Eso fue torpe, {playerName}. Por favor, no te apresures así.",
+											"Hmm. Deberías tener más cuidado con el lugar donde pones la mano."
+										],
+										"bonus_green": [
+											"...Admitiré que eso se sintió... inusual, {playerName}.",
+											"Tu mano está caliente sobre la parte superior de mi muslo. Aprieto más el bastón.",
+											"Mm... esta es una sensación que no he catalogado antes."
+										],
+										"bonus_yellow": [
+											"...Eso es aceptable, {playerName}.",
+											"Tus dedos se mueven lentamente bajo la tela. Mis muslos están calientes.",
+											"Hmm. Estás encontrando un ritmo constante."
+										],
+										"idle": [
+											"...Estás siendo bastante atrevido, {playerName}. Tu mano está cerca del dobladillo de mi falda.",
+											"¿Mis muslos? Veo que tus intereses se dirigen allí.",
+											"...Sujeto mi bastón con fuerza. Estoy esperando a que te muevas."
+										],
+										"loop": [
+											"...Mm. Tu mano sube más por mi muslo.",
+											"Este es un lugar muy atrevido para tocar, {playerName}.",
+											"...Mi respiración se corta un poco. No puedo fingir que no siento esto."
+										]
+									}
+								}
+							},
+							"display_name": "Primer contacto",
+							"text_lines": {},
+							"story": "En un bosque tranquilo, Frieren espera con su bastón mientras tú la alcanzas al fin. Ella planea quedarse muy quieta y observar cualquier cosa que te atrevas a intentar."
+						},
+						"scene02": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Eso es demasiado firme. Por favor, ten más cuidado.",
+											"Mi pecho es sensible. Incluso a través de mi túnica, eso es incómodo.",
+											"Hmm. Deberías moderar la presión, {playerName}."
+										],
+										"bonus_green": [
+											"...Incluso a través de la tela, eso se siente... sorprendentemente cálido.",
+											"Tienes una mano muy suave. No esperaba reaccionar de esta manera.",
+											"Mm... mi pecho me hormiguea. No puedo ignorar esta sensación."
+										],
+										"bonus_yellow": [
+											"...Eso es aceptable, {playerName}.",
+											"Estás acariciando lentamente. El calor traspasa mi capa.",
+											"Hmm. Estás agarrando un ritmo estable."
+										],
+										"idle": [
+											"...Veo hacia dónde se dirige tu mano, {playerName}.",
+											"Estás mirando mi pecho. No me cubriré, pero te estoy observando.",
+											"...Adelante. Mi túnica es suave. Siéntela."
+										],
+										"loop": [
+											"...Mm. Incluso a través de la túnica, puedo sentir la forma de tu mano.",
+											"Estás acariciando lentamente. La fricción propaga el calor.",
+											"...Esto es... bastante agradable. Estoy perdiendo la concentración."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Por favor, no empujes tan fuerte. Eso no es agradable.",
+											"Eso fue bastante brusco, {playerName}. Sé más suave.",
+											"Hmm. Empujar así es un poco torpe."
+										],
+										"bonus_green": [
+											"...Ah. Ese toque... se sintió extrañamente directo, {playerName}.",
+											"Mm... mi pecho reacciona incluso a una presión leve.",
+											"...No esperaba este nivel de calidez de un simple toque."
+										],
+										"bonus_yellow": [
+											"...Está bien, {playerName}.",
+											"Estás presionando mi pecho. Puedo sentir la presión.",
+											"Hmm. Estás encontrando una forma más suave de empujar."
+										],
+										"idle": [
+											"...¿Vas a tocar mi pecho, {playerName}? Te estoy mirando.",
+											"Mi túnica está cerrada, pero estás estirando la mano. Lo toleraré.",
+											"...Me quedaré quieta. Muéstrame qué quieres hacer."
+										],
+										"loop": [
+											"...Mm. Estás presionando mi pecho.",
+											"Puedo sentir el lugar exacto donde presionas, {playerName}.",
+											"...Esta presión... está provocando un calor muy peculiar en mi cuerpo."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ay. Eso es demasiado agudo. Por favor, ten cuidado.",
+											"Tu dedo es un poco áspero, {playerName}. Eso es incómodo.",
+											"Hmm. Intenta no empujar tan fuerte."
+										],
+										"bonus_green": [
+											"...Ah. Ese gesto... es porque tu dedo tocó directamente, {playerName}.",
+											"Mm... mi pecho tiembla. Estoy perdiendo la compostura.",
+											"...Justo ahí. El tacto es muy intenso."
+										],
+										"bonus_yellow": [
+											"...Está bien, {playerName}.",
+											"Estás tocando la parte superior de mi pecho. La piel es sensible.",
+											"Hmm. Un poco más suave. Casi."
+										],
+										"idle": [
+											"...Mi túnica está ligeramente abierta, {playerName}. Te diste cuenta.",
+											"Te estoy mirando. Puedes tocar la zona expuesta.",
+											"...No me apartaré. Estoy permitiendo esto."
+										],
+										"loop": [
+											"...Mm... ah... tu dedo está caliente.",
+											"Tocar mi pecho expuesto de esta manera... distrae mucho.",
+											"...Puedo sentir el tacto claramente. Mi respiración es superficial."
+										]
+									}
+								}
+							},
+							"display_name": "Acercándose",
+							"text_lines": {},
+							"story": "Encuentras a Frieren en un claro del bosque, sonrojada y totalmente vestida. Ella levanta la vista y dice que puedes tocar cualquier cosa que su túnica deje al descubierto."
+						},
+						"scene03": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Eso es demasiado tosco, {playerName}. Por favor, amasa con más suavidad.",
+											"No aprietes tan fuerte. Mis pechos son sensibles.",
+											"Hmm. Estás siendo un poco descuidado."
+										],
+										"bonus_green": [
+											"...Mm. Sí... ese masaje circular es... muy reconfortante.",
+											"Tienes unas manos sorprendentemente hábiles, {playerName}. Me estoy rindiendo.",
+											"Eso se siente bien... No estoy apartando tu mano."
+										],
+										"bonus_yellow": [
+											"...Está bien, {playerName}.",
+											"Estás apretando lentamente. El calor es muy directo.",
+											"Hmm. Estás encontrando un buen ritmo."
+										],
+										"idle": [
+											"...Mis manos dudan. No estoy segura de si debo detenerte.",
+											"Estás mirando mi pecho desnudo. Dejaré que me toques.",
+											"...Estoy aquí sentada, expuesta. Adelante, {playerName}."
+										],
+										"loop": [
+											"...Mm. La suave presión... hace que mi pecho se eleve.",
+											"Tu mano amasa mi pecho. La textura... es suave.",
+											"...Esto es... bastante intenso. Mi cuerpo se siente pesado."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ay. No pellizques tan fuerte, {playerName}.",
+											"Eso fue bastante agudo. Ten más cuidado.",
+											"Hmm. Pellizcar ahí es incómodo."
+										],
+										"bonus_green": [
+											"...Mm... sí... ese pellizco... me da un escalofrío por todo el cuerpo.",
+											"No suelo hacer ruidos a menudo. Deberías considerarlo un cumplido.",
+											"...Mis puños tiemblan, {playerName}. He perdido la compostura."
+										],
+										"bonus_yellow": [
+											"...Está bien. Un poco más suave.",
+											"Estás acariciando mi pecho. El calor está aumentando.",
+											"Hmm. Eso es cercano. Mantén ese ritmo."
+										],
+										"idle": [
+											"...Mantengo mis puños cerca de mi pecho. No te apartaré.",
+											"Estás mirando mi pecho desnudo. Tócalo, {playerName}.",
+											"...No protestaré. Estoy esperando tu toque."
+										],
+										"loop": [
+											"...Ah... la presión... es muy deliberada.",
+											"Mi cuerpo tiembla. No puedo ocultar esta excitación.",
+											"...Mm. Cada toque... hace que mi respiración sea más difícil."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Demasiado torpe. Mueve tu mano lentamente.",
+											"Eso fue demasiada presión a la vez, {playerName}.",
+											"Hmm. Sería mejor un movimiento circular más suave."
+										],
+										"bonus_green": [
+											"...Mm... no pares, {playerName}. Ese movimiento circular es...",
+											"No tenía idea de que acariciar mi pecho se sentiría de esta manera.",
+											"...Realmente estoy nerviosa. ¿Cómo lo lograste?"
+										],
+										"bonus_yellow": [
+											"...Eso es aceptable, {playerName}.",
+											"Estás amasando en un círculo lento. La fricción es cálida.",
+											"Hmm. Estás aprendiendo bien la técnica."
+										],
+										"idle": [
+											"...Mi blusa está bajada. Puedes tocarme directamente.",
+											"He vivido mil años, y sin embargo todavía me sorprendo fácilmente.",
+											"...Tengo curiosidad por ver cómo se sentirá este masaje circular. Muéstramelo."
+										],
+										"loop": [
+											"...Ah... mm... tu mano está muy caliente.",
+											"Eres bastante hábil en esto, {playerName}. Noto el ritmo.",
+											"...Están apretando mi pecho. Mi concentración... se está desvaneciendo."
+										]
+									}
+								}
+							},
+							"display_name": "Revelada",
+							"text_lines": {},
+							"story": "Frieren se sienta en la hierba del claro, con la túnica caída de sus hombros. Desnuda y sonrojada, te pide que la toques antes de que se le acabe el valor."
+						},
+						"scene04": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Por favor, no aprietes con tanta fuerza. Eso es un poco descuidado.",
+											"Eso no estuvo muy bien hecho, {playerName}. Relájate.",
+											"Hmm. Deberías tener más cuidado con tu agarre."
+										],
+										"bonus_green": [
+											"...Mm. Tienes un agarre sorprendentemente firme, {playerName}.",
+											"Es más cálido y firme de lo que esperaba. Es una sensación extraña.",
+											"No me molestan tus manos... incluso a través de las mallas."
+										],
+										"bonus_yellow": [
+											"...Eso es aceptable, {playerName}.",
+											"Estás apretando lentamente. La presión es constante.",
+											"Hmm. No está mal. Mantén ese ritmo."
+										],
+										"idle": [
+											"...Me inclino hacia adelante apoyándome en un brazo. Te miro de reojo.",
+											"Estás tocando mi trasero. Te permitiré continuar.",
+											"...No me apartaré. Muéstrame tu mano."
+										],
+										"loop": [
+											"...Mm. Tienes un agarre firme en mi trasero.",
+											"Puedo sentir el calor de tu mano a través de mis mallas, {playerName}.",
+											"...Apretar así... está provocando una sensación muy inusual."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ay. Eso es demasiada presión. No aprietes tan fuerte.",
+											"Estás siendo un poco brusco, {playerName}. Más lento.",
+											"Hmm. Disminuye la presión en mi trasero."
+										],
+										"bonus_green": [
+											"...Mm... sí... justo así. Sigue amasando despacio.",
+											"Ambas manos están calientes sobre mi trasero. No te detendré.",
+											"...Noto que no te estoy diciendo que pares. Eso es culpa tuya, {playerName}."
+										],
+										"bonus_yellow": [
+											"...Está bien, {playerName}.",
+											"Estás amasando lentamente. El calor es muy directo.",
+											"Hmm. Le estás tomando el truco. Sigue así."
+										],
+										"idle": [
+											"...Mi falda está levantada. Mi trasero está completamente expuesto ante ti.",
+											"Estás usando ambas manos ahora, {playerName}. Lo noto.",
+											"...Me apoyo en mi brazo, mirando hacia atrás. Toleraré esto."
+										],
+										"loop": [
+											"...Mm... ah... ambas manos están muy calientes.",
+											"Estás amasando mis glúteos. El ritmo es constante, {playerName}.",
+											"...Esto es... una sensación muy peculiar. Mi espalda está fría, pero mi trasero está caliente."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Eso es demasiado tosco. Por favor, no presiones tan fuerte ahí.",
+											"Cuidado con tu mano, {playerName}. Eso está cerca de mi centro.",
+											"Hmm. Muévete con más suavidad a lo largo de mi muslo."
+										],
+										"bonus_green": [
+											"...Ah... mm... incluso a través de la tela, eso es muy intenso.",
+											"Tu mano presiona firmemente contra mi muslo. Mi compostura se desvanece.",
+											"...Tal vez necesite un momento para ordenar mis pensamientos, {playerName}."
+										],
+										"bonus_yellow": [
+											"...Eso es aceptable.",
+											"Estás presionando lentamente. El calor pasa a través de mis mallas.",
+											"Hmm. Eso es cercano. Mantén ese movimiento constante."
+										],
+										"idle": [
+											"...Estás llegando bastante alto, {playerName}.",
+											"Mi muslo interno y mi vagina están cubiertos por las mallas, pero me estás tocando.",
+											"...Me estoy reclinando. Te permito tocar aquí."
+										],
+										"loop": [
+											"...Mm... ah... tu mano es muy grande contra mi muslo.",
+											"Estás presionando mi vagina sobre la tela. Lo siento todo.",
+											"...Esta combinación... hace que mi cuerpo se sienta muy caliente, {playerName}."
+										]
+									}
+								}
+							},
+							"display_name": "Otro ángulo",
+							"text_lines": {},
+							"story": "Frieren se arrodilla sobre la hierba de espaldas a ti, con la falda levantada y mirándote por encima de un hombro sonrojado. Su mirada admite que la curiosidad vence al pudor."
+						},
+						"scene05": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...No del todo.",
+											"Ese ritmo no era el correcto, {playerName}.",
+											"Hmm. Déjame intentarlo de nuevo."
+										],
+										"bonus_green": [
+											"...Te gusta eso, {playerName}.",
+											"Tu expresión me lo dice todo.",
+											"Mm... en realidad, yo también estoy disfrutando de esto."
+										],
+										"bonus_yellow": [
+											"...Mejorando.",
+											"Estoy aprendiendo tus preferencias, {playerName}.",
+											"Mm. No está mal."
+										],
+										"idle": [
+											"...Usaré mis manos primero.",
+											"...Tu miembro. Déjame sentir cómo responde.",
+											"Déjame ver qué te gusta, {playerName}."
+										],
+										"loop": [
+											"...¿Así?",
+											"...Estás respondiendo bien, {playerName}.",
+											"...Tu miembro se pone más duro cuando hago eso. Anotado."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Eso fue torpe de mi parte.",
+											"Hmm. Lo haré mejor, {playerName}.",
+											"Todavía estoy aprendiendo esto."
+										],
+										"bonus_green": [
+											"...Te estremeciste, {playerName}. Me gusta saber que yo causé eso.",
+											"Mm... tu sabor es... adictivo.",
+											"Creo que me estoy volviendo buena en esto."
+										],
+										"bonus_yellow": [
+											"...Esa reacción fue buena.",
+											"Mm. ¿Estoy haciendo esto bien, {playerName}?",
+											"Casi."
+										],
+										"idle": [
+											"...Tu reacción a solo mi lengua es reveladora, {playerName}.",
+											"...La punta de tu miembro. Déjame probar esto.",
+											"He tenido curiosidad por saber a qué sabe esto."
+										],
+										"loop": [
+											"...Mm...",
+											"...El sabor de tu miembro es... diferente a lo que esperaba.",
+											"...Siento que quiero más. Eso me sorprende."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Necesito respirar, {playerName}.",
+											"Demasiado rápido. Déjame marcar el ritmo.",
+											"Hmm."
+										],
+										"bonus_green": [
+											"...Mm...",
+											"...Te estás acercando, {playerName}. Lo noto.",
+											"No te contengas."
+										],
+										"bonus_yellow": [
+											"...Eso está bien.",
+											"Sigue así, {playerName}.",
+											"Mm. Casi."
+										],
+										"idle": [
+											"...{playerName}. Mírame.",
+											"Quiero que veas mi cara mientras tu miembro está en mi boca.",
+											"...Mira con atención, {playerName}."
+										],
+										"loop": [
+											"...Mm... mm...",
+											"...Tu miembro llena mi boca. Noto su peso.",
+											"...Tus manos en mi cabello están bien, {playerName}. No pares."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "mouth",
+									"label": "Boca"
+								},
+								{
+									"id": "breasts",
+									"label": "Pechos"
+								},
+								{
+									"id": "face",
+									"label": "Cara"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Atención devota",
+							"text_lines": {
+								"finished_breasts": [
+									"...Mm. Aquí, de todos los lugares posibles.",
+									"...Tu semen. Puedo sentir su calidez, {playerName}.",
+									"...No anticipé eso.",
+									"...La sensación es... diferente de lo que imaginaba.",
+									"...Tu semen sobre mi pecho. Estoy procesando esto.",
+									"...Te ves bastante satisfecho contigo mismo, {playerName}."
+								],
+								"finished_face": [
+									"...Ah.",
+									"...Tu semen está caliente, {playerName}.",
+									"...No esperaba que cayera así.",
+									"...Mm. Bueno.",
+									"...Tu semen en mi cara. Necesitaré un momento.",
+									"...Tu expresión en este momento, {playerName}... interesante."
+								],
+								"finished_mouth": [
+									"...Mm.",
+									"...Tu semen. Lo he tragado, {playerName}.",
+									"...El sabor es... algo que recordaré.",
+									"...Mm...",
+									"...Tu semen llena mi boca. Lo permití.",
+									"...Me lo tragué. Esa fue... mi propia decisión, {playerName}."
+								]
+							},
+							"story": "Frieren se arrodilla erguida en la hierba frente a ti, con la túnica baja y el rostro calmado pero sonrojado. Te pide que sigas mirándola mientras se toma su tiempo."
+						},
+						"scene06": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...¿Por qué tu cuerpo desarrolló esto? Es muy poco práctico.",
+											"Esta erección... palpita por sí sola. Me resulta difícil de analizar.",
+											"Hmm. La respuesta física es bastante inusual."
+										],
+										"bonus_green": [
+											"...Mm. Mirarlo... provoca una extraña calidez en mi pecho.",
+											"Palpita suavemente. No puedo evitar mirarlo.",
+											"...Me estoy aferrando al cabello. Mantener la compostura es... difícil."
+										],
+										"bonus_yellow": [
+											"...Supongo que esto es aceptable.",
+											"El pulso es constante. Mi cuerpo reacciona sin mi permiso.",
+											"Hmm. Es una reacción física muy directa."
+										],
+										"idle": [
+											"...Estoy sentada en la hierba con las piernas abiertas.",
+											"Tu miembro está erecto. Lo estoy mirando fijamente.",
+											"...Sujetaré mis coletas. Estoy tratando de entender esto."
+										],
+										"loop": [
+											"...Ah... el palpitar es muy claro.",
+											"Estoy con el pecho descubierto y expuesta. Mi cuerpo... se siente muy caliente.",
+											"...Esta erección... no es algo que pueda ignorar fácilmente."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Demasiado rápido. Despacio.",
+											"Ese ritmo estaba mal, {playerName}.",
+											"Hmm. Otra vez. Esta vez correctamente."
+										],
+										"bonus_green": [
+											"...Mm... sí. No pares.",
+											"...Esa profundidad. Justo ahí.",
+											"...He perdido la noción del tiempo. No quiero parar."
+										],
+										"bonus_yellow": [
+											"...De acuerdo. Lo estás logrando.",
+											"...Mm. No está mal, {playerName}.",
+											"...Un poco más. Estás cerca."
+										],
+										"idle": [
+											"...Tu miembro está dentro de mí, {playerName}.",
+											"...Te siento. Completamente.",
+											"...Muévete. Quiero sentirlo."
+										],
+										"loop": [
+											"...Mm... ah...",
+											"...Cada vez que empujas... siento eso, {playerName}.",
+											"...Tu miembro. Noto lo profundo que entra."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Tu ritmo es un poco brusco, {playerName}.",
+											"Más despacio. Estás siendo impaciente con tus embestidas.",
+											"Hmm. Intenta encontrar un ritmo más suave."
+										],
+										"bonus_green": [
+											"...Mm... sí... ese movemento lento y profundo es... muy intenso.",
+											"Tu mano está tibia sobre mi cadera. Estoy completamente abrumada.",
+											"...Ya no tengo pensamientos lógicos. Esto es totalmente culpa tuya, {playerName}."
+										],
+										"bonus_yellow": [
+											"...Eso es aceptable, {playerName}.",
+											"Te mueves despacio. La fricción dentro de mí es muy cálida.",
+											"Hmm. Mantén ese movimiento constante."
+										],
+										"idle": [
+											"...Tu mano está en mi cadera mientras empujas dentro de mí, {playerName}.",
+											"Me estoy sujetando de las coletas para prepararme.",
+											"...Me quedaré quieta. Muévete como quieras."
+										],
+										"loop": [
+											"...Ah... mm... tu mano... apoyada en mi cintura...",
+											"Cada lenta embestida dentro de mí... me hace gemir.",
+											"......No pares. Quiero sentir más."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								},
+								{
+									"id": "face",
+									"label": "Cara"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Compostura rendida",
+							"text_lines": {
+								"finished_body": [
+									"...Mm.",
+									"...Tu semen sobre mi pecho. Está caliente.",
+									"...Estoy sin aliento. Lo noto.",
+									"...Su calidez. Recordaré esto.",
+									"...Estoy cansada, {playerName}. Eso es inusual en mí.",
+									"......No me importa. El desastre. No me importa."
+								],
+								"finished_face": [
+									"...Mm.",
+									"...Tu semen. En mi cara, {playerName}.",
+									"...Puedo sentirlo. En todas partes.",
+									"...No me lo voy a quitar todavía.",
+									"...Eso es lo que querías. Puedo notarlo por tu expresión.",
+									"...Estoy más cansada de lo que esperaba. Valió la pena."
+								],
+								"finished_vaginal": [
+									"...Mm...",
+									"...Te viniste dentro de mí, {playerName}.",
+									"...Puedo sentir tu semen. Está caliente.",
+									"...Está goteando. Lo noto.",
+									"...Debería decir algo. No tengo palabras en este momento.",
+									"......No te dije que pararas. Recuerda eso."
+								]
+							},
+							"story": "Bajo los árboles, Frieren se recuesta sobre la hierba con la falda recogida y las coletas en sus puños. Admite que ha estado mirando y te hace señas para que te acerques."
+						},
+						"scene07": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Esto es un poco lento. ¿Es suficiente este ritmo, {playerName}?",
+											"La fricción es bastante baja. No estoy segura de si mis movimientos son correctos.",
+											"Hmm. Intentaré mantener este ritmo."
+										],
+										"bonus_green": [
+											"...Tu rostro se ve bastante complacido, {playerName}.",
+											"Puedo sentir tu calidez en lo profundo de mí. Es una sensación extraña.",
+											"Mm. Mi cuerpo se está... calentando. No esperaba este nivel de respuesta."
+										],
+										"bonus_yellow": [
+											"...Esto parece estar funcionando, {playerName}.",
+											"Mis caderas se mueven constantemente. Estoy catalogando las sensaciones físicas.",
+											"Hmm. La conexión es muy directa."
+										],
+										"idle": [
+											"...Estoy a horcajadas sobre ti, {playerName}. Esperaré aquí.",
+											"Estás dentro de mí, pero no nos movemos. Te estoy mirando.",
+											"...Me quedaré quieta. Avisame cuando quieras continuar."
+										],
+										"loop": [
+											"...Mm. Muevo mis caderas lentamente.",
+											"Puedo sentir el roce de tu piel. Mis pechos se balancean ligeramente.",
+											"...Esto es... más absorbente de lo que calculé. Mi respiración es débil."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Estoy rebotando, pero el ritmo es un poco irregular, {playerName}.",
+											"Esto es físicamente exigente. Mis muslos empiezan a sentirse cansados.",
+											"Hmm. Déjame ajustar mi postura."
+										],
+										"bonus_green": [
+											"...Ah. Ese movimiento vertical es... muy intenso, {playerName}.",
+											"Me estoy entregando al movimiento. No puedo mantener mi enfoque analítico.",
+											"Mm... mi cintura se mueve sola. Encuentro esta reacción... satisfactoria."
+										],
+										"bonus_yellow": [
+											"...Este ritmo es aceptable, {playerName}.",
+											"Estoy subiendo y bajando constantemente. La sensación es bastante clara.",
+											"Hmm. Estamos encontrando un ritmo constante."
+										],
+										"idle": [
+											"...Estoy sentada sobre tu regazo, {playerName}. Mis coletas están sueltas.",
+											"Mi mirada está un poco desenfocada. Estoy mirando tu rostro.",
+											"...Estoy esperando. El calor entre nosotros está aumentando."
+										],
+										"loop": [
+											"...Ngh... mis caderas suben y bajan.",
+											"El rebote vertical... hace que mi pecho tiemble. Lo noto.",
+											"...Mi cuerpo está húmedo de sudor. Estoy perdiendo la compostura, {playerName}."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Tu mano en mi pecho es un poco torpe, {playerName}.",
+											"Más despacio. La presión es desigual.",
+											"Hmm. Deberías intentar ser más constante."
+										],
+										"bonus_green": [
+											"...Ah... tu toque en mi pecho... me está distrayendo, {playerName}.",
+											"Mi cuerpo tiembla con cada presión hacia abajo. Mis gemidos no se detienen.",
+											"Mm... me he entregado por completo a esto. No sueltes mi pecho."
+										],
+										"bonus_yellow": [
+											"...Este toque es aceptable, {playerName}.",
+											"La presión es constante. Coincide con el ritmo de mis caderas.",
+											"Hmm. Es una combinación adecuada."
+										],
+										"idle": [
+											"...Tu mano está en mi pecho izquierdo, {playerName}. Estoy esperando.",
+											"Puedo sentir tu pulso a través de tus dedos. Mi pecho está caliente.",
+											"...Estoy sentada completamente abajo. Dejaré que tú decidas el ritmo."
+										],
+										"loop": [
+											"...Ngh... tu mano está apretando mi pecho.",
+											"Te estoy montando a un ritmo de fricción. El roce es intenso.",
+											"...Ah... estoy gimiendo. Ya no puedo reprimir el sonido, {playerName}."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Tomar la iniciativa",
+							"text_lines": {
+								"finished_body": [
+									"...Mm. Así que este es el resultado.",
+									"...Tu semen está en mi abdomen. Está muy caliente, {playerName}.",
+									"...Eso fue... bastante abrumador. Mi cuerpo está completamente agotado.",
+									"......Estoy satisfecha. Registraré este sentimiento.",
+									"...Fui yo quien te montó. Debería asumir la responsabilidad por eso.",
+									"...Te ves muy complacido contigo mismo, {playerName}."
+								],
+								"finished_vaginal": [
+									"...Mm...",
+									"...Te viniste profundo dentro de mí, {playerName}. Puedo sentirlo.",
+									"...Está muy caliente. Me alegro de haber elegido esto.",
+									"...Está goteando. Noto la sensación en nuestra conexión.",
+									"...Estoy tocando donde estamos unidos. No sé por qué mi mano se movió allí.",
+									"...Elegí montarte. Este resultado es... lógico, supongo."
+								]
+							},
+							"story": "En un claro iluminado por el sol, Frieren se acomoda en tu regazo vistiendo solo sus pendientes. Se queda completamente quieta, diciendo que esperará y te observará."
+						},
+						"scene08": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...¿Eso es todo? El movimiento apenas se nota.",
+											"Para algo que se abrió paso a la fuerza dentro de mí, es notablemente poco impresionante.",
+											"...Se ha ralentizado. Casi no me doy cuenta. Eso es una deficiencia."
+										],
+										"bonus_green": [
+											"...Eso fue... ngh... no describiré esa sensación. No tiene importancia.",
+											"Mi cuerpo está reaccionando. Es una respuesta fisiológica simple. No significa nada.",
+											"...Encontró un punto que no sabía que existía. Preferiría olvidarlo inmediatamente."
+										],
+										"bonus_yellow": [
+											"...Debo retractarme de mi declaración anterior. Esto es... ah... haciendo algo muy irregular.",
+											"Está presionando profundamente dentro de mi vagina y yo... ngh... no puedo fingir que no lo siento.",
+											"Mis caderas se mueven solas. Decido estar disgustada por eso."
+										],
+										"idle": [
+											"...No... ngh... sal de mí...",
+											"No consentí esto. Quiero que quede registrado. Por quién, no estoy segura, pero... ngh...",
+											"Deja de moverte. Para... puedo sentir cada pulso. Esto es muy inoportuno."
+										],
+										"loop": [
+											"Ngh... deja de empujar... no quiero esto... para...",
+											"Sal de mi vagina... lo digo en serio... no vayas más profundo... ah...",
+											"No voy a... hah... sigue adelante y no puedo... parar..."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ambos apenas se mueven. Esto es más incómodo que estimulante.",
+											"El ritmo no es el adecuado. Incluso yo puedo percibir eso... mmph... y no estoy concentrada.",
+											"...Dos tentáculos y ninguno puede coordinarse. Esto está mal ejecutado."
+										],
+										"bonus_green": [
+											"Mmph... no. Eso no fue... mmph... no estoy reaccionando a esto.",
+											"Algo está funcionando de una manera que no apruebo. Anotado. Sigamos adelante.",
+											"...Voy a fingir que no hice ese sonido hace un momento."
+										],
+										"bonus_yellow": [
+											"El que está dentro de mí está golpeando algo... mmph... y yo... esto no es lógico...",
+											"Mis caderas se mueven solas otra vez. He decidido que no me gusta. Mgh.",
+											"Nnph... no estoy disfrutando esto... mi cuerpo simplemente no ha recibido ese mensaje..."
+										],
+										"idle": [
+											"Mmph... saca esto de mi boca... ngh... no puedo lanzar hechizos si tú... mgh...",
+											"Ambos a la vez... mmph... no puedo hablar y no puedo... mi concentración está... mgh...",
+											"...Si pudiera formular una sola frase en este momento, contendría varias palabras fuertes."
+										],
+										"loop": [
+											"Mmph... mph... basta... ambos... no quiero esto... ngh...",
+											"Estoy tratando de pensar en una salida a esto... mgh... y sigo perdiendo el hilo...",
+											"Necesito que se detengan... necesito... hah... mmph... necesito..."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Tres de ellos y ninguno está coordinado. Esto es simplemente... incómodo.",
+											"...Ritmo equivocado. Lugar equivocado. Catalogaría cuál es peor, pero he perdido la paciencia.",
+											"Mil años y nunca me habían atacado con tanta ineptitud."
+										],
+										"bonus_green": [
+											"No voy a decir que esto es aceptable. No lo es. Algo está pasando de todos modos.",
+											"Tres puntos de sensación no deseada. Mi cuerpo los está catalogando con demasiado interés.",
+											"...Hice un sonido hace un momento que fingiré que no sucedió."
+										],
+										"bonus_yellow": [
+											"Mi vagina y mi trasero están llenos... hnn... puedo sentir cómo se presionan entre sí dentro de mí... odio poder sentir eso...",
+											"Mi cuerpo ha decidido algo con lo que no he estado de acuerdo. Ese es un problema continuo.",
+											"He perdido el hilo de mi objeción. Sé que tenía una. Era muy convincente... ngh..."
+										],
+										"idle": [
+											"Tres... tres de ellos... me niego absolutamente... ngh... los tres a la vez...",
+											"Mi trasero... nunca he... sal de ahí... mmph... y los otros dos...",
+											"Quiero registrar una objeción formal a todo esto. Simultáneamente."
+										],
+										"loop": [
+											"Mmph... hnngh... basta... los tres... no puedo... seguir luchando contra esto...",
+											"Adelante y atrás al mismo tiempo... ngh... y mi garganta... no puedo pensar con todo esto...",
+											"Ahh... mmph... sigo protestando. Que conste en acta. Solo que ya... no muy fuerte."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Vagina"
+								},
+								{
+									"id": "anal",
+									"label": "Anal"
+								},
+								{
+									"id": "vaginal_anal",
+									"label": "Ambos"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Atrapada",
+							"text_lines": {
+								"finished_anal": [
+									"Se está viniendo en mi trasero... yo no quería... ngh... por qué se siente... no debería sentirse como...",
+									"Mi trasero se está apretando a su alrededor por sí solo. Intenté detener eso. No funcionó.",
+									"...No esperaba sentirme así por algo que explícitamente no acepté.",
+									"Hahh... sigue latiendo en mi trasero... cada pulso es... sigo apretando a su alrededor...",
+									"Tanto semen llenándome allí... goteando... y yo... no me alejo...",
+									"...No puedo dejar de apretar. No estoy segura de querer hacerlo. Eso sigue siendo un problema. Uno diferente ahora."
+								],
+								"finished_vaginal": [
+									"Se está viniendo dentro de mí... y... ngh... no quiero admitir lo que eso me está haciendo...",
+									"El calor se extiende por mi vagina y yo... puedo sentirme apretándolo. De buena gana.",
+									"...Me vine. Contra mi voluntad, técnicamente. La distinción se siente importante ahora mismo.",
+									"Hahh... sigue latiendo dentro de mi vagina... y yo sigo... aferrándome a él...",
+									"Hay tanto semen desbordándose de mí... y yo... ya no estoy intentando escapar...",
+									"...Eso fue... ngh... no voy a decir que fue bueno. Tampoco voy a decir que no lo fue."
+								],
+								"finished_vaginal_anal": [
+									"Ambos viniéndose dentro de mí a la vez... mi vagina y mi trasero... no puedo... ngh... esto es...",
+									"Me siento completamente llena. Adelante y atrás. Y yo... dejé de luchar contra esto en algún momento del camino.",
+									"Mil años de compostura. Hicieron falta tentáculos para romperla. Estaré pensando en eso.",
+									"Hahh... ambos lugares latiendo... semen en mi vagina y trasero... y yo simplemente... dejándolo...",
+									"Se está desbordando por todas partes... soy un desastre... y no quiero particularmente que se detenga...",
+									"...No se retiren. Ninguno de los dos. Aún no he terminado. Dije lo que dije."
+								]
+							},
+							"story": "En una mazmorra de piedra, unos tentáculos inmovilizan a Frieren, con el vestido desalineado y las muñecas sujetas en alto. Ella nota que no acordó nada de esto, aunque puedes ver que se sonroja."
+						}
+					}
+				}
+			}
+		},
+		"CH02": {
+			"display_name": "Tifa",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Escenario Uno",
+					"scenes": {
+						"scene01": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Hm... eso no es del todo así. Apenas rozas la superficie. Intenta ser un poco más directo.",
+											"¿Por qué te detuviste? Espero que no te hayas distraído. Concéntrate en mí.",
+											"Apenas haces presión. No te preocupes, no me vas a romper. Soy más fuerte de lo que parezco."
+										],
+										"bonus_green": [
+											"Mm. Ahí mismo. Tu palma está tan cálida sobre mi piel... hace que mi pecho se sienta increíblemente ligero.",
+											"De verdad has encontrado un buen lugar. Puedo sentir un calor agradable extendiéndose por mi brazo y en mi pecho.",
+											"Mm... eso es muy agradable. Podría acostumbrarme a que me mimes así."
+										],
+										"bonus_yellow": [
+											"Nada mal. De hecho, se te da bastante bien, {playerName}. Me alegro de haber confiado en ti.",
+											"Sigue exactamente así. El ritmo que llevas es muy relajante.",
+											"No está mal. Sigue así. El calor de tu mano es muy reconfortante."
+										],
+										"idle": [
+											"¿Empezando por mi brazo? Ese es... un comienzo muy dulce, {playerName}. Supongo que es agradable relajarse juntos de esta manera.",
+											"Sabes que entreno todos los días, ¿verdad? Mis brazos están acostumbrados a golpear, así que sentir tus manos de esta forma es totalmente diferente.",
+											"Je. Adelante. No me importa que me toques. De hecho, me resulta muy reconfortante."
+										],
+										"loop": [
+											"Puedes sentir el músculo bajo mi piel, ¿verdad? Es lo que tiene pasar años luchando y sirviendo bebidas en el Séptimo Cielo...",
+											"Pero cuando pones tu mano sobre mí... toda la tensión simplemente se desvanece. No me había dado cuenta de lo cansada que estaba hasta ahora.",
+											"Aunque no pares, por favor. No he dicho que tengas que hacerlo. Quiero seguir sintiendo tu calor."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Casi... pero te estás deslizando demasiado. Mantén la mano quieta en un solo lugar.",
+											"¿Un poco más abajo, quizás? Solo un poco... sí, justo ahí. Eso está mucho mejor.",
+											"Apenas lo he sentido. No seas tan tímido, {playerName}."
+										],
+										"bonus_green": [
+											"Mm... ese toque... hace que se me corte un poco la respiración. Se siente tan cálido por dentro.",
+											"Sí. Así. Tus dedos están recorriendo mi cintura con tanta suavidad... me estoy derritiendo un poco.",
+											"Ah... tus manos están tan cálidas... Me gusta mucho cómo se siente cuando me sostienes."
+										],
+										"bonus_yellow": [
+											"Definitivamente he sentido eso... me ha dado un pequeño escalofrío por toda la espalda.",
+											"Solo un poco más... no tengas miedo de arrimarte un poco más.",
+											"Mm... sí, de esa forma... mantén el ritmo. Quedémonos así un momento."
+										],
+										"idle": [
+											"Eso es un poco más abajo que el brazo. De hecho, mi abdomen es... mucho más sensible que mis brazos.",
+											"La cintura es donde giro para dar las patadas... así que tener tu mano aquí me pone algo tensa, pero en el buen sentido.",
+											"No sabía que me sentiría tan nerviosa con solo un toque en la cintura... es una sensación muy nueva."
+										],
+										"loop": [
+											"Mm... tus dedos se sienten tan cálidos contra mi piel. Casi me da cosquillas, pero se siente tan bien.",
+											"De verdad no esperaba que esto se sintiera tan intenso. Mi corazón empieza a latir un poco más rápido...",
+											"Si sigues sosteniéndome así... creo que terminaré perdiendo la compostura."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Me estás provocando, ¿verdad? No te limites a pasar de largo... concéntrate en un punto.",
+											"Así no es del todo. Mueve un poco los dedos... sí, justo ahí.",
+											"Apenas lo he notado a través de la ropa. No seas tan vergonzoso, {playerName}."
+										],
+										"bonus_green": [
+											"Ah... tu tacto... me está nublando un poco la cabeza. Está tan cálido...",
+											"Se te da muy bien encontrar las zonas correctas... me da mucho hormigueo en el pecho.",
+											"Ah... tu mano sabe perfectamente cómo apretar, {playerName}... me hace sentir muy deseada."
+										],
+										"bonus_yellow": [
+											"Mm... esa presión suave... se siente realmente bien. Sigue así, por favor.",
+											"Un poco más cerca... sí, presiona tu palma contra mí... es muy reconfortante.",
+											"Mm... sí, de esa forma... constante. Lo estás haciendo genial."
+										],
+										"idle": [
+											"Oye... eso es... muy directo por tu parte, {playerName}. Mi pecho es... realmente sensible.",
+											"Has ido directo a por mi pecho... no sé si debería ponerme nerviosa o simplemente aceptar lo atrevido que eres.",
+											"Puedo sentir mi corazón latir con fuerza justo bajo tu mano... espero que no lo escuches demasiado claro."
+										],
+										"loop": [
+											"Vale, vale... esto lo haces a propósito, ¿verdad? Provocándome de esta forma.",
+											"Je... aunque no me quejo. El calor de tu mano... me resulta muy reconfortante.",
+											"Se me está agitando un poco la respiración... que me aprietes así es sumamente excitante."
+										]
+									}
+								}
+							},
+							"display_name": "Primer contacto",
+							"text_lines": {},
+							"story": "La hora de cierre pasó hace mucho, pero Tifa rellena tu vaso en la barra vacía y se desplaza hacia tu lado del mostrador. Su sonrisa educada está desapareciendo."
+						},
+						"scene02": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Suave... he dicho suave. Eso ha sido un poco repentino.",
+											"Un poco más suave, ¿no crees? Apenas me estás tocando.",
+											"No lo estás logrando del todo. Centra tu tacto un poco más."
+										],
+										"bonus_green": [
+											"Mm... ese roce directo... me está provocando una ola de calor en mi interior.",
+											"Así. Justo así. Sigue haciendo eso, por favor.",
+											"Mm... sí, justo de esta manera. Tu mano se siente muy reconfortante."
+										],
+										"bonus_yellow": [
+											"Mm... eso está funcionando. Puedo sentir un agradable hormigueo.",
+											"Le estás cogiendo el truco. Mantén el ritmo constante.",
+											"Así mejor. Mantén la marcha."
+										],
+										"idle": [
+											"Ah... hace un poco de frío con la camisa abierta de esta manera, pero... tu tacto me hace olvidar la temperatura.",
+											"Me estás mirando fijamente... me hace sentir un poco cohibida, {playerName}.",
+											"Mi cuello y mi clavícula son zonas muy sensibles... trátalas con suavidad, por favor."
+										],
+										"loop": [
+											"Mm... tus dedos recorren mi cuello con tanta suavidad... me debilita todo el cuerpo.",
+											"Noto que mi respiración se está acelerando... de verdad se te da bien esto.",
+											"No pares, por favor... quiero seguir sintiendo este calor contra mi piel."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Despacio... no tan tosco. Las costillas me resultan un poco sensibles.",
+											"Apenas me estás tocando. No seas tan tímido, {playerName}.",
+											"Un poco más suave que eso. Intenta acompasar tu respiración con la mía."
+										],
+										"bonus_green": [
+											"Ah... ahí es... se siente tan cálido por dentro.",
+											"Ahí mismo. Tu tacto me está debilitando por completo.",
+											"Mm... ahí. No aflojes. Quiero sentirte más."
+										],
+										"bonus_yellow": [
+											"Mm... casi, pero intenta apretar un poco más firme.",
+											"No del todo, pero casi. Ajusta la presión un poco.",
+											"Así mejor. El calor de tu mano es muy agradable."
+										],
+										"idle": [
+											"Yo... creo que quiero que bajes un poco más, {playerName}, si te parece bien.",
+											"Estás recorriendo mis costillas con tanto cuidado... puedo sentir cada movimiento de tus dedos.",
+											"Empiezo a respirar con un poco de dificultad... sentir tus manos sobre mi piel desnuda es muy intenso."
+										],
+										"loop": [
+											"Mm... tus manos se sienten tan bien sobre mí. Puedo sentir el calor de tus palmas.",
+											"He pensado en estar así de cerca de ti... probablemente más de lo que debería admitir.",
+											"No me sueltes, {playerName}. Quiero seguir rodeada de tu calor."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... espera, eso ha sido demasiado repentino. Ve un poco más despacio.",
+											"Cambia de posición... sí, de esa forma. Eso está mucho mejor.",
+											"Estás perdiendo el ritmo. Mantén las manos firmes."
+										],
+										"bonus_green": [
+											"Mm... ah... ese apretón... me está dejando completamente indefensa.",
+											"No pares... por favor no pares. Quiero sentir cómo me tocas.",
+											"Ah... sí, justo así. Es tan cálido y estimulante."
+										],
+										"bonus_yellow": [
+											"Mm... esta presión es perfecta. Sigue así, por favor.",
+											"Casi... solo un poquito más de esa manera.",
+											"Eso no está... nada mal. Mantén esa velocidad."
+										],
+										"idle": [
+											"Ah... ¿las dos manos a la vez? Te has lanzado con todo, ¿eh?",
+											"Me estás tocando los pechos de forma tan directa... el corazón me va a mil por hora.",
+											"Je... de acuerdo. Estoy lista. Solo... asegúrate de no parar."
+										],
+										"loop": [
+											"Mm... tus pulgares me rozan los pezones con tanta suavidad... me da vueltas la cabeza.",
+											"No me provoques, {playerName}. Apriétalos... justo de esa forma.",
+											"No puedo pensar con claridad cuando me tocas así... se siente tan bien."
+										]
+									}
+								}
+							},
+							"display_name": "Acercarse",
+							"text_lines": {},
+							"story": "En el bar, Tifa deja que su top suba por encima del encaje de su sostén y culpa al aire fresco de su sonrojo. Sus ojos no dejan de retarte a mirar más abajo."
+						},
+						"scene03": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Cuidado... son sensibles. No aprietes demasiado fuerte de golpe.",
+											"Apenas estás haciendo nada. Intenta ser un poco más firme.",
+											"Estás perdiendo el ritmo. Concéntrate en mí, {playerName}."
+										],
+										"bonus_green": [
+											"¡Ah!... ese roce tan directo... me está provocando una ola de calor en mi interior.",
+											"Sí... justo ahí. La forma en que los pellizcas es increíble.",
+											"Mm... no dejes de tocarme de esa manera. Se siente demasiado bien."
+										],
+										"bonus_yellow": [
+											"Mm... noto cómo se acumula el calor en el pecho.",
+											"Cada vez más cálido... sí, es exactamente eso.",
+											"Esto funciona... sigue así, por favor."
+										],
+										"idle": [
+											"Ah... ahora me estás tocando de una forma muy íntima. Mi pecho es... realmente sensible.",
+											"Son más sensibles de lo que esperaba... me hormiguean mucho los pezones.",
+											"Has descubierto muy rápido cómo hacerme temblar... tienes mucho talento, {playerName}."
+										],
+										"loop": [
+											"Mm... no puedo evitar gemir cuando me acaricias de esa manera... qué vergüenza.",
+											"Tus manos se sienten tan cálidas y firmes... por favor, no dejes de tocarme.",
+											"No pares... quiero seguir sintiendo tus palmas apretándome."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Un poco a la izquierda... sí, justo ahí.",
+											"Aquí... centra tu tacto justo en mi centro.",
+											"No estás dando en el blanco. Intenta presionar un poco más firme."
+										],
+										"bonus_green": [
+											"Mm... sí... esa fricción... hace que todo mi cuerpo se derrita...",
+											"Yo... {playerName}... estás tan caliente... por favor no pares...",
+											"Ah... ahí... justo ahí. Eso se siente absolutamente increíble."
+										],
+										"bonus_yellow": [
+											"Sigue así... la fricción está generando mucho calor.",
+											"Estás cerca... noto cómo mi cuerpo se va preparando.",
+											"Mm... sigue con eso. No bajes el ritmo."
+										],
+										"idle": [
+											"Oye... eso está... muy cerca de mi centro. Me estás tocando a través de la braguita...",
+											"Dame un segundo... el corazón me late muy deprisa... bien. Estoy lista.",
+											"Bien... eso es realmente agradable. Que tus dedos me rocen ahí es muy estimulante."
+										],
+										"loop": [
+											"Mm... justo ahí... tus dedos están muy cálidos contra mi humedad.",
+											"Me estás volviendo loca, {playerName}... no sabía que podía sentirme así.",
+											"Quiero sentirte más cerca... no te alejes de mí, por favor."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Espera... de esa forma no. Intenta moverte un poco más despacio al principio.",
+											"Más despacio... sí, deja que me acostumbre primero a la profundidad.",
+											"Estás perdiendo el ritmo. No te apresures, {playerName}."
+										],
+										"bonus_green": [
+											"¡Ah!... eso es... ahí mismo... ¡estás dando en mi punto sensible!",
+											"Sí... justo ahí, no dejes de moverte... ¡se siente de maravilla!",
+											"Ah... ahí mismo... noto cómo me voy estrechando alrededor de tus dedos..."
+										],
+										"bonus_yellow": [
+											"Mm... un poco más profundo... sí, de esa forma... es increíble.",
+											"Ve un poco más rápido... quiero sentir más fricción.",
+											"Eso es... sigue así... me falta muy poco."
+										],
+										"idle": [
+											"Ah... ¿de verdad vas a... meter tus dedos dentro? Ya estoy... muy mojada.",
+											"Dos dedos... eso es... bastante profundo, {playerName}. Me está llenando.",
+											"Ya estoy... sintiendo demasiadas cosas. Ve con cuidado al principio, por favor."
+										],
+										"loop": [
+											"Mm... ah... cada vez que introduces tus dedos... se me queda la mente en blanco.",
+											"No puedo pensar con claridad cuando haces eso... el calor es demasiado fuerte.",
+											"...No pares. Quiero que sigas moviéndote de esa manera."
+										]
+									}
+								}
+							},
+							"display_name": "Calibración",
+							"text_lines": {},
+							"story": "Tifa se apoya en la barra iluminada por el quinqué, sin chaqueta y con el top muy arriba, esperándote. Pide un segundo para respirar mientras su corazón se adelanta."
+						},
+						"scene04": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Ve un poco más despacio. No tenemos que apresurarnos, {playerName}.",
+											"Ahí está. Déjame ajustar mi agarre un poco... sí, así.",
+											"Apenas te estás moviendo... no puedo sentirte bien si te quedas tan quieto."
+										],
+										"bonus_green": [
+											"Mm... te sientes tan cálido y firme en mi mano. Es muy estimulante.",
+											"Sí. Justo así. Déjame mover la mano hacia arriba y hacia abajo...",
+											"Ah... eso es... justo así, {playerName}. Estás tan caliente."
+										],
+										"bonus_yellow": [
+											"Puedo sentir cuánto te gusta esto... estás pulsando contra mis dedos.",
+											"Mantén el ritmo constante. Estamos logrando un buen ritmo.",
+											"Mm... sí, está bien. ¿Un poco más rápido? Intentémoslo."
+										],
+										"idle": [
+											"Estas manos han dado muchos golpes en mi vida... pero también pueden hacer otras cosas.",
+											"Como esto... sosteniéndote con tanta suavidad. Espero que los callos de mis palmas no sean demasiado ásperos para ti.",
+											"Quiero hacerte sentir bien, {playerName}. Dime si la presión está bien."
+										],
+										"loop": [
+											"Mm... ¿te gusta la sensación de mi mano? Siento cómo te pones más duro en mi palma.",
+											"Tu respiración se vuelve más pesada... eso significa que lo estoy haciendo bien, ¿verdad?",
+											"Me gusta escuchar los suaves sonidos que haces cuando te acaricio así."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Espera... déjame ajustar mi pulgar. El ángulo no es el adecuado.",
+											"¿Así? Dime si quieres que me concentre más en la punta.",
+											"¿Muy lento? Puedo acelerar el movimiento si quieres más intensidad."
+										],
+										"bonus_green": [
+											"Mm... tu reacción... hace que mi propio corazón lata más rápido.",
+											"Has encontrado el ángulo correcto. Cada pasada hace que lubriques mucho.",
+											"Ah... sí... tú también lo sientes, ¿verdad? La fricción se siente muy caliente."
+										],
+										"bonus_yellow": [
+											"Mm... continúa. El calor de tu cuerpo se transmite a mis manos.",
+											"Le estás tomando el truco. El ritmo está empezando a acelerar.",
+											"Mm... ya casi. Mantén tus ojos en mí, {playerName}."
+										],
+										"idle": [
+											"La gente suele fijarse en mis manos por los guantes... pero ahora mismo, son solo para ti.",
+											"Pensé que debía usar mi destreza en algo que te hiciera feliz.",
+											"Je... tiemblas un poco cuando toco la punta. Eso es lindo."
+										],
+										"loop": [
+											"Mm... mírame. {playerName}, mírame a la cara mientras hago esto.",
+											"Quiero ver tu expresión cuando estés a punto de llegar al límite. No mires a otro lado.",
+											"Tu líquido preseminal cubre mis dedos... es tan cálido y resbaladizo."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Espera... déjame acomodar mis hands. Ahora están un poco resbaladizas.",
+											"Bien, intentémoslo de nuevo. Mantén el cuerpo relajado.",
+											"Estás perdiendo el ritmo. Concéntrate en mis movimientos, {playerName}."
+										],
+										"bonus_green": [
+											"Mm... te sientes tan caliente... estás a punto de correrte, ¿verdad?",
+											"Puedo sentir cuánto estás disfrutando esto... tu cuerpo está temblando.",
+											"Ah... así es, {playerName}... justo así. Déjalo salir todo."
+										],
+										"bonus_yellow": [
+											"Mm... sigue mi ritmo. Hagamos subir la temperatura juntos.",
+											"Mantén el ritmo... sí, la velocidad es perfecta justo ahora.",
+											"Mm... ya casi... mantente concentrado en mis manos."
+										],
+										"idle": [
+											"Ambas manos al mismo tiempo, ¿eh? Creo que puedo manejarlo.",
+											"No me subestimes, {playerName}. Tengo un gran control sobre mis manos.",
+											"Esto se siente muy íntimo... usar ambas manos para envolverte."
+										],
+										"loop": [
+											"Mm... estás tan cerca... puedo sentir tus pulsaciones.",
+											"Tu sabor... ya está en mis dedos. Hace que me dé un poco de vueltas la cabeza.",
+											"Quiero escucharte... no te contengas. Déjame oír cuánto te gusta esto."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								},
+								{
+									"id": "mouth",
+									"label": "Boca"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Manos expertas",
+							"text_lines": {
+								"finished_body": [
+									"...Mm. Tu semen está... tan cálido en mi pecho. Se siente pegajoso pero reconfortante.",
+									"...De verdad no pudiste contenerte al final, ¿eh? Mira el desastre que hicimos.",
+									"...Mi pulso está anormalmente rápido... pero ver lo satisfecho que te ves hace que valga la pena.",
+									"...Hmph. Tenerlo por toda mi camisa es un poco problemático, pero... no me importa mucho.",
+									"...Puedo sentirlo goteando por mi piel. Por favor, quédate cerca de mí un poco más.",
+									"...Je. Realmente diste todo de ti, {playerName}. Supongo que mis manos hicieron un buen trabajo."
+								],
+								"finished_mouth": [
+									"...Mm. Me lo tragué todo... no me mires así, es vergonzoso.",
+									"...Tu sabor es... bastante fuerte, pero no está mal. Se siente muy íntimo.",
+									"...Elegí hacer esto, {playerName}. Quería sentir cada parte de ti.",
+									"...Je. Realmente te gustó tener mi boca alrededor de ti, ¿verdad?",
+									"...No voy a enjuagarme la boca todavía. Quiero saborear tu gusto por un momento.",
+									"...Mi garganta todavía está caliente. Es una sensación muy extraña pero agradable."
+								]
+							},
+							"story": "Arrodillada ante ti, Tifa se baja la camiseta y flexiona sus manos enguantadas con una sonrisa orgullosa. Esos puños suelen golpear, así que no seas duro con su orgullo."
+						},
+						"scene05": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Espera... el ángulo no es el correcto. Ajusta tus caderas ligeramente.",
+											"Intentémoslo de nuevo. Mantén tus movimientos constantes.",
+											"Ese ritmo no está del todo bien. Ve más despacio y sigue mi respiración."
+										],
+										"bonus_green": [
+											"Ah... sí, justo ahí... estás dando exactamente en el clavo.",
+											"Sí. Sigue haciéndolo así. Se siente increíblemente bien por dentro.",
+											"Ah... justo así... no cambies nada, {playerName}."
+										],
+										"bonus_yellow": [
+											"Mm... eso es. Empuja un poco más profundo si puedes.",
+											"Mantén ese ritmo. La profundidad que alcanzas es perfecta.",
+											"Siento cómo me vas estirando... es una sensación sumamente intensa."
+										],
+										"idle": [
+											"Ah... así de despacio... me permite sentir cada milímetro de ti dentro de mí.",
+											"Te sientes tan grande y cálido... me llenas por completo.",
+											"Solo... muévete despacio al principio, {playerName}. Dejemos que nuestros cuerpos se adapten."
+										],
+										"loop": [
+											"Mm... ah... siento cómo te deslizas contra mis paredes... es muy intenso.",
+											"Tu calor se extiende por todo mi cuerpo... me estoy derritiendo por dentro.",
+											"Muévete... muévete por favor... quiero sentir más de tu ritmo."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"No tan rápido... primero sincronicemos nuestro ritmo.",
+											"Te estás conteniendo, ¿verdad? Puedo aguantar un poco más que esto.",
+											"El ritmo se desvió un poco. Concéntrate en cómo se conectan nuestros cuerpos."
+										],
+										"bonus_green": [
+											"Ah... mm... ese ritmo... está haciendo que mis pensamientos se dispersen...",
+											"Tus manos se sienten tan bien cuando me sujetas así... sí...",
+											"Ah... sí. Justo así. El calor interior es increíble."
+										],
+										"bonus_yellow": [
+											"Sujétame más fuerte... sí, manténme apretada contra ti.",
+											"Sí. Así. Sigue empujando en ese ángulo.",
+											"Ese ritmo está funcionando a la perfección. Manténlo constante, {playerName}."
+										],
+										"idle": [
+											"Tus manos en mi cintura son tan firmes... me hace sentir segura, incluso estando así.",
+											"No voy a ir a ningún lado, {playerName}. Soy completamente tuya en este momento.",
+											"Mm... tu respiración está justo al lado de mi oído... hace que mi cara se caliente tanto."
+										],
+										"loop": [
+											"Ah... mm... la fricción está empezando a aumentar... se siente tan cálido.",
+											"Justo ahí, {playerName}... estás rozando mi punto más sensible...",
+											"No me dejes ir. Sigue sujetando mi cintura con fuerza."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... espera... eso es demasiado brusco... mantén el equilibrio.",
+											"Demasiado rápido... ve un poco más despacio... sí, así.",
+											"Estás perdiendo el ritmo... no empujes a ciegas, {playerName}."
+										],
+										"bonus_green": [
+											"¡Ah...! ¡justo ahí! Estás golpeando tan fuerte...!",
+											"Sí... sí... ¡sigue embistiéndome de esa manera!",
+											"Ah... sí, justo así, ni se te ocurra parar..."
+										],
+										"bonus_yellow": [
+											"Mm... ah... la velocidad es... increíble... me está volviendo loca.",
+											"Mantén el ritmo... ¡no disminuyas la velocidad ahora!",
+											"Mm... bien... quédate justo ahí. Ese ritmo es perfecto."
+										],
+										"idle": [
+											"Ah... ah... ¡esto es... tan rápido! ¡Mi mente está empezando a dar vueltas!",
+											"No puedo... ya no puedo pensar con claridad... ¡esto es demasiado intenso!",
+											"...{playerName}... puedo sentir tu pulso caliente dentro de mí..."
+										],
+										"loop": [
+											"Ah... mm... ¡cada una de las embestidas me está llevando al límite!",
+											"No pares... por favor, no pares... estoy tan cerca...",
+											"No puedo aguantar... mi cuerpo se está... derritiendo por completo..."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "butt",
+									"label": "Trasero"
+								},
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Detrás de la barra",
+							"text_lines": {
+								"finished_butt": [
+									"...Mm. Tu semen en mi trasero... puedo sentir el calor extendiéndose.",
+									"...Realmente te desquitaste, ¿eh? Mira todo lo que liberaste.",
+									"...Mis piernas están temblando muchísimo... te echo la culpa de esto, {playerName}.",
+									"...Jeje. Tener tu semilla en mi piel... lo tomaré como un cumplido.",
+									"...Apenas puedo ponerme derecha. De verdad no te contuviste para nada.",
+									"...Por favor, déjame apoyarme en ti. No tengo fuerzas para moverme ahora mismo."
+								],
+								"finished_vaginal": [
+									"...Mm... te corriste dentro de mí, {playerName}. Se siente tan cálido.",
+									"...Puedo sentirlo... cada una de las gotas llenándome en lo más profundo.",
+									"...Mi abdomen bajo se siente tan lleno... es una sensación extraña pero hermosa.",
+									"...No me arrepiento de esto, ni un poco. Quería ser llenada por ti.",
+									"...Por favor, quédate así... solo por un momento. No salgas todavía.",
+									"...Tu corazón latiendo... se escucha tan fuerte contra mi espalda. Me gusta."
+								]
+							},
+							"story": "Inclinada sobre el mostrador, Tifa te mira hacia atrás sobre un hombro desnudo, con las palmas apoyadas en la madera. Dice que esta noche es toda tuya, y lo dice en serio."
+						},
+						"scene06": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Espera... déjame acomodar las piernas. El ángulo está un poco desviado.",
+											"Bien... ahora. Intenta deslizarte hacia adentro lentamente.",
+											"Ese ritmo se está perdiendo. Mantén tu paso constante, {playerName}."
+										],
+										"bonus_green": [
+											"...ahí... justo ahí... ahí es exactamente donde se siente mejor.",
+											"Sí. Justo ahí. Tu profundidad está dando en mi punto sensible.",
+											"...sí, justo así. Se siente tan cálido."
+										],
+										"bonus_yellow": [
+											"...eso es. Muévete conmigo... sincronicemos nuestra respiración.",
+											"Mantén ese ritmo. La profundidad que alcanzas es muy satisfactoria.",
+											"...sigue con ese ritmo. Se siente realmente bien."
+										],
+										"idle": [
+											"...mirándome así... me hace sentir tan expuesta, pero muy feliz.",
+											"Mírame a la cara... quiero que veas cuánto me estás afectando, {playerName}.",
+											"Tus ojos son tan cálidos... hace que la sensación interior se sientan aún más profunda."
+										],
+										"loop": [
+											"...lento y profundo... puedo sentir cada movimiento.",
+											"Puedo ver mi expresión reflejada en tus ojos... me veo tan nerviosa.",
+											"No mires a otro lado. Quiero compartir todo este momento contigo."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Tu mano... la estás apretando demasiado. Solo un poco más suave.",
+											"Más suave en mis caderas... sí, así. Eso está mucho mejor.",
+											"El ritmo se desvió un poco. Concéntrate en mis movimientos y recupéralo."
+										],
+										"bonus_green": [
+											"...apretando mis pechos con ambas manos mientras embistes... sí...",
+											"Estás dando justo en el clavo... ni se te ocurra parar...",
+											"...sí... justo así. La fricción es increíble."
+										],
+										"bonus_yellow": [
+											"Mm... no te olvides de moverte. Sigue moviendo tus caderas.",
+											"Ese ritmo es realmente bueno. Sigue así, {playerName}.",
+											"...sí... justo así. No disminuyas la velocidad."
+										],
+										"idle": [
+											"...sosteniéndote tan cerca... puedo sentir tus latidos contra los míos.",
+											"Tu mano en mi cintura y... moviéndote al mismo tiempo... es tan intenso.",
+											"Vas a hacer que pierda la compostura por completo si sigues mirándome así."
+										],
+										"loop": [
+											"...estás acelerando el ritmo... empiezo a sentir mucho calor.",
+											"Es casi demasiado, pero... todavía quiero más de ti dentro de mí.",
+											"{playerName}... por favor, sigue empujando así..."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... demasiado rápido... déjame recuperar el aliento por un segundo...",
+											"Ve un poco más despacio... déjame adaptarme a tu ritmo.",
+											"Perdiste el ritmo. Estaba justo al borde de llegar, {playerName}."
+										],
+										"bonus_green": [
+											"...¡sí! Más fuerte... por favor... ¡te quiero todo para mí!",
+											"...{playerName}... no pares... ¡embíste me con fuerza!",
+											"Justo ahí... no pares, {playerName}, ¡por favor no pares!"
+										],
+										"bonus_yellow": [
+											"...este ritmo tan rápido... me está volviendo loca.",
+											"Sigue así... casi estamos ahí... ¡no pares!",
+											"...sí, así... mantenlo constante y rápido."
+										],
+										"idle": [
+											"...¡esto es demasiado intenso!... ¡no puedo pensar con claridad!",
+											"...no puedo... {playerName}... ¡estás llegando tan profundo!",
+											"Mírame a la cara... mira lo que me estás haciendo... es increíble..."
+										],
+										"loop": [
+											"...¡cada embestida me está llevando al límite!",
+											"No pares... estoy a punto... ¡estoy a punto de correrme!",
+											"...{playerName}... por favor... ¡sigue!"
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								},
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Cara a cara",
+							"text_lines": {
+								"finished_body": [
+									"...Mm. Tu semen... por todo mi vientre. Se siente tan cálido.",
+									"...Está empezando a escurrirse hacia abajo. Es una sensación muy pegajosa.",
+									"...Te ves tan satisfecho, {playerName}. Me alegra haber podido hacerte sentir así.",
+									"...Je. Yo también estoy completamente agotada. Mis músculos se sienten como gelatina.",
+									"...Limpiemos después. Quédate así abrazado en mis brazos por ahora.",
+									"...Tener tu calor en mi piel... me hace sentir tan cerca de ti."
+								],
+								"finished_vaginal": [
+									"...Mm... dentro de mí otra vez. Puedo sentir cada gota de tu calor.",
+									"...Tu semen se está acumulando en lo más profundo... se siente tan pesado y caliente.",
+									"...Deseaba tanto esto, {playerName}. Sabes que sí.",
+									"...No salgas todavía. Quédate dentro de mí... déjame sentirte un poco más.",
+									"...Tu rostro en este momento... se ve tan satisfecho y vulnerable. Quiero recordarlo.",
+									"...Me encanta sentir tus pulsaciones en mi interior... es tan reconfortante."
+								]
+							},
+							"story": "Tifa se estira sobre la barra y te pide que no quites la vista de su cara. Sentirse observada la hace sentir expuesta y encantada."
+						},
+						"scene07": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"¿Te estás quedando dormido sobre mí, {playerName}? Sigue moviéndote.",
+											"Apenas puedo sentir que te mueves... no contengas tu fuerza.",
+											"Un poco más de esfuerzo... no seas tan tímido, {playerName}."
+										],
+										"bonus_green": [
+											"Eso es... exactamente así... te sientes increíblemente bien dentro de mí.",
+											"Mm... estás empujando muy profundo ahora mismo... sigue haciéndolo así.",
+											"Perfecto... {playerName}... esto es absolutamente... perfecto."
+										],
+										"bonus_yellow": [
+											"Ah... un poco más... quiero sentir tu profundidad con más claridad.",
+											"Me estás tentando, ¿verdad? Me doy cuenta por la forma en que te detienes.",
+											"Casi perfecto... solo un poco más de profundidad... ah..."
+										],
+										"idle": [
+											"Ah... así despacio... bajo el cálido sol... se siente tan tranquilo.",
+											"No te apresures, {playerName}. Disfrutemos el sonido de las olas y nuestro calor.",
+											"Puedo sentir cada movimiento tuyo dentro de mí... se siente tan profundo."
+										],
+										"loop": [
+											"Mm... {playerName}... justo así... tu ritmo es tan reconfortante.",
+											"Ah... tan profundo y lento... puedo sentir todo moviéndose por dentro.",
+											"Este ritmo... siento que podría quedarme envuelta en ti para siempre."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Perdiste el ritmo. Vamos, {playerName}, concéntrate.",
+											"Ese ángulo no es el correcto... intenta ajustar tus caderas.",
+											"Estaba llegando muy cerca... no me tientes de esta manera."
+										],
+										"bonus_green": [
+											"Sí... ese ritmo... así es exactamente como quiero que te muevas.",
+											"Estás dando en el punto correcto... ni se te ocurra bajar la velocidad.",
+											"Mm... me estoy acercando... sigue haciéndolo justo así."
+										],
+										"bonus_yellow": [
+											"Casi... un poco más profundo... empuja hasta el fondo... ah...",
+											"Eso es bueno, pero quiero más... quiero todo tu calor.",
+											"Dale un poco más duro... no te preocupes, puedo resistirlo. Soy fuerte, ¿recuerdas?"
+										],
+										"idle": [
+											"Oh... más rápido ahora... el ritmo está empezando a volverse más intenso.",
+											"Mm... {playerName}... estás acelerando el ritmo... me gusta lo activo que eres.",
+											"Ah... tu calor se siente tan bien así... por favor no pares."
+										],
+										"loop": [
+											"Ah... sí... sigue así... la fricción realmente está aumentando el calor.",
+											"Ah... {playerName}... justo ahí... estás rozando mi punto sensible.",
+											"Mi cuerpo se está volviendo muy húmedo por ti... puedo oír los suaves sonidos húmedos que hacemos."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"{playerName}, sé que tienes más fuerza que esto.",
+											"Ese no es el ritmo rápido que quería... no tengas miedo de ir con fuerza.",
+											"No seas amable conmigo ahora mismo. No estoy hecha de cristal."
+										],
+										"bonus_green": [
+											"¡SÍ!... {playerName}... ¡justo así!... ¡me corro! ¡Me estoy corriendo!",
+											"Más duro... por favor... ¡quiero sentirte lo más profundo posible!",
+											"Puedo sentirte empujando hasta mi matriz... es demasiado... ¡ah!"
+										],
+										"bonus_yellow": [
+											"Más... {playerName}... necesito que vayas más rápido... ¡dame todo!",
+											"Más duro... vamos... sé que puedes hacerlo... ¡déjame sentir tu fuerza!",
+											"Casi... casi... {playerName}... ¡por favor, no pares ahora!"
+										],
+										"idle": [
+											"¡Oh Dios!... {playerName}... ¡tan fuerte! ¡Estás chocando contra mi interior!",
+											"Ja... sí... no te contengas... ¡dame todo lo que tienes!",
+											"Ah... {playerName}... ¡todo mi cuerpo está temblando por tu fuerza!"
+										],
+										"loop": [
+											"Ja... ja... {playerName}... ¡estoy a punto!... ¡estoy a punto de estallar!",
+											"Tan profundo... tan rápido... no puedo... ah... ¡no puedo pensar en nada!",
+											"No pares... por favor... no pares... ¡estoy tan cerca!"
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								},
+								{
+									"id": "face",
+									"label": "Cara"
+								},
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Calor en la playa",
+							"text_lines": {
+								"finished_body": [
+									"Ah... {playerName}... está por todo mi cuerpo. Siento el calor en todas partes.",
+									"Mm... mírame... realmente cubriste mi pecho y mi vientre con tu semilla.",
+									"Tanto semen en mi piel... soy un completo desastre por tu culpa, je.",
+									"Todavía está cálido en mi piel... se siente pegajoso pero muy íntimo.",
+									"...Me dejaste una gran marca... y también a mi traje de baño. Está cubierto.",
+									"Mm... la próxima vez, quiero que te corras adentro. Por favor."
+								],
+								"finished_face": [
+									"Ah... {playerName}... está por toda mi cara. Se siente tan cálido y pegajoso.",
+									"Mm... lo pusiste en todas partes... en mis mejillas... mis labios...",
+									"Puedo saborear un poco... realmente no te contuviste al final.",
+									"Está goteando por mi barbilla... hiciste un desastre tan hermoso conmigo.",
+									"...No lo limpies todavía. Déjame disfrutar esta sensación de ser tuya.",
+									"Mm... te estaba mirando directamente a los ojos cuando te corriste. Fue tan intenso."
+								],
+								"finished_vaginal": [
+									"Te estás corriendo dentro de mí... {playerName}... puedo sentir las pulsaciones tan profundas.",
+									"Lléname por completo... quiero cada gota de tu calor.",
+									"Puedo sentir tu semen esparciéndose dentro de mi interior... no salgas todavía, quédate.",
+									"Mm... todavía está latiendo dentro de mí... me encanta absolutamente esta sensación.",
+									"Tan cálido... está empezando a gotear fuera de mí... se siente tan satisfactorio.",
+									"...Quédate dentro de mí un poco más. Aún no estoy lista para dejar ir tu calor."
+								]
+							},
+							"story": "En una playa soleada, Tifa se hunde en la arena con su bikini de volantes y te hace señas para que te acerques a ella. Su sonrisa sugiere que el día está a punto de calentarse."
+						}
+					}
+				}
+			}
+		},
+		"CH03": {
+			"display_name": "Reze",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Escenario Uno",
+					"scenes": {
+						"scene01": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Demasiado vacilante. Apenas estás tocando la superficie.",
+											"Tócame como si lo dijeras en serio. No tengas tanto miedo.",
+											"No me digas que te estás volviendo tímido ahora, {playerName}."
+										],
+										"bonus_green": [
+											"...Ahí. Ese punto me hace sentir una pequeña chispa.",
+											"Encontraste un punto que no sabía que fuera tan sensible.",
+											"Tal vez debería dejar que me toques así más a menudo."
+										],
+										"bonus_yellow": [
+											"Mmm. Le vas agarrando el truco.",
+											"...No está mal. El ritmo es agradable.",
+											"Sigue así, vas por buen camino."
+										],
+										"idle": [
+											"¿Empezando por mi pecho? Eres bastante atrevido, ¿verdad, {playerName}?",
+											"No muerdo... a menos que quieras que lo haga. Así que no estés tan tenso.",
+											"Je, tu mano está caliente. Se siente bien sobre mi piel."
+										],
+										"loop": [
+											"El agua de la piscina está fresca, pero donde me estás tocando empieza a sentirse caliente.",
+											"¿Estás intentando ver cuánto tiempo te dejaré hacer esto?",
+											"No mires hacia otro lado, {playerName}. Quiero ver tus ojos."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Piensas demasiado. Solo haz lo que quieras.",
+											"Deja de dudar, {playerName}; mi piel no muerde.",
+											"¿Estás esperando permiso? Solo tócame."
+										],
+										"bonus_green": [
+											"Mmm. Es un toque muy suave. De verdad me gusta.",
+											"Tienes un toque ligero. Hace que mi respiración se detenga un poco.",
+											"Sí... justo ahí. No dejes de delinear mis labios."
+										],
+										"bonus_yellow": [
+											"...Sigue. Vas llegando a algo.",
+											"Mmm... así es. Mantén ese ritmo.",
+											"Te estás volviendo más atrevido, ¿verdad? Bien."
+										],
+										"idle": [
+											"¿Delineando mis labios? Esa es una elección muy atrevida, {playerName}.",
+											"Mis labios sirven para muchas cosas... sonreír, hablar, provocar...",
+											"¿Esperas conseguir un beso o solo intentas distraerme?"
+										],
+										"loop": [
+											"He usado estos labios para muchas cosas. Mentir. Sonreír. Matar...",
+											"Pero ahora mismo, solo quiero ver para qué quieres usarlos tú.",
+											"Mmm, tu dedo está caliente. Hace que mis labios hormigueen un poco."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ángulo incorrecto. Inténtalo de nuevo. Bien esta vez.",
+											"¿Estás intentando provocarme o es que simplemente no sabes dónde tocar?",
+											"No te contengas. No me romperé."
+										],
+										"bonus_green": [
+											"Ah. Eso envió una pequeña chispa directo por mi columna.",
+											"...De verdad encontraste el punto correcto. Impresionante.",
+											"Sí, justo ahí. Hace que mi piel se sienta muy caliente."
+										],
+										"bonus_yellow": [
+											"...Un poco más de presión. Apenas me estás rozando.",
+											"Tienes que ser más directo, {playerName}.",
+											"Sigue así. No pierdas el ritmo ahora."
+										],
+										"idle": [
+											"Mi cuello es muy sensible... un movimiento en falso y podría tener que romperte los dedos. Je.",
+											"Estás tocando mi clavícula... me da cosquillas, pero de una manera agradable.",
+											"¿Es esto lo que querías? ¿Para ponerme nerviosa?"
+										],
+										"loop": [
+											"Podría detenerte, lo sabes. He detenido cosas mucho peores.",
+											"Pero... no te estoy deteniendo. Averigua qué significa eso.",
+											"Te tiemblan un poco las manos, {playerName}. ¿Estás nervioso?"
+										]
+									}
+								}
+							},
+							"display_name": "junto a la piscina",
+							"text_lines": {},
+							"story": "En la piscina nocturna, Reze está húmeda con su blusa y shorts, sonriendo con picardía mientras te sostiene la mirada. Promete no morder a menos que se lo pidas."
+						},
+						"scene02": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Te has tensado. Relájate. No voy a morder.",
+											"...Todavía no. Mantén tu mano firme.",
+											"Estás pensando demasiado. Solo deja que tus manos sigan tu instinto."
+										],
+										"bonus_green": [
+											"Mmm... no te acobardaste cuando te agarré. Me acordaré de eso.",
+											"Eso es... tu toque está haciendo que mi ritmo cardíaco se acelere.",
+											"Sí... justo ahí. La calidez está empezando a extenderse."
+										],
+										"bonus_yellow": [
+											"...Quédate quieto. No he terminado contigo.",
+											"Mmh... solo déjame disfrutar de esto un poco.",
+											"Lo estás haciendo bien. Mantén ese ritmo."
+										],
+										"idle": [
+											"Ah... mi camisa está desabotonada, y sin embargo te ves más nervioso que yo.",
+											"Dame tu mano... no te apartes.",
+											"Veamos si puedes mantener tus manos firmes esta vez."
+										],
+										"loop": [
+											"Mmm. Tus dedos saben a anticipación.",
+											"Tu toque es cálido, pero me hace sentir fría de una manera extraña... como una mecha esperando ser encendida.",
+											"Podría seguir así, pero quiero ver qué harás tú."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Fuera de centro. Aquí. Aquí.",
+											"Presta atención, {playerName}... te estás perdiendo la mejor parte.",
+											"Un poco más de enfoque. No andes tanteando a ciegas."
+										],
+										"bonus_green": [
+											"Ah... eso me provocó una descarga... hazlo otra vez.",
+											"...Justo ahí. Encontraste un punto muy bueno.",
+											"Mmm... sí, justo así. Se siente increíblemente bien."
+										],
+										"bonus_yellow": [
+											"...Más presión. Te estás conteniendo.",
+											"No seas tan delicado, {playerName}... puedo soportarlo.",
+											"Mantén el ritmo. Te estás volviendo mejor en esto."
+										],
+										"idle": [
+											"¿Deslizando tu mano por mis costillas? Esa es una zona bastante sensible a las cosquillas.",
+											"Puedo sentir la forma de tu palma contra mi costado descubierto. Se siente bien.",
+											"¿Estás intentando estrecharme, {playerName}?"
+										],
+										"loop": [
+											"Mmm. Puedes presionar más fuerte. No me romperé.",
+											"Mi piel es sensible aquí... cada pequeño movimiento se siente amplificado.",
+											"No me sueltes. Quiero seguir sintiendo este calor."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Demasiado fuerte. O demasiado suave. Elige uno y comprométete.",
+											"Le das demasiadas vueltas, {playerName}... solo tócame.",
+											"No te vuelvas tímido ahora. Ya has llegado hasta aquí."
+										],
+										"bonus_green": [
+											"Ah... mm. Esa es la fuerza perfecta... {playerName}.",
+											"Sí... justo ahí. Pellízcalos suavemente, así.",
+											"Estás haciendo que emita sonidos vergonzosos... deberías estar orgulloso."
+										],
+										"bonus_yellow": [
+											"...Más firme. No dudes de ti mismo.",
+											"Mmm, así... no te detengas ahora.",
+											"El ritmo es perfecto. Sigue así."
+										],
+										"idle": [
+											"Fuiste directo a mis pechos... ya no vacilas para nada, ¿verdad?",
+											"Ya se están calentando bajo tus palmas. Es una sensación agradable.",
+											"¿Puedo sentir mi corazón latir con fuerza... ¿tú también puedes sentirlo?"
+										],
+										"loop": [
+											"Mmm. Tu forma de apretar dice mucho sobre ti.",
+											"...La tuya dice que deseas más de lo que estás admitiendo.",
+											"Apretarlos así... hace que me sienta un poco mareada."
+										]
+									}
+								}
+							},
+							"display_name": "desabrochado",
+							"text_lines": {},
+							"story": "Reze se inclina hacia ti junto a la piscina, con la camisa abierta sobre su bralette de encaje y una sonrisa segura. Te pide la mano y te dice que no te alejes."
+						},
+						"scene03": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Demasiado brusco. Esto no es una pelea.",
+											"Sé un poco más suave, {playerName}... mi piel es sensible aquí.",
+											"Desacelera. Déjame disfrutar de la sensación."
+										],
+										"bonus_green": [
+											"Mm... así es... eres realmente bueno en esto.",
+											"Sí... justo ahí. Sigue así, se siente increíble.",
+											"Ah... estás haciendo que pierda mi compostura."
+										],
+										"bonus_yellow": [
+											"...Más despacio. Presta atención a cómo reacciono.",
+											"Mm... siénteme bien. No te apresures.",
+											"Mantén el ritmo. Se siente muy agradable."
+										],
+										"idle": [
+											"Mis pezones ya están duros... tú causaste eso, {playerName}.",
+											"Son muy sensibles... por favor, no los aprietes tan de repente.",
+											"Te ves muy concentrado. ¿Te gusta lo que ves?"
+										],
+										"loop": [
+											"Mm. Tus manos están calientes. No esperaba notarlo tanto.",
+											"Cada vez que los pellizcas, mi mente se vuelve un poco más borrosa.",
+											"No pares... quiero que sigas jugando con ellos."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Estás pensando demasiado. Solo agárrame.",
+											"¿Por qué estás tan tenso, {playerName}? Solo déjate llevar.",
+											"No te quedes merodeando por fuera. Tócame bien."
+										],
+										"bonus_green": [
+											"Ah... mm... sí. Exactamente así.",
+											"Ah... eso es... me estás haciendo perder la cabeza.",
+											"Sí... justo ahí. La fricción se siente increíble."
+										],
+										"bonus_yellow": [
+											"Mm. Casi estás en el lugar correcto.",
+											"...Continúa. No detengas la presión.",
+											"Un poco más rápido... sí, así."
+										],
+										"idle": [
+											"¿Tocándome a través de mis bragas? Ahora me estás provocando.",
+											"Ya me estoy mojando... espero que puedas sentir lo caliente que estoy.",
+											"Estás jugando un juego muy peligroso, {playerName}."
+										],
+										"loop": [
+											"Mm. Puedo sentir cuánto deseas esto.",
+											"La fricción está comenzando a acumularse... se siente como una mecha consumiéndose.",
+											"Quiero ver qué harás después. No me hagas esperar."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Lo estás evitando. Deja de ser tan cuidadoso y tócame bien.",
+											"¿Tienes miedo de lo que pasará si me tocas ahí, {playerName}?",
+											"Sigue mi ritmo. No empujes a ciegas."
+										],
+										"bonus_green": [
+											"Mm... ah... justo ahí... exactamente ahí, {playerName}.",
+											"Sí... estás dando en el punto exacto. Se siente tan bien...",
+											"¡Ah! ¡Eso es! ¡Sigue moviendo tus dedos así!"
+										],
+										"bonus_yellow": [
+											"...Un poco más arriba. Estás cerca.",
+											"Casi... solo un poco más.",
+											"Sí... aumenta la velocidad. Estoy cerca."
+										],
+										"idle": [
+											"Ah... ¿deslizando tus dedos dentro? Ya estoy muy mojada por ti.",
+											"Se siente tan lleno... tus dedos me están estirando por dentro.",
+											"Sé suave al principio... déjame acostumbrarme a tu tacto."
+										],
+										"loop": [
+											"Mm... puedes sentir lo caliente que estoy ahí. No finjas que no te diste cuenta.",
+											"Cada vez que deslizas tus dedos dentro, mi cuerpo se aprieta a su alrededor.",
+											"Sigue moviéndolos... quiero sentirte deslizarte más profundo."
+										]
+									}
+								}
+							},
+							"display_name": "Expuesta",
+							"text_lines": {},
+							"story": "Empapada en un encaje blanco que se pega a su piel, Reze espera al borde de la piscina con los brazos cruzados tras la espalda. Su sonrisa te reta a mirar cualquier otro lado."
+						},
+						"scene04": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...No estás respondiendo. O estás entumecido o estoy perdiendo mi toque.",
+											"Reacción equivocada. Déjame probar algo diferente.",
+											"...Demasiado lento. Piensas demasiado. Solo relájate."
+										],
+										"bonus_green": [
+											"...Ahí. Esa es la respuesta que quería. Sigue así.",
+											"Sabes mejor de lo que esperaba. Lo admitiré.",
+											"Me gustan los sonidos que haces. No los reprimas."
+										],
+										"bonus_yellow": [
+											"...Estás perdiendo la concentración. Presta atención a mi boca.",
+											"No me agarres del cabello. Yo decido el ritmo aquí, {playerName}.",
+											"...Sé que estás cerca. Pero aún no es el momento."
+										],
+										"idle": [
+											"Veamos a qué sabes hoy, {playerName}.",
+											"Me tomaré mi tiempo con esto. No intentes apresurarme.",
+											"Ya estás temblando... ¿tan excitado estás?"
+										],
+										"loop": [
+											"Lento... hasta arriba... lamiéndote así...",
+											"Haces un sonido tan lindo cuando mi lengua recorre la punta.",
+											"Podría hacer esto todo el día. La pregunta es, ¿podrás sobrevivir? Je."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Te has quedado callado. Ese no es el objetivo aquí.",
+											"Mal. Presta atención a lo que hace mi boca.",
+											"...Me estoy esforzando. Lo mínimo que podrías hacer es responder."
+										],
+										"bonus_green": [
+											"...Ahí está. Ese jadeo ahogado. Me encanta.",
+											"Tu miembro late contra mi garganta. Se siente tan bien.",
+											"Sí... justo así. Sigue respondiendo para mí."
+										],
+										"bonus_yellow": [
+											"...Agarra las sábanas, no mi cabeza. Yo tengo el control.",
+											"No te contengas. Quiero tu reacción real y cruda.",
+											"...No del todo. Déjame ajustar mi ángulo."
+										],
+										"idle": [
+											"Llevándote más profundo ahora... se siente tan caliente contra mi lengua.",
+											"Puedo sentirte retorcerte en mi boca. Es una buena reacción.",
+											"Estás completamente a mi merced ahora mismo. ¿Cómo se siente?"
+										],
+										"loop": [
+											"Arriba... y abajo... deslizando mi boca sobre ti así...",
+											"Estás intentando no hacer ruido, ¿verdad? No te contengas.",
+											"Tengo muy buen control de mi lengua. Estás a punto de descubrir qué tan bueno."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Me sujetaste la cabeza y luego te detuviste. Toma una decisión.",
+											"O empujas o no lo haces. Las medias tintas no me sirven.",
+											"...Te dejo tomar el control y dudas. Decepcionante."
+										],
+										"bonus_green": [
+											"...Me estás usando, y de verdad te estoy dejando... es un sentimiento nuevo.",
+											"Ngh... empuja más fuerte... quiero sentirte hasta el fondo... mmph...",
+											"...Mi garganta está llena de ti y... no quiero que pares. Sigue."
+										],
+										"bonus_yellow": [
+											"...No pierdas el ritmo. Lo tenías hace un segundo.",
+											"Más fuerte... si vas a hacer esto, hazlo en serio... mmph...",
+											"...Dudaste. No lo hagas. Te diré si quiero que te detengas."
+										],
+										"idle": [
+											"Me estás agarrando la cabeza... te estás volviendo valiente, {playerName}.",
+											"Ngh... tan profundo... no esperaba que me llenaras tan por completo.",
+											"Me lloran los ojos... pero no voy a parar. Empuja dentro."
+										],
+										"loop": [
+											"Ngh... mmph... me estás empujando hacia abajo, y te estoy dejando...",
+											"...Más profundo... puedo sentirte golpear el fondo de mi garganta... está tan caliente...",
+											"Hah... podría parar esto si quisiera. Recuérdalo. Elijo no hacerlo."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "mouth",
+									"label": "Boca"
+								},
+								{
+									"id": "face",
+									"label": "Cara"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Probando el sabor",
+							"text_lines": {
+								"finished_face": [
+									"...Por toda mi cara. Ya dejaste claro tu punto.",
+									"Caliente. Está goteando por mi mejilla. ...No me lo voy a limpiar.",
+									"...He sido marcada por peores cosas que esta. Con esta no me importa.",
+									"...Todavía en mi cara. Puedo sentirlo en mis labios. Una opción interesante.",
+									"Estás mirando fijamente. Bien. Eso es lo que quería que hicieras.",
+									"...Recuerda esto. No dejo que mucha gente se acerque tanto."
+								],
+								"finished_mouth": [
+									"...Mm. Así que a esto sabe tu semilla.",
+									"Está llenando mi boca... tan cálido... no esperaba que se sintiera tan caliente.",
+									"...No me lo voy a tragar todavía. Quiero saborear tu sabor por un momento.",
+									"Está goteando un poco... pero no dejaré que se desperdicie ni una sola gota.",
+									"Me sorprendiste, {playerName}. Fue mucho más de lo que esperaba.",
+									"...Mm. Creo que ahora entiendo por qué la gente se vuelve adicta a esto."
+								],
+								"finished_body": [
+									"...Por todo mi estómago. Realmente no pudiste contenerte, ¿verdad?",
+									"Caliente... puedo sentirlo escurrir. Es una sensación muy ardiente.",
+									"...He terminado cubierta de peores cosas que esta. Esta... de hecho es agradable.",
+									"Mira cuánto has ensuciado todo, {playerName}. Se nota que lo disfrutaste muchísimo.",
+									"Estás mirando. Bien. Me gusta cuando miras lo que me hiciste.",
+									"...Recuerda este sentimiento. No dejo que mucha gente se acerque tanto a mí."
+								]
+							},
+							"story": "Desnuda excepto por su gargantilla, Reze se arrodilla ante ti sobre los azulejos de la piscina y te mira con una sonrisa burlona. Tiene intención de tomarse su tiempo, así que no la apresures."
+						},
+						"scene05": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Quédate quieto. Déjame controlar el ángulo.",
+											"Yo tengo el control aquí arriba. No intentes empujar hacia arriba todavía.",
+											"Deja de moverte, {playerName}... déjame marcar el ritmo."
+										],
+										"bonus_green": [
+											"Mm... sí, justo ahí... ese ángulo da en mi punto.",
+											"...Ahí. Eso se siente increíble. No pares eso.",
+											"Sí... la forma en que nos frotamos me está volviendo loca."
+										],
+										"bonus_yellow": [
+											"Ah. Eso es. Sigue mi ritmo.",
+											"...Manténlo constante. No te apresures.",
+											"Ah... eso es... frótate contra mí así."
+										],
+										"idle": [
+											"Ah... te sientes tan diferente dentro de mí de lo que imaginaba.",
+											"Eres tan grande... me estiras de manera tan perfecta.",
+											"Solo quédate quieto. Yo soy la que tiene el control aquí."
+										],
+										"loop": [
+											"Mm... ah... puedo sentir cada centímetro de ti dentro de mí.",
+											"No te muevas, {playerName}. Déjame marcar el ritmo.",
+											"Frotarme contra ti así... hace que mi pecho se sienta tan caliente."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Te ablandaste dentro de mí. No hagas eso.",
+											"Manténte duro, {playerName}... quiero sentirte entero.",
+											"Si pierdes la concentración ahora, tendré que castigarte. Je."
+										],
+										"bonus_green": [
+											"¡Ah...! Sí... ¡sí, justo ahí!",
+											"...Así. Me estás dando muy profundo.",
+											"¡Sí! ¡Frota más fuerte! ¡Quiero sentirte tocar mi útero!"
+										],
+										"bonus_yellow": [
+											"Mm... sí, justo así... no pares.",
+											"...Empuja para encontrarme. Sigue mi velocidad.",
+											"Sí... la fricción se está volviendo tan caliente por dentro."
+										],
+										"idle": [
+											"Ah... mm... yo marco el paso... intenta seguirme el ritmo, {playerName}.",
+											"Tus manos están en mi cintura... agárralas más fuerte si quieres sostenerte.",
+											"Mi intimidad se está apretando tanto a tu alrededor... No puedo evitarlo."
+										],
+										"loop": [
+											"Mm... ah... tu polla se siente tan bien dentro de mí.",
+											"No te atrevas a parar. Sigue empujando hacia arriba dentro de mí.",
+											"El calor está aumentando... siento cómo me voy mojando más."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... ¡no vayas más despacio, no ahora!",
+											"Ah... sigue moviéndote, {playerName}... estoy tan cerca...",
+											"El ritmo... mantén el ritmo... ¡no lo pierdas ahora!"
+										],
+										"bonus_green": [
+											"¡Ah...! ...¡Sí, justo ahí!",
+											"Ah...! Me llenas tan perfectamente...",
+											"¡Justo ahí! ¡No pares, rebota más fuerte dentro de mí!"
+										],
+										"bonus_yellow": [
+											"Mm... ah... sí... ¡embíteme más fuerte, {playerName}!",
+											"...Más fuerte... ¡más fuerte... dámelo todo!",
+											"Sí... quédate a esta velocidad... ¡se siente increíble!"
+										],
+										"idle": [
+											"Ah... ah... ¡mi mente se está quedando... completamente en blanco!",
+											"...Yo... ¡no puedo pensar, es demasiado rápido!",
+											"...{playerName}... ¡me estás volviendo loca!"
+										],
+										"loop": [
+											"Ah... mm... ¡cada embestida hace temblar mi cuerpo!",
+											"No pares... no te atrevas a parar... ¡estoy cerca!",
+											"...¡Voy a... voy a explotar!"
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Arriba",
+							"text_lines": {
+								"finished_body": [
+									"...Ah. Acabaste en mi vientre.",
+									"Caliente... puedo sentirlo escurrir. Es una sensación muy caliente.",
+									"Mira lo que hiciste, {playerName}. Mi vientre está cubierto.",
+									"...Estoy viendo cómo se extiende. Es bastante fascinante.",
+									"...Interesante. No pensé que me gustaría sentir tu semilla sobre mí a este punto.",
+									"Pareces tan agitado... ¿te monté demasiado fuerte? Je."
+								],
+								"finished_vaginal": [
+									"Mm... acabaste dentro de mí. Siento cómo me llenas.",
+									"Está tan caliente... acumulándose en lo profundo de mi vientre.",
+									"...Esta sensación... es completamente nueva para mí.",
+									"Está goteando fuera de mí ahora... puedo sentirlo deslizarse por mis muslos.",
+									"...Hm. No esperaba sentirme tan emocional por esto.",
+									"No te muevas todavía. Sigamos conectados así un poco más."
+								]
+							},
+							"story": "Al borde de la piscina Reze se sienta a horcajadas sobre ti, desnuda salvo por su gargantilla, tomando la iniciativa con mirada seductora. Dice que el ritmo lo marca ella, así que intenta seguirle."
+						},
+						"scene06": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Eso no es marcar el paso. Eso es apenas moverse, {playerName}.",
+											"O te comprometes o no. No me gustan las medias tintas.",
+											"Si me vas a tocar, {playerName}, hazlo bien."
+										],
+										"bonus_green": [
+											"...Despacio es interesante. Estoy aprendiendo cosas sobre mí misma.",
+											"Mi intimidad está mojada por ti. Me di cuenta antes que tú.",
+											"Mm... cada embestida lenta me vuelve loca."
+										],
+										"bonus_yellow": [
+											"...Estás siendo muy deliberado. Puedo trabajar con eso.",
+											"Ve un poco más profundo. Aún no estás en el fondo.",
+											"No pares, {playerName}... entra hasta el fondo."
+										],
+										"idle": [
+											"Mirándome fijamente mientras haces esto... es un poco vergonzoso, {playerName}.",
+											"Puedo sentir cada centímetro de ti moviéndose lentamente dentro de mí. Es tan intenso.",
+											"Tus ojos están tan concentrados... ¿te gusta verme así?"
+										],
+										"loop": [
+											"...Adentro y afuera. Constante. Estoy siguiendo cada movimiento.",
+											"Mi cuerpo está respondiendo mucho más de lo que planeé. Eso es... peligroso.",
+											"No cambies el ritmo todavía. Déjame disfrutar de este calor lento."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Cambiaste el ritmo de forma incorrecta. Tenía algo acumulándose ahí.",
+											"Hazlo bien. Como antes, pero más rápido.",
+											"No pierdas el ritmo ahora, {playerName}."
+										],
+										"bonus_green": [
+											"...Estoy haciendo sonidos que no planeaba hacer. Eso es culpa tuya.",
+											"A mi cuerpo le gusta esto... mucho más de lo que esperaba admitir.",
+											"Ah... le estás dando tan perfectamente... no pares."
+										],
+										"bonus_yellow": [
+											"...Cerca. Casi estás en el lugar correcto.",
+											"Ajusta tu ángulo. Un poco más profundo. Ahora.",
+											"Mm... justo ahí. Entra más profundo."
+										],
+										"idle": [
+											"Ah... tus caderas se mueven más rápido... empieza a sentirse tan caliente por dentro.",
+											"Te estoy apretando tanto... Espero que lo sientas.",
+											"Ngh, me estás haciendo emitir sonidos tan desvergonzados."
+										],
+										"loop": [
+											"...El ritmo está aumentando. Siento cómo me aprieto a tu alrededor.",
+											"Algo me está pasando... ya no puedo controlar mi propio cuerpo.",
+											"Hnn... no pares. Mantén esta velocidad."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Perdiste el ritmo de nuevo. Justo cuando se estaba acumulando.",
+											"Casi estaba ahí. Ahora ya no. Arréglalo.",
+											"...Te diré exactamente qué hacer. Presta atención."
+										],
+										"bonus_green": [
+											"...Haah... me estoy viniendo... no planeaba hacerlo todavía...",
+											"Tu polla me está haciendo algo en lo que tendré que pensar más tarde.",
+											"...Por favor, no pares. Dije lo que dije. Montame hasta el final."
+										],
+										"bonus_yellow": [
+											"...Casi... hnn... solo un poco más...",
+											"Estás justo en el límite de lo que necesito.",
+											"Más fuerte. Dije más fuerte. No te contengas."
+										],
+										"idle": [
+											"más fuerte... ngh... sí... no vayas más despacio...",
+											"No suelo ser tan ruidosa, ¿sabes? Tómalo como un cumplido.",
+											"Mierda... estás golpeando mi núcleo tan fuerte... ¡no puedo respirar!"
+										],
+										"loop": [
+											"...Estoy... hah... todo mi cuerpo está reaccionando a ti...",
+											"Justo ahí... no te muevas de ese punto... ¡embíteme!",
+											"...Estoy cerca. No fingiré que no. Quiero venirme contigo."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Dejarse llevar",
+							"text_lines": {
+								"finished_body": [
+									"...Estás acabando en mi vientre. Se siente tan caliente.",
+									"Puedo sentir tu semen golpeando mi piel. Está caliente y se extiende.",
+									"No me importa este desastre en absoluto. Se siente... íntimo.",
+									"Mira el desastre que hiciste, {playerName}. Realmente te debe haber gustado esto.",
+									"Te estoy mirando, y... no estoy segura de cómo describir este sentimiento.",
+									"...Pero no es malo. De hecho, se siente realmente agradable."
+								],
+								"finished_vaginal": [
+									"ah... ah... yo... me llenaste... por completo...",
+									"...Adentro... llenándome... cada gota... ngh... hahhh...",
+									"...Yo... ha... eso fue... increíble, {playerName}.",
+									"...Haah... tan caliente... puedo sentir tu calor acumulándose dentro de mí...",
+									"...Me perdí por completo por un segundo. Eso nunca había pasado.",
+									"...He vuelto ahora. En su mayoría. No te salgas todavía."
+								]
+							},
+							"story": "Tumbada en los azulejos, Reze yace desnuda con las piernas abiertas y las manos alzadas en señal de rendición. Espera que estés listo para lo fuerte que puede llegar a gritar."
+						},
+						"scene07": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...No te estás moviendo bien. Puedo sentir cuando está mal.",
+											"Otra vez. Inténtalo en serio esta vez.",
+											"Estás perdiendo el ritmo, {playerName}... presta atención."
+										],
+										"bonus_green": [
+											"...Mis caderas quieren moverse. Se lo estoy permitiendo.",
+											"Este ángulo da en un lugar que no esperaba.",
+											"Ah... sí, justo ahí... esto se siente increíble."
+										],
+										"bonus_yellow": [
+											"...Bien. Casi donde lo necesito.",
+											"Empuja dentro de mí un poco más. Desde atrás, así.",
+											"Mm... sí, justo así. Sigue."
+										],
+										"idle": [
+											"¿Mirando mi trasero? Realmente te gusta esta vista, ¿verdad, {playerName}?",
+											"Las orejas y la cola de gato... ¿me hacen ver linda, o simplemente peligrosa?",
+											"Puedo sentirte frotar contra mí desde atrás. Te sientes tan caliente."
+										],
+										"loop": [
+											"...No puedo ver tu cara. Eso es inusual para mí.",
+											"En su lugar, estoy sintiendo cómo se siente tu polla. Es un intercambio interesante.",
+											"...No vayas más despacio. Sigue deslizándote dentro."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...El ritmo se rompió. Lo sentí.",
+											"No dudes. Si te detienes, solo me frustraré. Empieza de nuevo.",
+											"No pares, {playerName}... mantén el paso."
+										],
+										"bonus_green": [
+											"...Me estoy frotando contra ti. ¿Te diste cuenta?",
+											"Mi cuerpo decidió eso antes que yo. Estoy de acuerdo con la decisión.",
+											"Ah... te sientes tan bien dentro de mí... no tengo suficiente."
+										],
+										"bonus_yellow": [
+											"...Cerca. Casi estás al ritmo correcto.",
+											"Un poco más rápido. Sigue lo que estoy haciendo.",
+											"Mm... sí, adáptate a mi ritmo... justo así."
+										],
+										"idle": [
+											"...Más rápido. Mi cuerpo se está adaptando al paso.",
+											"Ngh... puedo sentir cómo mi intimidad te aprieta más a esta velocidad.",
+											"...No voy a disculparme por hacer ese sonido."
+										],
+										"loop": [
+											"...Hah... el ritmo es correcto ahora...",
+											"Siento cómo me voy mojando más. Es vergonzoso, pero lo acepto.",
+											"...Más. Dame más de tu ritmo."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Fuiste más despacio. En mi trasero. Justo cuando estaba llegando.",
+											"Eso no está permitido. Más rápido. Ahora.",
+											"No me provoques, {playerName}... ¡empújame el trasero más fuerte!"
+										],
+										"bonus_green": [
+											"...Haah... empujando mi trasero tan fuerte y yo... me estoy viniendo...",
+											"Pierdo el control de mí misma a esta velocidad. Eso es nuevo.",
+											"...No pares. Lo digo en serio. Empújalo hasta el fondo."
+										],
+										"bonus_yellow": [
+											"...Casi... hnn... justo en el límite...",
+											"Más fuerte. En mi trasero. Todo.",
+											"...Necesito que no te contengas en este momento."
+										],
+										"idle": [
+											"... ngh... ahí... eso es... diferente...",
+											"Mi trasero está tan apretado alrededor de ti... puedo sentir cada movimiento...",
+											"... más rápido... sí... no te contengas..."
+										],
+										"loop": [
+											"... hah... hah... tan profundo... no sabía que me gustaría esto...",
+											"Mi cuerpo se está apretando alrededor de ti y no puedo detenerlo...",
+											"... no... no vayas más despacio... por favor..."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Vagina"
+								},
+								{
+									"id": "anal",
+									"label": "Anal"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Juego de gata",
+							"text_lines": {
+								"finished_anal": [
+									"...Acabando dentro de mi trasero... se siente tan caliente y lleno.",
+									"Puedo sentir cómo me llena. Caliente. Profundo. Ya está goteando fuera.",
+									"...Esa es una sensación para la que no tengo un marco de referencia previo. Lo guardaré en mi memoria.",
+									"...Todavía latiendo dentro de mi trasero... es un calor muy extraño.",
+									"Mi trasero se está apretando alrededor de ti. Intentando mantener tu semen dentro. No quiero que se detenga.",
+									"...No quiero. Lo he decidido. Me encanta este sentimiento."
+								],
+								"finished_body": [
+									"...En mi trasero. Acabaste por todas mis nalgas.",
+									"Puedo sentir cómo se extiende. Caliente sobre mi piel.",
+									"...La cola de gato definitivamente está estorbando ahora. Je.",
+									"...Todavía caliente. Goteando hacia abajo. Qué desastre.",
+									"Voy a fingir que no me importa la situación de la cola de gato tanto como en realidad.",
+									"En realidad, no me importa en absoluto. Fue excitante."
+								],
+								"finished_vaginal": [
+									"...Estás acabando dentro de mí. Se siente increíblemente caliente.",
+									"Puedo sentir cómo se extiende. Caliente. Llenando mi intimidad.",
+									"...Ya está goteando fuera. También puedo sentir eso.",
+									"...Todavía goteando... latiendo dentro de mí.",
+									"Mi intimidad se está apretando alrededor de la nada ahora. Intentando retener tu semen.",
+									"...No estoy segura de si lo logré, pero se sintió increíble."
+								]
+							},
+							"story": "En una cama en penumbra Reze se sienta sobre ti de espaldas con un bikini de hilo, orejas de gato erguidas y la cola balanceándose. Quiere que decidas si es linda o peligrosa."
+						}
+					}
+				}
+			}
+		},
+		"CH04": {
+			"display_name": "Ellen Joe",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Escenario Uno",
+					"scenes": {
+						"scene01": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ah. {playerName}. Ese ritmo está un poco descompasado.",
+											"Distrae más de lo que relaja. Inténtalo más despacio... siente la diferencia.",
+											"Intenta mantenerte concentrado, {playerName}. Más despacio es mejor."
+										],
+										"bonus_green": [
+											"Eso es... exactamente la presión correcta. No sabía que me gustaba esto.",
+											"Mi brazo se siente cálido hasta el hombro.",
+											"Este calor... se está extendiendo. No te acostumbres a esto."
+										],
+										"bonus_yellow": [
+											"Es agradable. Un poco ligero, pero agradable.",
+											"Intenta presionar un poco más. Como esto... sí. Ahí.",
+											"Mantienes la presión uniforme. Eso... no está mal."
+										],
+										"idle": [
+											"Mi brazo... estás siendo muy gentil. Eso es... hm. De acuerdo.",
+											"No suelo dejar que la gente me toque tan a la ligera. Esto se siente diferente.",
+											"...Gracias, {playerName}. Esto es agradable."
+										],
+										"loop": [
+											"Cada vez que tu mano se mueve, puedo sentir por dónde ha pasado. Como un rastro cálido.",
+											"Mi piel es muy sensible. Más que la de la mayoría de la gente, probablemente. Instinto de tiburón.",
+											"...Puedes continuar."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ah. Los círculos se hicieron más grandes. No funciona tan bien.",
+											"Más pequeños. Más despacio. Como antes.",
+											"Más lento. No te di permiso para despeinarme."
+										],
+										"bonus_green": [
+											"Apenas estoy despierta. Es tu culpa, {playerName}.",
+											"...No me importa en absoluto.",
+											"Es pacífico... casi demasiado pacífico. No le des tanta importancia."
+										],
+										"bonus_yellow": [
+											"Mm. Eso es agradable. Aunque podrías ir un poco más despacio.",
+											"Como si no fueras a ninguna parte. Porque no lo harás.",
+											"Ese punto... sí. Quédate justo ahí a ese ritmo."
+										],
+										"idle": [
+											"...Mm. Eso es lento. Sigue así.",
+											"Mis ojos quieren cerrarse. No me he dormido, sigo aquí. Solo estoy cómoda.",
+											"Estás cálido, {playerName}. Muy cálido."
+										],
+										"loop": [
+											"Creo que me está dando sueño. Eso... en realidad está bien.",
+											"Tu mano es muy firme. Es un poco como ser acunada.",
+											"...No te detengas. Todavía no."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... espera. Ir a contrapelo tira un poco. No es doloroso, solo...",
+											"La misma dirección cada vez. Siempre en la misma dirección. Así.",
+											"Mismo ritmo, {playerName}. No empieces a desviarte."
+										],
+										"bonus_green": [
+											"Se enrolló. Simplemente... no pude evitarlo. Se envolvió ligeramente alrededor de tu mano.",
+											"Lo siento. Eso no es algo que pueda controlar cuando se siente así.",
+											"Ngh... hace demasiado calor. Mi cola... está reaccionando por sí sola."
+										],
+										"bonus_yellow": [
+											"Es agradable. La parte media de la cola es menos sensible que la base.",
+											"Si subes... un poco más. Hacia donde se conecta. Sí. Eso.",
+											"Esa zona... es un poco sensible. Mantén la presión ligera."
+										],
+										"idle": [
+											"Eso es... oh. Esa es mi cola. Normalmente no dejo que la gente...",
+											"Es sensible. Más de lo que probablemente esperas. Por favor, sé gentil.",
+											"...Estás siendo gentil. De acuerdo. De acuerdo, {playerName}."
+										],
+										"loop": [
+											"Mi cola quiere enrollarse constantemente. Intento mantenerla quieta, pero no coopera.",
+											"La textura bajo tu palma es... lo siento todo. Cada centímetro.",
+											"...Puedes seguir. Solo me estoy... adaptando."
+										]
+									}
+								}
+							},
+							"display_name": "Primer toque",
+							"text_lines": {},
+							"story": "Junto a la ventana de la ciudad nocturna, Ellen Joe cruza los brazos con su vestido de sirvienta y parpadea lentamente. Rara vez logras pasar su guardia, pero aquí se queda."
+						},
+						"scene02": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Demasiado rápido. La sensación se vuelve borrosa si te apresuras.",
+											"Lo importante es el tirón lento hacia arriba. Recorre toda la longitud.",
+											"Te estás apresurando. Lo importante es tomarte tu tiempo."
+										],
+										"bonus_green": [
+											"Se levantó. Dejé que se levantara. Eso se sintió... esa fue la longitud correcta, la velocidad correcta.",
+											"Hazlo de nuevo. Exactamente así.",
+											"Ngh... mi cola casi tiembla. Mantén ese mismo ritmo."
+										],
+										"bonus_yellow": [
+											"Eso está bien. Aunque la presión podría ser un poco más firme.",
+											"Más contacto. Toda la palma plana. Sí... así.",
+											"Puedes presionar un poco más fuerte. No soy de cristal, ¿sabes?"
+										],
+										"idle": [
+											"Esa caricia... toda la longitud a la vez. Es diferente a lo de antes.",
+											"Lo siento en todo el recorrido. Como una corriente que lo atraviesa.",
+											"...No esperaba eso, {playerName}."
+										],
+										"loop": [
+											"Cada vez que subes, mi cola quiere levantarse con tu mano. La mantengo abajo.",
+											"A duras penas. Pero la mantengo abajo.",
+											"La sensibilidad no disminuye. Cada pasada es igual."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Eso rompió el ritmo. Es... menos relajante cuando es desigual.",
+											"El mismo ritmo durante todo el camino. No lo cambies a mitad de la caricia.",
+											"No aceleres. El ritmo lento es... tolerable."
+										],
+										"bonus_green": [
+											"Mm. Esa dio exactamente en el blanco. Lo sentí en todas partes.",
+											"...Te avisaré si quiero que te detengas. No quiero.",
+											"Ngh... tu miembro está demasiado caliente. Hace que sea difícil pensar."
+										],
+										"bonus_yellow": [
+											"Es agradable. Con un poco más de recorrido en cada embestida... no te apresures al final.",
+											"Hasta abajo. Un final más lento.",
+											"Sí, justo ahí. No cambies nada."
+										],
+										"idle": [
+											"...Oh. Estás siendo muy deliberado con esto, ¿verdad?",
+											"Eso es... el ritmo es bueno. Despacio es mejor.",
+											"Puedo adaptarme a lo despacio, {playerName}."
+										],
+										"loop": [
+											"Sigo pensando que debería decir algo sereno. Pero luego vuelves a hacer eso y se me olvida lo que iba a decir.",
+											"Mi espalda se está relajando. No me había dado cuenta hasta ahora.",
+											"...Sigue adelante."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... demasiado firme, demasiado rápido. El ritmo lento es lo que hace que funcione.",
+											"Vuelve a lo que estabas haciendo antes. Presionar, mantener, soltar.",
+											"Te estás adelantando. Vuelve al ritmo constante."
+										],
+										"bonus_green": [
+											"Ese... ese apretón estuvo perfectamente sincronizado. Sentí cómo se me cortaba la respiración.",
+											"...No estoy avergonzada. Es solo lo que se siente.",
+											"¡Ngh! Esa embestida... llegó hasta el fondo."
+										],
+										"bonus_yellow": [
+											"Es agradable. Podrías presionar un poco más en cada una... no te contengas.",
+											"No me romperé.",
+											"No te contengas. Puedo soportarlo."
+										],
+										"idle": [
+											"Desde atrás. Tú... no esperaba esa forma de acercarte.",
+											"El calor de tu mano a través de la tela es... muy evidente.",
+											"...Estoy bien, {playerName}. Sigue."
+										],
+										"loop": [
+											"Cada presión es diferente de alguna manera. Sigo esperando la siguiente.",
+											"Intento no hacer ruidos. Lo consigo la mayor parte del tiempo.",
+											"...Ese 'la mayor parte del tiempo' cuesta bastante trabajo."
+										]
+									}
+								}
+							},
+							"display_name": "Más cerca",
+							"text_lines": {},
+							"story": "Ellen Joe se inclina sobre el mostrador con la falda levantada, mirándote hacia atrás con un rubor. Sus caderas no dejan de balancearse, como si lo lento fuera exactamente lo que quiere."
+						},
+						"scene03": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Eso rompió el círculo. Te desviaste del camino.",
+											"Empieza el círculo otra vez. Lento, continuo. No pierdas el rumbo.",
+											"Mantén los círculos constantes. Te estás desviando."
+										],
+										"bonus_green": [
+											"Mm. Ese círculo salió perfecto. Lo sentí en todo el pecho.",
+											"...Esta vez mi cola se agitó por completo. Decido no avergonzarme.",
+											"Está caliente... me hormiguea el pecho. Deja de mirarme a la cara."
+										],
+										"bonus_yellow": [
+											"La velocidad es buena. Solo un poco más de presión... no mucha. Como si lo dijeras en serio.",
+											"Sí. Esa es la diferencia.",
+											"Un poco más de presión. Sí, así."
+										],
+										"idle": [
+											"Oh... despacio. Como eso. De acuerdo.",
+											"Mi cola está haciendo eso otra vez. Puedo verlo. No puedo evitarlo.",
+											"...No lo señales, {playerName}. Soy consciente."
+										],
+										"loop": [
+											"Cada círculo es ligeramente diferente y, de alguna manera, siento cada uno de forma específica.",
+											"Mi respiración es más superficial. Me di cuenta de eso hace un minuto.",
+											"...Esto está bien. Sigue adelante."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Se han salido del ritmo. Es... más difícil acostumbrarse cuando es desigual.",
+											"Más despacio. Alinea de nuevo. Ambos al mismo tiempo.",
+											"No están sincronizados. Adapta el ritmo en ambos lados."
+										],
+										"bonus_green": [
+											"Oh. Eso estuvo perfectamente sincronizado. Lo sentí como una sola sensación en ambos lados.",
+											"...Realmente no puedo formular una frase completa ahora mismo.",
+											"Ngh... los dos a la vez es... demasiado."
+										],
+										"bonus_yellow": [
+											"Uno está un poco más adelantado que el otro. Coordínalos... cuando se sincronizan es una sensación completamente diferente.",
+											"Ahí está. Ahora mantén eso.",
+											"No detengas el ritmo. Se siente... bien."
+										],
+										"idle": [
+											"Los dos a la vez... los estás coordinando. Eso es... más de lo que estaba preparada.",
+											"Puedo sentir la diferencia. Que el movimiento sea el mismo en ambos lados.",
+											"...Es mucho, {playerName}. De la mejor manera."
+										],
+										"loop": [
+											"No puedo decidir en cuál concentrarme, así que siento ambos y es abrumador de una manera muy controlada.",
+											"Sigo queriendo decir algo sereno. Esto es lo que sale en su lugar.",
+											"Ambos lados. Sigue así. Estoy bien."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Los círculos se volvieron desiguales. Uno va por delante del otro y eso rompe la simetría.",
+											"Reiniciar. Ambos del mismo tamaño, la misma velocidad. Desde el principio.",
+											"Estás acelerando los círculos. Más despacio, {playerName}."
+										],
+										"bonus_green": [
+											"Ah... ese círculo estuvo... sí. Justo ahí. Ese es el lugar.",
+											"...Hice un ruido. Voy a fingir que eso no pasó.",
+											"¡Ngh! Mi pecho... se siente completamente sensible ahora."
+										],
+										"bonus_yellow": [
+											"La curva es un poco demasiado amplia. Vuelve hacia el centro... más pequeña, más precisa.",
+											"Sabrás cuándo es el momento adecuado.",
+											"Quédate en ese punto. No vayas a ningún otro lado."
+										],
+										"idle": [
+											"Solo... tus pulgares. Solo eso. Está muy... enfocado.",
+											"Puedo sentir exactamente dónde estás en todo momento. No hay ambigüedad al respecto.",
+											"...No me estoy quejando, {playerName}."
+										],
+										"loop": [
+											"Cada círculo es deliberado y sé que lo es y, de alguna manera, eso lo hace peor. Mejor. Más difícil.",
+											"Tengo que abrir las manos continuamente. No me había dado cuenta de que las tenía apretadas hasta ahora.",
+											"...Mantén la misma velocidad. No cambies nada."
+										]
+									}
+								}
+							},
+							"display_name": "Calibración",
+							"text_lines": {},
+							"story": "Arrodillada ante ti, con la parte superior de su ropa bajada, Ellen Joe asiente lentamente y cierra los ojos. Su cola ya está haciendo aquello, y ella lo sabe."
+						},
+						"scene04": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Demasiado a la vez. Necesito ir acumulando sensaciones.",
+											"Déjame marcar el ritmo. Volvamos al principio.",
+											"No me presiones. Necesito acostumbrarme al tamaño."
+										],
+										"bonus_green": [
+											"Oh. Esa respuesta fue... muy clara. La sentí.",
+											"...Creo que ahora entiendo de qué se trata esto.",
+											"Tu miembro está... tan caliente contra mi pecho. No puedo ignorarlo."
+										],
+										"bonus_yellow": [
+											"Está bien. Solo necesito un poco más de tiempo para adaptarme al ritmo.",
+											"No tengo prisa. No me presiones.",
+											"Mantendré este ritmo. Solo... quédate quieto."
+										],
+										"idle": [
+											"Solo... la punta. Primero quiero hacerme una idea de cómo es.",
+											"Presto mucha atención a las cosas cuando me tomo mi tiempo. Eso no es algo malo.",
+											"...Seguiré a mi propio ritmo, {playerName}."
+										],
+										"loop": [
+											"Cada vez es un poco más deliberado. Estoy aprendiendo lo que es esto.",
+											"Mis manos están muy firmes. Eso es algo que puedo controlar.",
+											"...Eres paciente. Me he dado cuenta de eso."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"El ritmo se rompió. Perdí el patrón y me tensé.",
+											"Una reentrada más lenta. Déjame ponerme al día antes de continuar.",
+											"Tu mano está presionando demasiado. Déjame marcar el ritmo."
+										],
+										"bonus_green": [
+											"Esa profundidad fue... mm. Funcionó.",
+											"La presión de tu miembro en ese punto es... lo sentí todo.",
+											"Ngh... la forma en que sostienes mi cabeza... es un poco abrumadora."
+										],
+										"bonus_yellow": [
+											"El ritmo es bueno. Un poco más profundo sería mejor... solo un poco más.",
+											"Como si confiaras en que puedo seguir el ritmo.",
+											"Puedo soportarlo. Solo... guíame despacio."
+										],
+										"idle": [
+											"Tu mano guía el ritmo. Puedo seguir eso.",
+											"Es más fácil cuando no tengo que decidir el ritmo yo misma. Solo tengo que mantener tu miembro donde tú quieres.",
+											"...Lo tengo. Sigue así, {playerName}."
+										],
+										"loop": [
+											"Abajo, atrás, abajo. Lo voy siguiendo. Tu miembro está... llenando esto de una manera que no dejo de notar.",
+											"Más que bien. Mi cola está haciendo eso otra vez.",
+											"...No voy a hacer ningún comentario al respecto."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Demasiado rápido... me dio una arcada. Dame un segundo.",
+											"La misma profundidad está bien. Solo presiona más despacio hacia abajo. Déjame respirar en el medio.",
+											"Necesito un segundo para recuperar el aliento. Más despacio en la siguiente."
+										],
+										"bonus_green": [
+											"Lo aguanté. Me quedé con él hasta abajo, tu miembro completamente dentro.",
+											"Se me llenan los ojos de lágrimas. Eso no significa que te detengas.",
+											"Ngh... está hasta el fondo. Mi garganta está... tan caliente."
+										],
+										"bonus_yellow": [
+											"Puedo aguantar más. Empuja más profundo... te haré una señal si no puedo.",
+											"...Puedo.",
+											"Puedo tragarme todo tu miembro. No te preocupes."
+										],
+										"idle": [
+											"Ngh... eso es... profundo. Tu miembro está hasta el fondo y estoy justo en el límite.",
+											"Puedo sentir exactamente dónde está el límite. Estoy justo ahí.",
+											"...Sigo aquí. No te detengas."
+										],
+										"loop": [
+											"Con cada embestida pienso que no puedo tragarme tu miembro más profundo. Y luego lo hago.",
+											"Puedo oírme a mí misma. No puedo hacer nada al respecto ahora mismo.",
+											"...{playerName}. Sigue adelante. Lo digo en serio."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "mouth",
+									"label": "Boca"
+								},
+								{
+									"id": "face",
+									"label": "Cara"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Probando el sabor",
+							"text_lines": {
+								"finished_vaginal": [
+									"Oh... eso es... cálido. Tu semen, todo a la vez.",
+									"Estoy tragando. Yo... es un reflejo, no lo decidí yo.",
+									"...Puedo saborearte, {playerName}. Cada parte de ello. Estoy decidiendo cómo me siento al respecto.",
+									"Todo mi cuerpo sigue temblando. Hay un temblor residual que no puedo detener.",
+									"Sigo tragando tu semen. Cada pocos segundos. Como un recordatorio.",
+									"...Creo que me gustó. Aún lo estoy asimilando."
+								],
+								"finished_face": [
+									"Tu semen... está en mi cara. Puedo sentir exactamente dónde cayó cada gota.",
+									"Es una sensación muy extraña. Cálida. Más de lo que esperaba.",
+									"...No estoy enojada. Solo... tomándolo nota, {playerName}.",
+									"Tengo muy buena propiocepción. Sé cada lugar donde cayó tu semen.",
+									"Hay algo en no tener dónde poner esto que se siente... inacabado. De una manera que no me desagrada.",
+									"...Necesito un momento. Y algo para limpiarme."
+								]
+							},
+							"story": "Con el pecho al descubierto bajo el tocado de sirvienta, Ellen Joe sostiene tu mirada con calma imperial. El ritmo lento es deliberado, y su tranquilidad te reta a apresurarlo."
+						},
+						"scene05": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"El ritmo decayó. Es más difícil mantenerse concentrada cuando el paso se rompe.",
+											"Más despacio y constante. Vuelve a encontrar el ritmo desde el principio.",
+											"Estás fuera de ritmo. Mantén el vaivén constante."
+										],
+										"bonus_green": [
+											"Oh. Justo ahí... esa profundidad... tu miembro presionando tan adentro... lo sentí en el pecho de alguna manera.",
+											"Mi cola se ha quedado completamente quieta. Esa es una reacción nueva.",
+											"¡Ngh! Tu miembro... está dando en un lugar que no puedo describir."
+										],
+										"bonus_yellow": [
+											"Es bueno. Muy bueno. Empuja tu miembro solo un poco más profundo... no te contengas por mí.",
+											"Te diré si es demasiado.",
+											"Un poco más profundo. Quiero sentir toda la longitud."
+										],
+										"idle": [
+											"Oh... despacio. Tu miembro está... esto está muy bien.",
+											"Mi cola se mueve sola. No la estoy controlando para nada en este momento.",
+											"...Sigue despacio, {playerName}. Justo así."
+										],
+										"loop": [
+											"Cada vez que tu miembro me llena, se siente como la primera vez de alguna manera. Sigo esperando acostumbrarme y no lo hago.",
+											"Creo que ahora entiendo por qué la gente vuelve a esto. Por qué volví yo.",
+											"...No cambies nada. Esto es perfecto."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Espera... lo perdiste... no te detengas por completo... solo... vuelve a subir el ritmo... fóllame más duro...",
+											"Ngh... mis caderas se mueven solas... sigue adelante.",
+											"No cambies el ritmo ahora... solo quédate dentro."
+										],
+										"bonus_green": [
+											"Yo... sí... tu miembro tan profundo... no puedo terminar la frase... solo sigue... justo así...",
+											"¡Ah! Eso es... demasiado profundo... me está volviendo loca.",
+											"Ngh... tu miembro me está... llenando por completo."
+										],
+										"bonus_yellow": [
+											"Más duro... tu miembro puede ir más duro... puedo soportarlo... no disminuyas la velocidad ahora...",
+											"Sí... justo así. Más rápido... no te contengas.",
+											"Quiero más... fóllame... como es debido, {playerName}."
+										],
+										"idle": [
+											"Ah... jaj... tu miembro... no puedo...",
+											"Mi cola está... no puedo controlar... nada en este momento...",
+											"No... no te detengas... {playerName}..."
+										],
+										"loop": [
+											"No puedo oírme a mí misma. Sueno completamente deshecha. Está bien... he decidido que está bien...",
+											"Cada vez que tu miembro golpea dentro, creo que no queda nada y luego hay más...",
+											"...Sigo aquí... sigue... follándome... adelante..."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Haa... perdimos la conexión, {playerName}. Reestablece el ancla. Sujeta más fuerte y sincroniza de nuevo.",
+											"Haa... solo abrázame y sigue empujando, {playerName}. No pares de hacer ninguna de las dos cosas.",
+											"No te resbales. Mantén un agarre firme en mis caderas."
+										],
+										"bonus_green": [
+											"Ahí está... esa profundidad, esa fuerza... tu miembro completamente dentro y mi cola se fue de lado...",
+											"Sí. Más de eso.",
+											"¡Ngh! La forma en que golpeas dentro... es demasiado."
+										],
+										"bonus_yellow": [
+											"Acelera, {playerName}... deja de optimizar mi comodidad y dalo todo.",
+											"No soy frágil. Fóllame como es debido.",
+											"Cabrón... no te atrevas a disminuir la velocidad ahora."
+										],
+										"idle": [
+											"Tu agarre... te estás sujetando. Bien. Necesito eso ahora mismo.",
+											"Mi cola sigue agitándose... no puedo evitarlo... tu miembro está... tan adentro...",
+											"...{playerName}. No me sueltes."
+										],
+										"loop": [
+											"Con cada embestida me balanceo hacia adelante y no puedo hacer nada al respecto... es pura física...",
+											"Sigo haciendo ruidos que no planeaba hacer. Tu miembro sigue obligándome a sacarlos.",
+											"...Más duro. Lo digo en serio. No seas cuidadoso conmigo."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Yendo con todo",
+							"text_lines": {
+								"finished_vaginal": [
+									"Siento tu semen terminar dentro de mí. Todo. Estoy... catalogando esa sensación muy cuidadosamente.",
+									"Mi cuerpo sigue teniendo espasmos. Pequeños. No puedo detenerlos.",
+									"...{playerName}. Eso fue... aún no encuentro la palabra.",
+									"Los espasmos siguen llegando incluso ahora. Mi cuerpo no ha asimilado que ya terminó.",
+									"Estoy cálida por completo debido a tu semen. Ese calor no se irá a ninguna parte.",
+									"...Podría necesitar un minuto. O varios."
+								],
+								"finished_body": [
+									"Jaj... hh... no puedo... dejar de temblar...",
+									"Mi pecho está... puedo escuchar los latidos de mi propio corazón. Tu semen todavía está caliente sobre mí.",
+									"...{playerName}. Creo que necesito que tú... te quedes cerca.",
+									"Cada pocos segundos mi cuerpo hace algo que no le pedí que hiciera. Esto es nuevo.",
+									"Sigo inhalando y olvidándome de exhalar correctamente. Estoy en ello.",
+									"...Estoy bien. Más que bien. Solo necesito... un momento."
+								]
+							},
+							"story": "Inclinada sobre la encimera de la cocina, con el vestido levantado, Ellen Joe te mira hacia atrás mientras su cola se agita ampliamente. Su cola ya no obedece a nada, ni siquiera a ella."
+						},
+						"scene06": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"El ritmo se deslizó. Esa interrupción en el medio me sacó de onda.",
+											"Empieza de nuevo. Despacio. Déjame volver a adaptarme.",
+											"Mantén el ritmo. No dejes que se desvíe."
+										],
+										"bonus_green": [
+											"Ese ángulo... mm. Tu miembro se movió y sentí la diferencia de inmediato.",
+											"...Sí. Quédate justo ahí. No te muevas de ahí.",
+											"Ngh... tu miembro está... tan adentro. Lo siento en mi estómago."
+										],
+										"bonus_yellow": [
+											"Eso está bien. Empuja tu miembro un poco más profundo en la siguiente... toda la longitud.",
+											"Quiero sentirlo todo.",
+											"Mantén ese ángulo. Es... perfecto."
+										],
+										"idle": [
+											"Ya sé cómo se siente tu miembro. Lo recuerdo perfectamente.",
+											"Es diferente cuando sabes lo que viene... puedo esperarlo en lugar de reaccionar.",
+											"...Despacio, {playerName}. Como la última vez. Quiero sentirlo todo."
+										],
+										"loop": [
+											"Cada embestida de tu miembro es tan... deliberada. Me siento elegida. Esa es la palabra adecuada.",
+											"Sigo exhalando por más tiempo del que inhalo. Mi cuerpo lo hace solo.",
+											"...No aceleres. Todavía no. Quiero disfrutar de esta parte."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Te quedaste superficial. Tu miembro necesita la profundidad, no la velocidad.",
+											"Embestida completa. No desperdicies el movimiento.",
+											"Vas demasiado rápido. Profundo es mejor que rápido."
+										],
+										"bonus_green": [
+											"Esa fuerza... tu miembro tan profundo... lo sentí en mi columna. Buen sentido. Todo bien.",
+											"...Haz eso otra vez. Exactamente igual.",
+											"Ngh... no puedo... mantener los ojos abiertos. Se siente demasiado bien."
+										],
+										"bonus_yellow": [
+											"Más. Sé que tu miembro puede ir más profundo... no lo contengas.",
+											"Te estoy pidiendo más.",
+											"Más... dame más de tu miembro."
+										],
+										"idle": [
+											"Oh... más duro. Ya. Yo... sí...",
+											"Siento cada una de las embestidas por completo. Tu miembro va tan profundo que no hay otro sitio a donde ir excepto... a todas partes.",
+											"...{playerName}. No te detengas. No seas gentil con esto."
+										],
+										"loop": [
+											"Me sigo preparando y tu miembro todavía me sorprende cada vez. Eso es... bueno. Eso es muy bueno.",
+											"Puedo oírme a mí misma. Ya ha dejado de importarme eso.",
+											"...A toda profundidad. Cada vez. No te retires."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"El agarre se resbaló. Necesito un anclaje... sujétame más fuerte y vuelve a encontrar el ritmo.",
+											"Sujétame. Y luego fóllame. No hagas una cosa sin la otra.",
+											"Sujétate a mis caderas. No dejes que me aleje rebotando."
+										],
+										"bonus_green": [
+											"Ahí está... esa profundidad, esa fuerza... tu miembro completamente dentro... lo sentí en todas partes...",
+											"Sí. Más de eso.",
+											"¡Ah! Tu miembro... está golpeando ahí... ¡cada una de las veces!"
+										],
+										"bonus_yellow": [
+											"Más rápido... me doy cuenta de que te estás conteniendo. No lo hagas.",
+											"No soy frágil. Dame todo lo que tienes.",
+											"¡Fóllame... más duro! ¡Ya no me importa nada!"
+										],
+										"idle": [
+											"Ah... jaj... tu miembro... la fuerza de este...",
+											"Siento cada golpe en todo mi cuerpo. Mi cola ha renunciado por completo a quedarse quieta.",
+											"...{playerName}. No... no te detengas. Más."
+										],
+										"loop": [
+											"Abajo y arriba... me balanceo hacia adelante cada vez que tu miembro golpea dentro y no puedo hacer nada al respecto...",
+											"Sigo haciendo ruidos que no planeaba. Siguen saliendo de todos modos.",
+											"...Más duro. Lo digo en serio. Fóllame más duro. No seas cuidadoso."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Atrapada en el calor",
+							"text_lines": {
+								"finished_vaginal": [
+									"...Cálido. Tu semen dentro de mí. Hasta el fondo.",
+									"Me estoy balanceando y no puedo parar del todo. Mi cuerpo sigue... moviéndose. Por sí solo.",
+									"...{playerName}. Sentí todo eso. Cada segundo.",
+									"Tu semen se propaga lentamente. Le estoy prestando atención. Vieja costumbre... catalogar sensaciones.",
+									"No me importa catalogar esta en específico.",
+									"...Creo que quiero quedarme así por un tiempo."
+								],
+								"finished_body": [
+									"Mi boca simplemente... se abrió. No lo decidí yo.",
+									"Puedo sentir tu semen cayendo. Su calor. Me sigo balanceando ligeramente y no sé cuándo empezó eso.",
+									"...{playerName}. Sigo aquí. Solo... procesándolo.",
+									"Hay algo muy inmediato en tener tu semen en el exterior. Tangible. Real de una manera diferente.",
+									"Mi cuerpo no ha detenido los pequeños movimientos todavía. Cada pocos segundos... solo un balanceo.",
+									"...Necesito un momento. Y necesito que no te muevas todavía."
+								]
+							},
+							"story": "Con su tocado, collar y medias, Ellen Joe yace recostada en el suelo de azulejos bajo ti. Sabe lo que viene ahora y tiene la intención de recibirlo."
+						},
+						"scene07": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Perdí el ángulo. Mi pie se desvió hacia un lado de tu miembro.",
+											"Vuelve al centro. Caricia lenta. Desde el principio.",
+											"Te mueves demasiado. Mantén tu miembro quieto."
+										],
+										"bonus_green": [
+											"Oh... ese movimiento a lo largo de tu miembro produjo una respuesta muy clara. Lo sentí bajo mis dedos del pie.",
+											"...Bien. Recuerdo exactamente lo que fue eso.",
+											"Puedo sentir tu reacción a través de mi media. Es lindo."
+										],
+										"bonus_yellow": [
+											"Un poco más de presión en la embestida hacia abajo a lo largo de tu miembro. Estaba siendo demasiado cuidadosa.",
+											"Como esto... sí. Eso es mejor.",
+											"Solo un poco más de presión. Como esto."
+										],
+										"idle": [
+											"Solo mis dedos primero. Para sentir la forma de tu miembro.",
+											"Mis pies también son sensibles, en realidad. Me doy cuenta de las cosas.",
+											"...Puedo sentir cómo reaccionas, {playerName}. Esa es información útil."
+										],
+										"loop": [
+											"Arriba y abajo a lo largo de tu miembro. Mantengo la presión uniforme en ambas pasadas.",
+											"Noto cuando la textura cambia ligeramente. Mis pies lo notan todo.",
+											"...Dime si debo ajustar el ángulo."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Un pie se adelantó al otro. El movimiento escalonado en tu miembro no funciona tan bien.",
+											"Reiniciar. Ambos comenzando desde el mismo punto. Juntos.",
+											"Manténlos sincronizados. No escalones la caricia."
+										],
+										"bonus_green": [
+											"Ambos a la vez... la presión combinada en tu miembro fue la justa. Sentí reaccionar a todo tu cuerpo.",
+											"...Estoy tomando nota de ese ángulo. Lo usaré de nuevo.",
+											"Tu miembro está... tan caliente. Puedo sentir el calor a través de la tela."
+										],
+										"bonus_yellow": [
+											"Están ligeramente fuera de sincronía a lo largo de tu miembro. Coordínalos... ambos moviéndose juntos.",
+											"Ahí está. Ahora el efecto se multiplica.",
+											"Dime si te gusta este ángulo. Puedo ajustarlo."
+										],
+										"idle": [
+											"Ahora ambos pies. He descubierto cómo coordinar alrededor de tu miembro.",
+											"Puedo sentir la diferencia entre ellos... variaciones de presión muy leves. Estoy calibrando.",
+											"...Puedes decirme si un lado se siente mejor que el otro, {playerName}."
+										],
+										"loop": [
+											"Trabajar con ambos pies sincronizados a lo largo de tu miembro requiere un ajuste constante. No me importa.",
+											"No dejo de notar que mi cola se mueve al ritmo de mis pies. Eso es involuntario.",
+											"...La coordinación está mejorando. Tu miembro está cooperando."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"El ritmo tartamudeó. Sentí cómo te tensabas cuando se rompió.",
+											"El mismo ritmo. No te apresures. Yo marcaré el tiempo.",
+											"No te tenses. Mantén el ritmo constante."
+										],
+										"bonus_green": [
+											"Esa caricia... pude sentir toda tu reacción a través de la suela de mi pie. Una señal muy clara de tu miembro.",
+											"...Continuando exactamente así.",
+											"Ngh... te estás acercando, ¿verdad? Me doy cuenta."
+										],
+										"bonus_yellow": [
+											"El ritmo es el adecuado. Solo un poco más de recorrido en cada extremo... extensión completa en ambas direcciones a lo largo de tu miembro.",
+											"No cortes la caricia a medias.",
+											"Hasta la punta. Así."
+										],
+										"idle": [
+											"Caricias a lo largo de todo tu miembro. Tengo suficiente alcance para que esto funcione correctamente.",
+											"Me gusta tener una tarea que pueda realizar bien. Esta califica.",
+											"...Puedo seguir con esto, {playerName}. No te preocupes por mí."
+										],
+										"loop": [
+											"Arriba, abajo por tu miembro. Constante. Mantengo la misma velocidad en cada pasada.",
+											"Mi pie está caliente ahora debido a tu miembro. Me doy cuenta de ello.",
+											"...Puedo sentir cuando te acercas. Mi pie me lo dice."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Pies"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Solo con la suela",
+							"text_lines": {
+								"finished_vaginal": [
+									"Oh... tu semen. En mi pie. Eso es... muy inmediato.",
+									"Puedo sentir exactamente dónde cayó. Mi propiocepción es extremadamente buena y en este momento desearía que lo fuera un poco menos.",
+									"...{playerName}. No me estoy quejando. Mi cola se está agitando. Piensa lo que quieras de eso.",
+									"Tu semen se está esparciendo un poco. Enfriándose lentamente. Soy hiperconsciente de cada parte del mismo.",
+									"Sigo flexionando los dedos de los pies ligeramente sin querer. Una sensación residual.",
+									"...Eso estuvo muy bien. He concluido eso oficialmente."
+								],
+								"finished_body": [
+									"Puedo ver tu semen. Cómo escurre por mi pie. Mi cola sigue agitándose... no estoy controlando eso.",
+									"Hay algo extrañamente satisfactorio en ver un resultado que produjiste. Incluso uno como este.",
+									"...{playerName}. Bien. Esa es la palabra con la que me quedo.",
+									"Mi cola no se ha detenido. Está asimilando algo que aún no he nombrado por completo.",
+									"Sigo sintiendo calor. No solo en mis pies... en todo mi ser. Tu semen hace eso.",
+									"...Quiero volver a hacer eso alguna vez. Lo digo en voz alta a propósito."
+								]
+							},
+							"story": "Sobre un taburete, con la camisa abierta, Ellen Joe te inmoviliza bajo una mirada fría, con los dedos de los pies listos. Ella decide hacia dónde va esto, y no tiene ninguna prisa."
+						}
+					}
+				}
+			}
+		},
+		"CH05": {
+			"display_name": "Megumin",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Escenario Uno",
+					"scenes": {
+						"scene01": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Te has salido del ala del sombrero por completo! ¡Eso es solo el aire sobre mi cabeza!",
+											"¡Sobre el sombrero, {playerName}! Se requiere contacto para que el hechizo funcione. ...No hay ningún hechizo. Sigue.",
+											"¡Mantén la mano firme! ¡El sombrero de una archimaga requiere un eje estable!"
+										],
+										"bonus_green": [
+											"Ah... ahí, eso fue... mi sombrero prácticamente vibró con esa caricia. O tal vez fui yo.",
+											"¡Soy Megumin! ¡Archimaga! Y, al parecer... muy susceptible a las caricias en la cabeza.",
+											"Mi poder mágico... ¡no se desestabiliza con caricias en la cabeza! ...Aunque es muy reconfortante."
+										],
+										"bonus_yellow": [
+											"Estás frotando en círculos. El sombrero prefiere un movimiento recto de ida y vuelta. ¡Insisto en esto!",
+											"...Es cuestión de la dignidad del sombrero. Pruébalo a mi manera.",
+											"¡Una caricia recta es el único camino aceptable! ¡Pruébalo de nuevo, {playerName}!"
+										],
+										"idle": [
+											"Ese es un sombrero muy importante. Es EL sombrero de una gran archimaga del Clan de la Magia Carmesí. Deberías manejarlo con reverencia.",
+											"...Dicho eso, se siente bastante agradable. Lo permitiré. Por ahora.",
+											"No me hagas repetirlo, {playerName}."
+										],
+										"loop": [
+											"He decidido que esto es aceptable. El sombrero tolera tu tacto. Yo también.",
+											"Mis orejas se están calentando. Eso no tiene nada que ver contigo.",
+											"...Continúa. No te estoy diciendo que pares."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Has perdido el ritmo por completo! ¡Este es un movimiento consistente de ida y vuelta, no un asalto aleatorio a mi mejilla!",
+											"Más despacio. Deliberadamente. Desde el principio, {playerName}.",
+											"¡Tu mano está divagando! ¡La mejilla es el área objetivo designada!"
+										],
+										"bonus_green": [
+											"Oh. Eso fue... cálido y firme exactamente en el lugar correcto... definitivamente no me estoy sonrojando.",
+											"...Puede que esté sonrojándome un poco. Esta información es clasificada.",
+											"Esta sensación... ¡es como un hechizo de fuego de alto nivel que calienta mi rostro!"
+										],
+										"bonus_yellow": [
+											"Eres demasiado blando. La mejilla de una gran archimaga merece una caricia adecuada, no una dudosa.",
+											"Más contacto. Como si realmente quisieras.",
+											"¡La firmeza es la clave! ¡No dudes al tocar el rostro de una archimaga!"
+										],
+										"idle": [
+											"Mi cara está cálida. Es una respuesta natural a los cambios de temperatura ambiente. No tiene nada que ver con tu mano.",
+											"Soy Megumin, la genio del Clan de la Magia Carmesí. No me sonrojo simplemente porque alguien me toque la mejilla.",
+											"...Puedes continuar. Como experimento."
+										],
+										"loop": [
+											"Cada caricia... la estoy registrando de manera muy científica. Los datos... no son concluyentes. Aunque de forma agradable.",
+											"Iba a decir algo muy elocuente justo ahora. Se me ha olvidado.",
+											"...{playerName}. Mi mejilla está justo aquí. No pares."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Te has detenido en el medio! ¡Una caricia debe completar su arco completo, {playerName}!",
+											"Empieza otra vez. Deslizamiento completo. No te detengas a la mitad como si hubieras olvidado lo que estás haciendo.",
+											"¡Te detuviste! ¡El deslizamiento debe continuar, {playerName}! ¡Es cuestión de fluidez!"
+										],
+										"bonus_green": [
+											"Ah... esa pasada... mi mano se movió ligeramente. Solo un poco. Eso fue un reflejo. No significó nada.",
+											"...Puede que haya significado algo.",
+											"¡Ngh! Mis muslos... ¡están temblando! ¡Esto sin duda es una reacción a tu maná!"
+										],
+										"bonus_yellow": [
+											"¡Te estás deslizando con demasiada suavidad! Apenas puedo... más presión. Una caricia firme. No soy de cristal.",
+											"Soy Megumin. Requiero compromiso.",
+											"¡Más presión! ¡La gran Megumin no teme un toque firme!"
+										],
+										"idle": [
+											"Mis manos se quedan perfectamente quietas. Así lo he decidido. Tengo el control total de la situación.",
+											"...Tu mano está muy cálida. Lo noto objetivamente.",
+											"Continúa, {playerName}. Soportaré esto con gran dignidad."
+										],
+										"loop": [
+											"Cada caricia llega un poco más lejos y... mis manos siguen queriendo moverse, pero sigo deteniéndolas.",
+											"Mi muslo es aparentemente muy sensible. Estoy aprendiendo cosas de mí misma hoy.",
+											"...No vayas más despacio. Yo no te dije que fueras más despacio."
+										]
+									}
+								}
+							},
+							"display_name": "Audiencia con la Archimaga",
+							"text_lines": {},
+							"story": "Con su atuendo de bruja completo y el sombrero impecable, Megumin se balancea suavemente y te asiente con aire regio. El sombrero es sagrado, y manipularlo requiere reverencia."
+						},
+						"scene02": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Te has desviado por completo de la planta! ¡Ese es el lateral de mi pie!",
+											"Vuelve al centro. A lo largo de la planta. Te guiaré; aquí, {playerName}. Esta línea.",
+											"¡Te has vuelto a desviar del centro! ¡Quédate en la planta, {playerName}!"
+										],
+										"bonus_green": [
+											"¡Oh! Esa presión... justo ahí... ¡mi pie prácticamente intentó enroscarse en tu mano!",
+											"Ese lugar en específico. Recuérdalo. Te ordeno que lo recuerdes.",
+											"¡Ah! Mis dedos... ¡se están encogiendo solos! ¡¿Qué clase de hechizo es este?!"
+										],
+										"bonus_yellow": [
+											"¡Demasiado suave! ¡Mi pie no está hecho de papel de arroz!",
+											"Presiona bien. La planta merece un contacto firme, no una insinuación.",
+											"¡Demasiado suave! ¡Mi pie no está hecho de papel de arroz!"
+										],
+										"idle": [
+											"¡Ah! Eso da cosquillas... quiero decir, no da cosquillas. Soy una gran maga. Mis pies son estoicos.",
+											"...No son del todo estoicos. Pero está bien. Continúa, {playerName}.",
+											"Solo... tal vez evita el puente del pie."
+										],
+										"loop": [
+											"Mentí sobre el puente. En realidad es... bastante bueno. No le digas a nadie que dije eso.",
+											"Todo mi pie es sorprendentemente cooperativo con esto. Pie traidor.",
+											"...He decidido que lo disfruto. Oficialmente."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"¡El ritmo cambió! ¡Me estaba acostumbrando y lo cambiaste!",
+											"Vuelve al ritmo original. Constante. Ya casi estaba... casi estábamos en un buen punto.",
+											"¡El ritmo cambió! ¡Manténlo constante, {playerName}!"
+										],
+										"bonus_green": [
+											"Mmh... esa caricia subió por completo y sentí... todo a lo largo de ella.",
+											"Estoy... estoy experimentando algo. Informaré con mis conclusiones más adelante.",
+											"Mmh... ¡el calor está subiendo por toda mi pierna! Es... poderoso."
+										],
+										"bonus_yellow": [
+											"¡Presiona! ¡Solo lo estás rozando! ¡Quiero sentir cada caricia como es debido!",
+											"Ponle más fuerza, {playerName}. Sé que eres capaz.",
+											"¡No te contengas! ¡Aprieta como si lo dijeras en serio!"
+										],
+										"idle": [
+											"El muslo otra vez. Parece que mi muslo es el centro de atención hoy.",
+											"Noto cada caricia un poco más que la anterior. No sé qué significa eso.",
+											"...{playerName}. Estoy prestando atención. Por si no te habías dado cuenta."
+										],
+										"loop": [
+											"De arriba abajo. Sigo pensando que se volverá menos notable, pero cada vez es más evidente.",
+											"Estoy agarrando mi capa ligeramente. No puedes demostrarlo.",
+											"...No cambies el ritmo. Este ritmo es el correcto."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Te has detenido! ¡¿Por qué te detuviste a la mitad de una caricia?!",
+											"¡NO te detengas a la mitad! ¡Mantén el ritmo! ¡Ya casi estaba ahí!",
+											"¡No interrumpas la caricia! ¡El flujo de energía debe ser continuo!"
+										],
+										"bonus_green": [
+											"¡AH... esa caricia... la sentí en todas partes! ¡Eso es... muy efectivo! ¡Magníficamente efectivo!",
+											"Haz eso otra vez de inmediato. Esto no es una petición. Es un decreto.",
+											"¡Ngh! Esa caricia... ¡fue como una explosión localizada de placer!"
+										],
+										"bonus_yellow": [
+											"¡Más presión! ¡La tela lo amortigua demasiado! ¡Tienes que presionar a través de ella!",
+											"Caricias firmes, {playerName}. ¡Necesito caricias FIRMES!",
+											"¡Aprieta más fuerte! ¡Quiero sentir toda la fuerza de tu mano!"
+										],
+										"idle": [
+											"Yo... esto... estás tocando... a través de la tela...",
+											"Soy Megumin, la mejor archimaga del Clan de la Magia Carmesí, y parece que... estoy completamente sonrojada de la cabeza a los pies.",
+											"...No te detengas. Lo dije muy bajito a propósito."
+										],
+										"loop": [
+											"Cada caricia es... siento cada una por separado. La tela la hace... diferente de algún modo. Más presente.",
+											"Intento decir algo magnífico, pero solo salen pequeños ruidos que no he autorizado.",
+											"...{playerName}. Más rápido. He decidido que sea más rápido."
+										]
+									}
+								}
+							},
+							"display_name": "El tributo de la archimaga",
+							"text_lines": {},
+							"story": "Sin una media, Megumin extiende sus pies hacia ti, nerviosa pero orgullosa. Un rápido movimiento delata el estoicismo de la famosa maga."
+						},
+						"scene03": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Soltaste demasiado rápido! ¡Toda la gracia está en presionar Y mantener!",
+											"Apretar... mantener... soltar. Tres etapas. Apréndetelas.",
+											"¡Soltaste demasiado pronto! ¡La etapa de compresión requiere mantener!"
+										],
+										"bonus_green": [
+											"Mmh... esa presión... ¡sentí cómo se movía por todo mi pecho de alguna manera!",
+											"Soy Megumin y estoy... experimentando... muchas cosas ahora mismo. Eso es todo lo que puedo confirmar.",
+											"¡Ngh! Mi pecho... ¡se siente como si estuviera lleno de un poder mágico volátil!"
+										],
+										"bonus_yellow": [
+											"¡Más suave no servirá! ¡Necesito más firmeza en cada presión!",
+											"¡Debes comprometerte con el apretón, {playerName}! ¡Las medias tintas no son dignas de una gran maga!",
+											"¡Sé decisivo! ¡Una gran maga espera un apretón seguro!"
+										],
+										"idle": [
+											"Yo... eso es mi... estás tocando...",
+											"He decidido permitir esto. La gran archimaga Megumin lo permite. Es una declaración, no una reacción.",
+											"...Muy bien. Continúa, {playerName}. Te estoy observando muy de cerca."
+										],
+										"loop": [
+											"Cada apretón es... sigo estremeciéndome un poco. No me estremezco por incomodidad. Es todo lo contrario a la incomodidad.",
+											"Tenía preparado un discurso magnífico y se me ha borrado por completo de la cabeza.",
+											"...Suave. Deliberado. Sí. Exactamente así."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Perdiste el ritmo al soltar! ¡Presionar y soltar deben estar sincronizados uniformemente!",
+											"Pellizcar... mantener... soltar. Uniformemente. Otra vez.",
+											"¡El momento de soltar debe estar sincronizado con el pellizco! ¡Otra vez!"
+										],
+										"bonus_green": [
+											"NGH... ese pellizco... el momento de soltar fue PERFECTO... lo sentí como la detonación de un hechizo...",
+											"¡Como una explosión! ¡Una explosión muy pequeña y específica! ¡En mi pecho!",
+											"¡Ah! Ese pellizco... ¡se sintió como si se hubiera activado un detonador!"
+										],
+										"bonus_yellow": [
+											"¡Demasiado vacilante! ¡Un pellizco requiere valor! ¡Apenas estás pellizcando!",
+											"Más contacto, más compromiso. No me trates como si fuera a romperme.",
+											"¡No seas tímido! ¡Soy una Demonio Carmesí, puedo soportar un pellizco de verdad!"
+										],
+										"idle": [
+											"AH... eso es... sumamente... no esperaba...",
+											"¡Esta es una sensación muy localizada! ¡No tengo datos previos sobre esto!",
+											"...Continúa con tu investigación, {playerName}. Estoy... cooperando."
+										],
+										"loop": [
+											"Con cada pellizco emito un pequeño sonido que no puedo controlar. Esto está documentado. Lo estoy documentando ahora mismo.",
+											"Siempre tengo la intención de decir algo muy grandioso y en su lugar hago esos sonidos.",
+											"...No disminuyas la velocidad. La investigación sigue en curso."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Sacaste el dedo por completo! ¡Eso es lo CONTRARIO al objetivo!",
+											"¡Vuelve a meterlo, {playerName}! ¡Encuentra el ángulo de nuevo! ¡Lo tenía JUSTO AHÍ!",
+											"¡Te retiraste! ¡Mantén el dedo adentro, {playerName}!"
+										],
+										"bonus_green": [
+											"AH... tu dedo se curvó exactamente bien... sentí que se activaba dentro de mí como la detonación de un hechizo...",
+											"¡Eso fue MAGNÍFICO! ¡Haz ese MISMO movimiento otra vez! ¡Inmediatamente! ¡Lo ordeno!",
+											"¡Ngh! Ese movimiento... ¡es como un hechizo explotando dentro de mi núcleo!"
+										],
+										"bonus_yellow": [
+											"¡Más profundo! ¡Tu dedo puede ir más profundo! ¡Soy Megumin, no estoy hecha de porcelana!",
+											"Curva. Curva el dedo. {playerName}, estás JUSTO AHÍ... ¡sigue adelante!",
+											"¡Más profundo! ¡Curva el dedo y encuentra el centro absoluto de mi poder!"
+										],
+										"idle": [
+											"Tu dedo está... DENTRO de mí... soy... extremadamente consciente de ese hecho...",
+											"Soy Megumin, la gran archimaga del Clan de los Demonios Carmesí, y estoy... actualmente... acomodando tu dedo. Con gran dignidad. En su mayoría.",
+											"...{playerName}. NO lo saques. Dije que no lo hicieras."
+										],
+										"loop": [
+											"¡Cada vez que curvas el dedo tocas un lugar que no habría podido señalar en un mapa, pero sé que existe ahora! ¡Le pondré nombre más tarde!",
+											"Siempre tengo la intención de hacer una proclamación y, en su lugar, emito... sonidos... que negará firmemente bajo juramento.",
+											"...Más rápido. Curva con más fuerza. Es una orden. Mía. De alguien que está absolutamente calmada."
+										]
+									}
+								}
+							},
+							"display_name": "Sonrojada de carmesí",
+							"text_lines": {},
+							"story": "Megumin te mira a los ojos con un sonrojo intenso, sin la parte de arriba y con la falda recogida. Ella presenta todo esto como su decreto, aunque sus mejillas dicen lo contrario."
+						},
+						"scene04": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Te estremeciste. Sentí que tu miembro se estremecía. No te preocupes, no voy a morderte.",
+											"……A menos que decida hacerlo. Quédate quieto, {playerName}. Yo tengo el control en este momento.",
+											"¡Quédate quieto, {playerName}! ¡Estoy calibrando mi posición!"
+										],
+										"bonus_green": [
+											"Mmh... tu miembro se movió un poco y sentí la diferencia en mis labios de inmediato.",
+											"……Eso estuvo bien. No esperaba que fuera tan agradable.",
+											"Tu miembro está... extremadamente caliente. Es como sostener un catalizador de fuego."
+										],
+										"bonus_yellow": [
+											"Quiero tomar más de tu miembro. Pero he decidido no hacerlo todavía.",
+											"……Dime cuándo. Me moveré cuando me lo digas.",
+											"Tomaré más cuando esté lista. ¡No me presiones!"
+										],
+										"idle": [
+											"...",
+											"Soy Megumin. Tengo tu miembro contra mis labios. Me mantengo completamente inmóvil. Mis ojos están abiertos.",
+											"……Este es un momento muy intenso, {playerName}. Estoy completamente concentrada en él."
+										],
+										"loop": [
+											"No me voy a mover. Así lo he decidido. La inmovilidad es intencional y dramática.",
+											"Puedo sentir cada pulsación de tu miembro desde aquí. El calor. Todo.",
+											"……Podría quedarme así. No lo haré, pero podría."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Mm... moviste tu miembro... perdí el ritmo... quédate quieto... déjame... encontrarlo otra vez...",
+											"Ngh... tu miembro está demasiado activo. ¡Quédate quieto, {playerName}!",
+											"Déjame guiarlo... restableceré el ritmo en un momento."
+										],
+										"bonus_green": [
+											"Mm... mhh... tu miembro tan profundo... sentí tu reacción... la gran archimaga Megumin reclama esta victoria...",
+											"Sí... ¡tu miembro está reaccionando a mi toque! ¡Este es mi triunfo!",
+											"Ngh... puedo sentirlo pulsar. ¡Este es el poder de Megumin!"
+										],
+										"bonus_yellow": [
+											"Mm... tu miembro puede ir más profundo... te lo digo... no te contengas... por mí...",
+											"Empújalo... ¡puedo acomodar todo tu miembro!",
+											"No seas gentil... ¡quiero sentir la profundidad!"
+										],
+										"idle": [
+											"Mm... mm... he encontrado... un ritmo en tu miembro...",
+											"Mi guante se está agarrando para... mantener el equilibrio... esta es una decisión estructural...",
+											"……Lo estoy haciendo bien, {playerName}. ¿Lo estoy... mm... haciendo bien?"
+										],
+										"loop": [
+											"Hacia adelante y hacia atrás en tu miembro. Sigo mejorando. Soy una genio, esto se aplica a todo...",
+											"Mi cabello no estorba. He decidido que esta es una prioridad estructural ahora mismo...",
+											"……No te... mm... detengas... tu miembro... estoy llegando a... alguna parte..."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Demasiado rápido... necesito... un momento... para respirar... empuja tu miembro más despacio... dame... aire en el medio...",
+											"Ngh... estás empujando demasiado rápido. Dame un segundo, {playerName}.",
+											"Despacio... necesito recuperar el aliento antes del próximo empuje."
+										],
+										"bonus_green": [
+											"Mgh... tu miembro hasta el fondo... lo aguanté... la gran Megumin... contuvo tu miembro... por completo...",
+											"¡Ah! ¡Me tragué todo tu miembro! ¡Es una victoria completa!",
+											"Ngh... tu miembro está llenando mi garganta por completó. ¡Realmente magnífico!"
+										],
+										"bonus_yellow": [
+											"Ngh... empuja mi cabeza más hacia abajo... puedo tomar... más de tu miembro... empuja bien...",
+											"Más... presiona más fuerte. Quiero sentirlo más profundo.",
+											"No te detengas... ¡guía mi cabeza hasta abajo!"
+										],
+										"idle": [
+											"Tu mano está en mi cabello. Agarrando mi CABELLO, {playerName}. Eso es... significativo.",
+											"Te la estoy chupando. Me doy cuenta de esto. Estoy... cooperando con ello...",
+											"Ngh... tu miembro está... profundo... muy... profundo..."
+										],
+										"loop": [
+											"Abajo en tu miembro... bajo cada vez que tu mano dice abajo... he entregado esta decisión...",
+											"Mi cabello está... totalmente controlado por tu mano. He renunciado a esa preocupación por completo...",
+											"Nngh... {playerName}... tu miembro... yo... estoy justo aquí..."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "mouth",
+									"label": "Boca"
+								},
+								{
+									"id": "face",
+									"label": "Cara"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Lanzamiento concentrado",
+							"text_lines": {
+								"finished_vaginal": [
+									"Tu semen está... en mi boca. Todo él. Es cálido y... es mucho...",
+									"Estoy tragando. De forma reflexiva. Como un instinto básico totalmente fuera de mi control.",
+									"……{playerName}. La gran archimaga Megumin tiene tu semen en su barbilla. Ella es consciente.",
+									"Tu semen gotea. Puedo sentirlo gotear. Mi barbilla está muy enterada de la situación en este momento.",
+									"Sigo tragando tu semen. Cada pocos segundos. Mi cuerpo ha decidido que esta es su función principal.",
+									"……Estoy procesando esta experiencia. A fondo. Tal vez escriba mis memorias."
+								],
+								"finished_face": [
+									"...",
+									"...",
+									"……Soy Megumin. Tengo tu semen en mi cara. Estoy... analizando la situación.",
+									"Tu semen está... en mi cara. Soy consciente. No me muevo todavía.",
+									"Sigo respirando con mucho cuidado. Inhalando y exhalando. Como si estuviera aprendiendo a hacerlo de nuevo.",
+									"……{playerName}. Eso fue... necesito un momento antes de poder describir lo que fue. Será una descripción muy dramática. Dame tiempo."
+								]
+							},
+							"story": "En una habitación de piedra iluminada por faroles, Megumin se arrodilla ante ti con el vestido caído sobre los hombros y la mirada fija. La quietud perfecta es su estrategia, por ahora."
+						},
+						"scene05": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Te has movido demasiado! ¡La quietud era el punto! ¡Devuelve tu miembro a donde estaba!",
+											"¡Vuelve a donde estabas! ¡Exactamente donde estabas! ¡Estaba CASI POR LLEGAR...",
+											"¡Te desviaste de la alineación! ¡Mantén tu miembro centrado!"
+										],
+										"bonus_green": [
+											"NGH... tu miembro se movió... apenas te moviste y sentí... todo... la gran arquimaga Megumin ha sido... deshecha por un milímetro de miembro...",
+											"Quédate justo ahí. NO te muevas más. Estoy dando una orden.",
+											"¡Ngh! Ese cambio... ¡fue como una chispa que enciende una gran explosión!"
+										],
+										"bonus_yellow": [
+											"Mueve tu miembro solo... ligeramente... necesito algo... solo un ajuste diminuto...",
+											"¡No puedo describir lo que necesito, pero es UN POCO MÁS PROFUNDO QUE ESTO...",
+											"Ajusta el ángulo solo un poco... sí, ¡justo ahí!"
+										],
+										"idle": [
+											"No te estás... moviendo. Tu miembro está solo... ahí. Hasta el fondo. Y yo...",
+											"¡Sigo temblando y no puedo parar! ¡Esto es mortificante! ¡Mi cuerpo me está ignorando por completo!",
+											"...{playerName}. Estoy experimentando mucho de tu miembro ahora mismo. Desde la quietud absoluta. Esto es injusto."
+										],
+										"loop": [
+											"Cada temblor pienso que lo he controlado y entonces viene otro. He perdido esta batalla por completo.",
+											"Sigo inhalando para decir algo magnífico y entonces tu miembro se mueve una fracción y pierdo la frase.",
+											"...Solo... no te muevas aún. Necesito... necesito un momento... con tu miembro dentro de mí así."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Tu miembro perdió el ritmo! ¡Estaba CONSTRUYENDO hacia algo y tu miembro simplemente... se detuvo!",
+											"¡Encuentra el ritmo otra vez! ¡Suave! ¡Fluido! ¡Desde el principio!",
+											"¡Tu miembro perdió el ritmo! ¡Mantén las embestidas constantes!"
+										],
+										"bonus_green": [
+											"Tu miembro así de profundo... y esa velocidad juntas... MAGNÍFICO... lo sentí como una detonación en mi vientre...",
+											"¡Ese es el ritmo y la profundidad correctos para tu miembro! ¡Mantén ambos! ¡Simultáneamente! ¡Ahora!",
+											"¡Ngh! Esta profundidad... ¡es como una cadena continua de detonaciones!"
+										],
+										"bonus_yellow": [
+											"¡Tu miembro más profundo! ¡Sé que puede ir más profundo! ¡Deja de ser considerado y VE MÁS PROFUNDO...",
+											"¡Soy Megumin! ¡Puedo manejar tu miembro entero!",
+											"¡Ve más profundo! ¡Exijo la longitud completa de tu miembro!"
+										],
+										"idle": [
+											"Dentro y fuera. Tu miembro dentro y fuera. Hay... un ritmo... puedo seguir un ritmo...",
+											"Elijo anunciar que yo, Megumin, estoy completamente comprometida con el ritmo de tu miembro...",
+											"...Ahh... profundo... tu miembro está tan... profundo... {playerName}..."
+										],
+										"loop": [
+											"Cada vez que tu miembro entra siento toda la longitud y sigo haciendo un pequeño sonido en el punto más profundo. He catalogado 7 hasta ahora.",
+											"Tenía una cuenta. Perdí la cuenta. Tu miembro está... tomando prioridad sobre el contar...",
+											"...No. Pares. Tu miembro. No pares tu miembro."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Demasiado movimiento! ¡Tu miembro se sobrecorrigió! Necesitaba algo sutil, no... ESTO...",
+											"Vuelve a lo diminuto. Embestidas mínimas. Te diré cuándo es lo correcto.",
+											"¡Demasiado movimiento! ¡Mantén las embestidas al mínimo y precisas!"
+										],
+										"bonus_green": [
+											"Ah... tu miembro se movió exactamente... al... lugar correcto... lo sentí en mi columna... ¡en mi COLUMNA!... solo por un milímetro de miembro...",
+											"Quédate ahí. Quédate EXACTAMENTE ahí.",
+											"¡Ah! Ese punto específico... ¡es el núcleo de mi sensibilidad!"
+										],
+										"bonus_yellow": [
+											"Más... empuja tu miembro solo una fracción más... casi estás en la profundidad correcta...",
+											"Ngh... solo un poco más... ¡da en ese punto otra vez!",
+											"Sí... empuja hasta el fondo. ¡No te contengas!"
+										],
+										"idle": [
+											"Tu miembro apenas se mueve... apenas puedo sentir... no, espera... lo siento todo...",
+											"Cómo... ¿cómo es que un movimiento tan pequeño de tu miembro provoca esto?... ¿CÓMO?...",
+											"...{playerName}. Esto es una especie de hechicería. La respeto enormemente."
+										],
+										"loop": [
+											"Cada movimiento diminuto de tu miembro lo siento como si fuera la primera vez porque es tan... exacto... preciso... deliberado...",
+											"Sigo conteniendo la respiración esperando la próxima embestida. Y luego tu miembro se mueve. Y yo... no puedo volver a respirar.",
+											"...No aumentes el ritmo. Ni se te ocurra aumentarlo. Tu miembro ya es... demasiado y exactamente suficiente."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Inmovilizada",
+							"text_lines": {
+								"finished_vaginal": [
+									"¡Contempla! La... e-esto... la pura cantidad de tu semilla llenando mi útero... es, sencillamente... ¡abrumadora, {playerName}!",
+									"¡Contemplad! La... l-la poderosa Megumin se ha quedado sin palabras, ¡pues puedo sentir tu semilla aún palpitando en lo profundo de mi útero, {playerName}!",
+									"Yo... tu semen... dentro de mí... yo... no puedo... hablar... ahora mismo... {playerName}...",
+									"Estoy respirando. Con mucho cuidado. Esa es toda mi tarea ahora mismo.",
+									"La gran arquimaga Megumin ha sido... completamente... silenciada. Por tu semen dentro de ella. Posiblemente por primera vez en la historia.",
+									"...Tengo cosas que decir. Me vendrán a la mente. Eventualmente."
+								],
+								"finished_body": [
+									"Hah... hh... hahh... estoy... respirando... sigo respirando...",
+									"Tu semen... puedo sentirlo... todo mi cuerpo está... extremadamente cálido por él...",
+									"...{playerName}. Estoy... tremendamente... sonrojada ahora mismo. Históricamente sonrojada.",
+									"Con cada respiración mi pecho... se mueve... y siento las secuelas de tu semen... y tiemblo... y luego respiro otra vez...",
+									"Tenía un discurso entero preparado sobre este momento. Todo se ha ido. Completamente ido.",
+									"...Era un discurso muy bueno. Tendrás que... imaginarlo..."
+								]
+							},
+							"story": "Con la túnica amontonada en la cintura, Megumin se arrodilla de espaldas y te mira hacia atrás. Su cuerpo ignora sus órdenes, y eso le resulta mortificante."
+						},
+						"scene06": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"¡Se detuvo! ¿Por qué?... ¡vuelve a encenderlo inmediatamente! ¡Estaba en medio de experimentar algo increíble!",
+											"¡Enciende las pulsaciones otra vez! ¡Apenas me estaba acostumbrando!",
+											"Ngh... no me dejes esperando. ¡Empieza a pulsar de nuevo!"
+										],
+										"bonus_green": [
+											"AH... esa pulsación fue más fuerte... la sentí irradiar por mi intimidad... como una explosión pero interna... ¡EXPLOSIÓN INTERNA!... esto es magnífico y terrible a la vez...",
+											"¡Ah! La explosión interna... ¡está resonando en todo mi cuerpo!",
+											"Ngh... esa pulsación... ¡es demasiado poderosa! ¡Mi núcleo se está derritiendo!"
+										],
+										"bonus_yellow": [
+											"¡Más fuerte! ¡El pulso necesita ser más fuerte dentro de mí! ¡Necesito MÁS... súbelo!",
+											"¡Aumenta la potencia! ¡Puedo soportar una detonación más fuerte!",
+											"Ngh... ¡pulsa con más fuerza! ¡No seas tímido con tu poder!"
+										],
+										"idle": [
+											"No se está moviendo... solo pulsa dentro de mí, muy débilmente... eso es...",
+											"¡Siento cada pulso por separado! ¡Son diminutos! ¿Cómo es posible que algo tan diminuto sea tan... constante?...",
+											"...{playerName}. Requiero que entiendas que esta es una cantidad irracional de sensación para tan poco movimiento."
+										],
+										"loop": [
+											"Pulso. Pulso. Cada uno es en the same place dentro de mí y sigo estremeciéndome como si fuera el primero. Se me han acabado las explicaciones.",
+											"He sido reducida a esperar el siguiente pulso. La gran Megumin, esperando... esperando pulsos dentro de su intimidad.",
+											"...No lo apagues. Me molestaré muchísimo si lo apagas."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Acción 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Sigo tensándome cuando intento respirar profundamente. Necesito... no tensarme. Esto es... frustrante.",
+											"Dime algo tranquilo. Háblame para tranquilizarme.",
+											"Me estoy tensando de nuevo. Háblame... distráeme, {playerName}."
+										],
+										"bonus_green": [
+											"Mm. Esa respiración estuvo bien. Me siento... más yo misma con cada una.",
+											"...Casi. Casi magnífica otra vez. Dame dos respiraciones más.",
+											"Mmh... este respiro... ¡se siente como enfriarse después de lanzar un gran hechizo!"
+										],
+										"bonus_yellow": [
+											"Sigo apresurando mi respiración y no ayuda. Más despacio. Por la nariz, {playerName}. Espera... no estás... me lo digo a mí misma.",
+											"Inhala... y exhala... debo regular mi respiración. Ayúdame a mantener el ritmo.",
+											"Ngh... es difícil respirar cuando tu miembro está tan adentro de mí."
+										],
+										"idle": [
+											"...Inhala. Exhala. Inhala. Exhala.",
+											"Estoy respirando. Ese es mi logro principal actualmente. Estoy orgullosa de ello.",
+											"...{playerName}. Dame... solo un momento. Volveré a ser magnífica en breve."
+										],
+										"loop": [
+											"Cada respiración mi pecho entero se mueve y siento todo lo que acaba de pasar, y el silencio es de alguna manera... también demasiado intenso...",
+											"Sigo pensando que me he recuperado y luego mi cuerpo discrepa en silencio.",
+											"...Soy Megumin. Me estoy... reagrupando. La archimaga se está... reagrupando."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Acción 3",
+									"text_lines": {
+										"bonus_gray": [
+											"¡El ritmo cambió! Tu miembro iba tan estable y luego cambió, ¡y perdí... su calidez!",
+											"Vuelve a mantenerlo estable. Despacio. Déjame encontrar el ritmo otra vez.",
+											"¡Cambiaste el ritmo! ¡Mantén las embestidas constantes y cálidas!"
+										],
+										"bonus_green": [
+											"Mm... tu miembro estuvo perfectamente sincronizado... lo sentí como la última nota de un hechizo... exacto... correcto...",
+											"Mantén esa sincronización. Exactamente esa sincronización.",
+											"Ngh... tu miembro está perfectamente sincronizado. Es como la nota final de una obra maestra."
+										],
+										"bonus_yellow": [
+											"Un poco más profundo con tu miembro en cada embestida... solo una fracción más de recorrido... quiero sentir más.",
+											"Como alcanzar algo y de verdad llegar a tocarlo.",
+											"Ve más profundo en cada embestida. Quiero sentir el límite."
+										],
+										"idle": [
+											"Oh... eso es... suave. Tu miembro es sorprendentemente... gentil.",
+											"Sigo esperando más y tu miembro se mantiene suave y de alguna manera eso es... es demasiado, {playerName}. Esta suavidad es arrolladora.",
+											"...No te apresures. Te estoy pidiendo que no apresures el movimiento."
+										],
+										"loop": [
+											"Superficial y lento. Tu miembro entrando y saliendo. Siento el arco completo de su recorrido.",
+											"Sigo ablandándome. Lo noto. Todo mi cuerpo lo hace. Hasta mis proclamaciones orgullosas se han vuelto suaves.",
+											"...{playerName}. Tu miembro... esto es muy agradable. Es lo más honesto que puedo decir."
+										]
+									}
+								}
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Dentro"
+								},
+								{
+									"id": "body",
+									"label": "Cuerpo"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "¿Dónde acabar?"
+							},
+							"display_name": "Lanzamiento en tres fases",
+							"text_lines": {
+								"finished_vaginal": [
+									"¡Contemplad! Yo, la gran maga, he... ¡h-he sufrido un colapso total! ¡Una actuación de absoluta entrega... a pesar de mi actual estado de total impotencia!",
+									"Me he desmoronado. Dramáticamente. Como debe hacerlo una gran maga... completamente y con total entrega.",
+									"...{playerName}. Tu semen está dentro de mí. Estoy... confirmándolo en voz baja.",
+									"Tu semen es cálido... se extiende por todo mi interior. Sigo intentando encontrar su límite y ahora mismo no existe ninguno.",
+									"Estoy respirando muy débilmente. Eso es todo lo que queda de mí en este momento.",
+									"...Volveré. La gran Megumin siempre... vuelve. Solo... que aún no."
+								],
+								"finished_body": [
+									"Hh... hah... mis mejillas están... puedo sentir lo rojas que están... ambas... toda yo...",
+									"Estoy temblando. Mis manos tiemblan. Mi mismísima ALMA tiembla. Todo está temblando.",
+									"...{playerName}. Eso fue... escribiré un poema al respecto más tarde. Cuando mis manos dejen de temblar.",
+									"Cada respiración expande mi pecho por completo y siento el temblor reiniciarse y empezar de nuevo. Sigue y sigue.",
+									"El sonrojo no se quita. Lo he comprobado varias veces. Sigue ahí. Profundo, completamente ahí.",
+									"...Soy Megumin. Genio del Clan de la Magia Carmesí. Actualmente... la persona más sonrojada del mundo."
+								]
+							},
+							"story": "Tumbada en la cama ante ti, boca abajo y con las piernas abiertas, Megumin te mira con furia a través de su sonrojo. Una respiración constante es la única victoria que le queda."
+						},
+						"scene07": {
+							"actions": {
+								"action01": {
+									"display_name": "Acción 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Me resbalé... bajé demasiado rápido sobre tu miembro y me resbalé... qu�

@@ -1,0 +1,31 @@
+// =====================================================================
+// ByteLab KotlinBackend — @kotlin.Metadata SIGNATURES + DECOMPILED LOGIC
+// Metadata   : kotlinx-metadata-jvm (Synthetic Class (lambda / suspend state machine))
+// Bytecode   : JADX 1.5.6 (classes.dex)
+// Note       : Reconstructed from compiled DEX — not verbatim original .kt
+// =====================================================================
+
+package androidx.annotation
+
+// Synthetic compiler-generated Kotlin class {
+}
+
+// ---------------------------------------------------------------------
+// DECOMPILED IMPLEMENTATION BODY (JADX 1.5.6)
+// ---------------------------------------------------------------------
+// ByteLab Fast Java Decompiler (Zero-JADX High-Speed Engine)
+// Source: Dalvik bytecode directly reconstructed into clean Java
+
+package androidx.annotation;
+
+@Retention(value = Ljava/lang/annotation/RetentionPolicy;->CLASS:Ljava/lang/annotation/RetentionPolicy;)
+@Target(value = {Ljava/lang/annotation/ElementType;->TYPE:Ljava/lang/annotation/ElementType;, Ljava/lang/annotation/ElementType;->FIELD:Ljava/lang/annotation/ElementType;, Ljava/lang/annotation/ElementType;->METHOD:Ljava/lang/annotation/ElementType;, Ljava/lang/annotation/ElementType;->CONSTRUCTOR:Ljava/lang/annotation/ElementType;, Ljava/lang/annotation/ElementType;->ANNOTATION_TYPE:Ljava/lang/annotation/ElementType;})
+@Metadata(k = 3, mv = {1, 7, 0}, xi = 48)
+@Retention(value = Lkotlin/annotation/AnnotationRetention;->BINARY:Lkotlin/annotation/AnnotationRetention;)
+@Target(allowedTargets = {Lkotlin/annotation/AnnotationTarget;->ANNOTATION_CLASS:Lkotlin/annotation/AnnotationTarget;, Lkotlin/annotation/AnnotationTarget;->CLASS:Lkotlin/annotation/AnnotationTarget;, Lkotlin/annotation/AnnotationTarget;->FUNCTION:Lkotlin/annotation/AnnotationTarget;, Lkotlin/annotation/AnnotationTarget;->PROPERTY_GETTER:Lkotlin/annotation/AnnotationTarget;, Lkotlin/annotation/AnnotationTarget;->PROPERTY_SETTER:Lkotlin/annotation/AnnotationTarget;, Lkotlin/annotation/AnnotationTarget;->CONSTRUCTOR:Lkotlin/annotation/AnnotationTarget;, Lkotlin/annotation/AnnotationTarget;->FIELD:Lkotlin/annotation/AnnotationTarget;, Lkotlin/annotation/AnnotationTarget;->FILE:Lkotlin/annotation/AnnotationTarget;})
+@RepeatableContainer
+public @interface RequiresExtension$Container {
+
+    public abstract RequiresExtension[] value();
+}
+
