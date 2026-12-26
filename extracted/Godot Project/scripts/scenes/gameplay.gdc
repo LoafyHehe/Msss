@@ -1,0 +1,79 @@
+# ByteLab Compiled GDScript Inspection — gdc_-847018253.gdc
+# Magic: GDSC | Format v101 | Engine: Godot 4.x | Compressed: true
+# Decompressed Payload Hint: 254348 bytes
+# File Size: 68048 bytes
+# Note: Reconstructed metadata only — original comments and .gd source are stripped during export.
+
+# Extracted Bytecode Identifiers (sample):
+#   A579t
+#   AI8
+#   Bdc
+#   Cgt
+#   CzC
+#   DC3
+#   DVB
+#   Eq_T
+#   F47
+#   GDSCe
+#   GJG
+#   Gq_
+#   H3l
+#   HUz6
+#   H_n
+#   IH4
+#   InoL
+#   IyN
+#   IzC
+#   JWsE
+#   Jz5
+#   K696
+#   KbC
+#   Lo1
+#   MDh
+#   Mi_
+#   N0X
+#   N2K_1
+#   NX7p
+#   O7x_
+#   OIx
+#   OM9
+#   Odk
+#   Orz
+#   Oyx
+#   QaF
+#   QrKr
+#   RSW
+#   RoR
+#   Rx6
+
+# Extracted String Literals (sample):
+#   "!1c["
+#   "!P=L"
+#   ""[7)"
+#   "#2Y:^"
+#   "#AA:>j"
+#   "#b$r"
+#   "#yyt"
+#   "$'&o"
+#   "$UD!:"
+#   "%@b0iL"
+#   "&~NRY"
+#   "'W''h"
+#   "*5D8"
+#   "*>Jg|S"
+#   "*?=rg"
+#   "*SG5"
+#   "*q<^"
+#   "+;Xpic"
+#   "+C<i"
+#   "+Uxc"
+#   "+yy%"
+#   "-(m7"
+#   "-9Ub"
+#   "->|o"
+#   "/$_f"
+#   "/(g|""
+#   "/19<R"
+#   "/^vm"
+#   "/u|*E"
+#   "/|Px"

@@ -1,0 +1,67 @@
+# ByteLab Compiled GDScript Inspection — gdc_1376170164.gdc
+# Magic: GDSC | Format v101 | Engine: Godot 4.x | Compressed: true
+# Decompressed Payload Hint: 12084 bytes
+# File Size: 3793 bytes
+# Note: Reconstructed metadata only — original comments and .gd source are stripped during export.
+
+# Extracted Bytecode Identifiers (sample):
+#   Bvp
+#   ETh
+#   FoY
+#   GDSCe
+#   KRC
+#   MNP
+#   RBLvY
+#   Smd
+#   SqX
+#   WcD
+#   XNU
+#   X_k
+#   c3l
+#   fd9
+#   gWX
+#   ggge
+#   iN5
+#   k5p
+#   lv4
+#   m8I
+#   mGt
+#   mmmmm
+#   nWL
+#   qep
+#   rzrGP
+#   ucY
+#   uq6
+#   wSl
+
+# Extracted String Literals (sample):
+#   "!zAL"
+#   "$-HA"
+#   "&So3a"
+#   "&a/j+"
+#   ")2n~"
+#   "/2K|"
+#   "2bYVN"
+#   "552:"
+#   "5V~:"
+#   "5X*)"
+#   "6M4UO"
+#   "9F5v"
+#   "=PlMc@"
+#   "I-wo"
+#   "KI":"
+#   "O%HQ"
+#   "PX!dlxo"
+#   "Q<qq"
+#   "Up\k"
+#   "Z)LIU"
+#   "^V$Ta"
+#   "`/X["
+#   "`<Zsv"
+#   "a;"-"
+#   "d=:0"
+#   "eZ|^"
+#   "iE?J"
+#   "n:\X"
+#   "p-%AUu"
+#   "p~QXB["

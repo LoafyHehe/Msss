@@ -1,0 +1,41 @@
+# ByteLab Compiled GDScript Inspection — gdc_194159775.gdc
+# Magic: GDSC | Format v101 | Engine: Godot 4.x | Compressed: true
+# Decompressed Payload Hint: 76184 bytes
+# File Size: 23825 bytes
+# Note: Reconstructed metadata only — original comments and .gd source are stripped during export.
+
+# Detected Likely State / API Symbols:
+func HP4() -> Variant: pass  # bytecode symbol hint
+func LHP() -> Variant: pass  # bytecode symbol hint
+
+# Extracted String Literals (sample):
+#   "!&3~f"
+#   "!>}AY"
+#   "!FMrdj"
+#   "">]0"
+#   ""?jP"
+#   ""AOI7"
+#   "#;)j"
+#   "#h<3"
+#   "#hqO"
+#   "#rSoR"
+#   "$Ryk"
+#   "$hHf"
+#   "%0~B"
+#   "%Eue"
+#   "%^Ux#"
+#   "%~iki"
+#   "&!T/;Y"
+#   "&"L?"
+#   "&1h,<F"
+#   "&AbS"
+#   "'"81b"
+#   "'0Vsb"
+#   "'3?kf"
+#   "'?92"
+#   "'K6X22"
+#   "'_;j"
+#   "'m*]"
+#   "(CR-"
+#   ").e}"
+#   "*,,,L}"

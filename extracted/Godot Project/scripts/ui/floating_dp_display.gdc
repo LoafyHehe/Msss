@@ -1,0 +1,79 @@
+# ByteLab Compiled GDScript Inspection — gdc_1996087064.gdc
+# Magic: GDSC | Format v101 | Engine: Godot 4.x | Compressed: true
+# Decompressed Payload Hint: 41500 bytes
+# File Size: 12442 bytes
+# Note: Reconstructed metadata only — original comments and .gd source are stripped during export.
+
+# Extracted Bytecode Identifiers (sample):
+#   AKH
+#   AtB
+#   AtMf
+#   AuP
+#   B7F
+#   Dhr
+#   Dsb
+#   ECr
+#   EH2
+#   Efl
+#   EonP
+#   FvM
+#   GAO
+#   GDSCe
+#   GoH
+#   HagB
+#   HxY
+#   IO3
+#   Ip9
+#   JOUY
+#   JSM
+#   JZ1
+#   KB2f
+#   Ktg
+#   LSM
+#   Lm8
+#   NIc
+#   NJJ
+#   NL7
+#   QdI2
+#   Su2
+#   TCp
+#   TQl
+#   TUZ
+#   VWq
+#   _VO
+#   _Vrp
+#   d7g
+#   dbT
+#   dlj
+
+# Extracted String Literals (sample):
+#   ""c3+"
+#   ""d @"
+#   "#-6'"
+#   "#KWF-^"
+#   "$<EI"
+#   "%S%$"
+#   "&V&{"
+#   "'U8]"
+#   "'v6Uii"
+#   "'}p7"
+#   "(II:"
+#   "+<]e+<Y"
+#   "+JNL"
+#   "+XF`"
+#   "+m?g;"
+#   "+nz?d"
+#   "+zE-"
+#   ",0O{<+|"
+#   ",`F*q"
+#   ",{Yw"
+#   "-6.5%&'&.I"
+#   "-8OK"
+#   "-<=C"
+#   "-P(F"
+#   "-gXF"
+#   "/#'J&x"
+#   "/g;9f7"
+#   "0+9i"
+#   "0i/m"
+#   "3sd="

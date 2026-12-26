@@ -1,0 +1,3492 @@
+{
+	"characters": {
+		"CH01": {
+			"display_name": "Frieren",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Kịch bản một",
+					"scenes": {
+						"scene01": {
+							"display_name": "First Contact",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Đúng là hơi vụng về, {playerName}.",
+											"Vai của tôi không cứng lắm. Cách bạn chạm vào hơi thiếu ổn định.",
+											"Hãy giữ tay vững hơn, {playerName}."
+										],
+										"bonus_green": [
+											"...Tay của {playerName} dịu dàng đến bất ngờ.",
+											"Nó ấm hơn tôi tưởng. Đó là một cảm giác dễ chịu.",
+											"Mm. Tôi không phiền nếu bạn tiếp tục thêm một chút nữa."
+										],
+										"bonus_yellow": [
+											"...Cảm giác này có thể chấp nhận được, {playerName}.",
+											"Không quá mạnh bạo. Bạn đang tìm thấy một nhịp độ ổn định.",
+											"Hmm. Gần giống với những gì tôi coi là bình thường."
+										],
+										"idle": [
+											"...Tôi đang đứng yên đây, {playerName}. Tôi muốn xem anh sẽ làm gì.",
+											"Vai của tôi không phải là một nơi thú vị để chạm vào. Thế mà anh lại chọn nó.",
+											"...Cứ tiếp tục đi. Tôi sẽ quan sát bàn tay của anh."
+										],
+										"loop": [
+											"...Cú chạm này chậm thật. Tôi nhận ra chuyển động từ những ngón tay đó.",
+											"Mm. Hơi ấm từ bàn tay đang lan tỏa một chút.",
+											"...Điều này... dễ chịu một cách kỳ lạ. Tôi không ngờ tới điều đó."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Hãy cẩn thận gần tai tôi. Chỗ đó khá nhạy cảm.",
+											"Hơi vụng về rồi, {playerName}. Tôi không thích điều đó.",
+											"Hmm. Bạn nên sục nhẹ nhàng hơn."
+										],
+										"bonus_green": [
+											"...{playerName} nhận ra tai tôi nhạy cảm khá nhanh đấy.",
+											"Mm... một cảm giác thật kỳ lạ. Hai bím tóc của tôi đang rung rinh.",
+											"...Tôi không ngờ cơ thể mình lại phản ứng với một cái chạm ở đây."
+										],
+										"bonus_yellow": [
+											"...Không hề khó chịu chút nào, {playerName}.",
+											"Hãy di chuyển cẩn thận hơn một chút. Má của tôi đang nóng lên rồi.",
+											"Hmm. Có vẻ như bạn đang cố tìm đúng điểm."
+										],
+										"idle": [
+											"...{playerName} định chạm vào tai tôi sao? Tóc hai bên của tôi vẫn đang yên này.",
+											"Tôi đang nhìn tay bạn đưa về phía mặt mình. Tôi sẽ không cử động.",
+											"...Một vùng rất nhỏ thôi. Tôi đang chờ bạn quyết định."
+										],
+										"loop": [
+											"...Ah. Điều đó... làm tôi xao nhãng hơn dự tính.",
+											"Bạn đang sục gần tai tôi. Tôi có thể cảm nhận được sự ma sát từ da bạn.",
+											"...Mm. Một cảm giác rất kỳ lạ. Má tôi đang đỏ bừng lên."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Quá đột ngột. Tay bạn vừa thò thẳng vào dưới váy tôi.",
+											"Vụng về quá, {playerName}. Đừng vội vàng như thế.",
+											"Hmm. Bạn nên cẩn thận hơn với vị trí đặt tay."
+										],
+										"bonus_green": [
+											"...Tôi thừa nhận là cảm giác đó... rất lạ, {playerName}.",
+											"Tay bạn ấm áp khi chạm vào đùi trên của tôi. Tôi đang siết chặt cây gậy phép.",
+											"Mm... đây là một cảm giác mà tôi chưa từng ghi chép lại trước đây."
+										],
+										"bonus_yellow": [
+											"...Có thể chấp nhận được, {playerName}.",
+											"Những ngón tay của bạn đang di chuyển chậm chạp dưới lớp vải. Đùi tôi đang nóng lên.",
+											"Hmm. Bạn đang tìm được một nhịp điệu ổn định."
+										],
+										"idle": [
+											"...{playerName}, bạn khá táo bạo đấy. Tay bạn đang ở gần gấu váy của tôi.",
+											"Đùi của tôi sao? Tôi thấy sự quan tâm của bạn đang hướng về đó.",
+											"...Tôi đang nắm chặt cây gậy phép của mình. Tôi chờ xem bạn sẽ làm gì."
+										],
+										"loop": [
+											"...Mm. Tay đang di chuyển lên cao hơn trên đùi tôi.",
+											"Đây là một nơi rất táo bạo để chạm vào, {playerName}.",
+											"...Hơi thở của tôi hơi dồn dập. Tôi không thể giả vờ như mình không cảm thấy điều này."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Trong khu rừng yên tĩnh, Frieren đứng cùng cây gậy khi bạn cuối cùng cũng đuổi kịp. Cô ấy định sẽ đứng yên và quan sát bất cứ điều gì bạn dám thử."
+						},
+						"scene02": {
+							"display_name": "Drawing Near",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Quá mạnh rồi. Hãy cẩn thận hơn một chút.",
+											"Ngực của tôi rất nhạy cảm. Ngay cả qua lớp áo choàng, điều đó cũng không thoải mái.",
+											"Hmm. {playerName} nên giảm bớt áp lực đi."
+										],
+										"bonus_green": [
+											"...Ngay cả qua lớp vải, cảm giác đó... ấm một cách bất ngờ.",
+											"Đôi tay này rất dịu dàng. Tôi không ngờ mình lại phản ứng thế này.",
+											"Mm... ngực tôi đang tê rần. Tôi không thể phớt lờ cảm giác này."
+										],
+										"bonus_yellow": [
+											"...Thế này là chấp nhận được, {playerName}.",
+											"Bạn đang sục chậm. Hơi ấm đang thấm qua lớp áo choàng của tôi.",
+											"Hmm. Bạn đang tìm thấy một nhịp điệu ổn định."
+										],
+										"idle": [
+											"...Tôi thấy tay của {playerName} đang hướng về đâu rồi.",
+											"Bạn đang nhìn ngực tôi. Tôi sẽ không che lại, nhưng tôi đang quan sát đấy.",
+											"...Cứ tiếp tục đi. Lớp áo choàng của tôi mềm lắm. Hãy cảm nhận nó."
+										],
+										"loop": [
+											"...Ưm. Ngay cả qua lớp áo choàng, tôi vẫn cảm nhận được hình dáng bàn tay.",
+											"Bạn đang sục chậm. Sự ma sát đang lan tỏa hơi ấm.",
+											"...Cái này... khá dễ chịu. Tôi đang mất tập trung."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Đừng chọc mạnh như vậy. Tôi không thấy thoải mái.",
+											"Hơi thô rồi đấy, {playerName}. Hãy nhẹ nhàng hơn đi.",
+											"Hmm. Chọc kiểu đó hơi vụng về."
+										],
+										"bonus_green": [
+											"...Ah. Cú chọc đó... cảm giác thật trực tiếp một cách lạ lùng, {playerName}.",
+											"Mm... ngực của tôi đang phản ứng ngay cả với một cú chọc nhẹ.",
+											"...Tôi không ngờ một cái chạm nhẹ lại mang đến sự ấm áp thế này."
+										],
+										"bonus_yellow": [
+											"...Như thế cũng được, {playerName}.",
+											"Bạn đang ép vào ngực tôi. Tôi có thể cảm nhận được áp lực.",
+											"Hmm. Bạn đã tìm ra cách sục nhẹ nhàng hơn rồi."
+										],
+										"idle": [
+											"...Bạn định sục ngực tôi sao, {playerName}? Tôi đang nhìn bạn đây.",
+											"Áo choàng của tôi đã đóng, nhưng bạn vẫn đang chạm vào. Tôi sẽ chấp nhận điều đó.",
+											"...Tôi sẽ đứng yên. Hãy cho tôi thấy bạn muốn làm gì."
+										],
+										"loop": [
+											"...Mm. Bạn đang ép sát vào ngực tôi.",
+											"Tôi có thể cảm nhận chính xác điểm bạn đang chạm vào, {playerName}.",
+											"...Áp lực này... đang tạo ra một sự ấm áp rất kỳ lạ trong cơ thể tôi."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ưm. Như vậy là quá sắc. Hãy cẩn thận một chút.",
+											"Ngón tay của {playerName} hơi thô bạo. Tôi cảm thấy không thoải mái.",
+											"Hmm. Đừng chọc mạnh như thế."
+										],
+										"bonus_green": [
+											"...Ah. Cảm giác run lên đó... là vì ngón tay của {playerName} đã chạm trực tiếp vào.",
+											"Mm... ngực tôi đang run rẩy. Tôi đang dần mất đi sự bình tĩnh rồi.",
+											"...Chính là chỗ đó. Cảm giác chạm vào thật mãnh liệt."
+										],
+										"bonus_yellow": [
+											"...Như thế là ổn, {playerName}.",
+											"Bạn đang chạm vào phần trên ngực tôi. Vùng da đó rất nhạy cảm.",
+											"Hmm. Nhẹ nhàng hơn một chút. Gần đúng rồi."
+										],
+										"idle": [
+											"...Áo choàng của tôi hơi hở ra, {playerName}. Bạn đã nhận ra rồi.",
+											"Tôi đang nhìn bạn. Bạn có thể chạm vào vùng đang để lộ này.",
+											"...Tôi sẽ không lùi lại. Tôi cho phép điều này."
+										],
+										"loop": [
+											"...Ưm... a... ngón tay của bạn thật ấm.",
+											"Chạm vào ngực tôi như thế này... khiến tôi rất phân tâm.",
+											"...Tôi có thể cảm nhận rõ sự chạm vào. Nhịp thở của tôi đang trở nên nông hơn."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Bạn tìm thấy Frieren trong một khoảng rừng trống với gương mặt đỏ bừng và vẫn mặc đồ đầy đủ. Cô ấy nhìn lên và nói rằng bạn có thể chạm vào bất cứ chỗ nào hở ra sau lớp áo choàng."
+						},
+						"scene03": {
+							"display_name": "Unveiled",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Như vậy là quá mạnh, {playerName}. Hãy sục nhẹ nhàng hơn.",
+											"Đừng thắt chặt như vậy. Ngực của tôi rất nhạy cảm.",
+											"Hmm. Bạn đang làm hơi cẩu thả rồi."
+										],
+										"bonus_green": [
+											"...Mm. Phải... kiểu xoa tròn đó... rất dễ chịu.",
+											"Tay của bạn khéo đến bất ngờ đấy, {playerName}. Tôi sẽ thuận theo thôi.",
+											"Cảm giác thật tốt... tôi sẽ không đẩy tay bạn ra đâu."
+										],
+										"bonus_yellow": [
+											"...Như vậy là ổn rồi, {playerName}.",
+											"Bạn đang thắt chặt thật chậm. Hơi ấm truyền đến rất rõ ràng.",
+											"Hmm. Bạn đang tìm thấy một nhịp độ tốt đấy."
+										],
+										"idle": [
+											"...Tay tôi đang lơ lửng. Tôi không chắc là có nên dừng bạn lại không.",
+											"Bạn đang nhìn chằm chằm vào ngực trần của tôi. Tôi sẽ để bạn sục nó.",
+											"...Tôi ngồi đây, phơi bày tất cả. Cứ tự nhiên đi, {playerName}."
+										],
+										"loop": [
+											"...Ưm. Những cú thắt chặt nhẹ nhàng... đang khiến ngực tôi phập phồng.",
+											"Tay bạn đang nhào nặn ngực tôi. Cảm giác... thật mềm mại.",
+											"...Chuyện này... khá mãnh liệt. Tôi cảm thấy cơ thể mình nặng trĩu."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ui. Đừng nhéo chặt như vậy, {playerName}.",
+											"Vừa rồi hơi đau. Hãy cẩn thận hơn.",
+											"Hmm. Nhéo chỗ đó không thoải mái chút nào."
+										],
+										"bonus_green": [
+											"...Mm... đúng rồi... cái nhéo đó... đang khiến cơ thể tôi run rẩy.",
+											"Tôi không thường phát ra tiếng động đâu. Bạn nên coi đây là một lời khen.",
+											"...Tay tôi đang run, {playerName}. Tôi không còn giữ được bình tĩnh nữa."
+										],
+										"bonus_yellow": [
+											"...Ổn rồi. Nhẹ nhàng hơn một chút.",
+											"Bạn đang sục ngực tôi. Hơi ấm đang tăng dần.",
+											"Hmm. Gần đúng rồi. Cứ giữ nhịp độ đó."
+										],
+										"idle": [
+											"...Tôi đang nắm tay trước ngực. Tôi sẽ không đẩy bạn ra.",
+											"Bạn đang nhìn chằm chằm vào ngực trần của tôi. Chạm vào đi, {playerName}.",
+											"...Tôi sẽ không phản đối. Tôi đang đợi sự chạm vào từ bạn."
+										],
+										"loop": [
+											"...Ah... sự thắt chặt này... thật là có dụng ý.",
+											"Cơ thể tôi đang run rẩy. Tôi không thể che giấu sự hưng phấn này.",
+											"...Mm. Mỗi lần chạm... khiến tôi thở dốc hơn."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Quá cẩu thả. Hãy sục chậm lại.",
+											"Vừa rồi quá mạnh, {playerName}.",
+											"Hmm. Xoay nhẹ nhàng hơn sẽ tốt hơn."
+										],
+										"bonus_green": [
+											"...Mm... đừng dừng lại, {playerName}. Chuyển động xoay tròn đó thật là...",
+											"Tôi không ngờ việc được sục ngực lại cảm thấy như thế này.",
+											"...Tôi thực sự đang bối rối. Làm sao bạn có thể làm được vậy?"
+										],
+										"bonus_yellow": [
+											"...Như vậy là ổn, {playerName}.",
+											"Bạn đang sục theo vòng tròn chậm. Ma sát thật ấm.",
+											"Hmm. Bạn đang làm đúng kỹ thuật rồi đấy."
+										],
+										"idle": [
+											"...Áo tôi bị kéo xuống rồi. Bạn có thể chạm trực tiếp vào tôi.",
+											"Tôi đã sống một ngàn năm, vậy mà vẫn dễ dàng bị bất ngờ.",
+											"...Tôi tò mò không biết cảm giác xoa tròn này sẽ thế nào. Hãy cho tôi thấy."
+										],
+										"loop": [
+											"...Ah... mm... tay bạn ấm thật đấy.",
+											"Bạn khá thành thạo việc này, {playerName}. tôi nhận ra nhịp điệu rồi.",
+											"...Ngực tôi đang bị thắt chặt. Sự tập trung của tôi... đang tan biến dần."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Frieren ngồi trên bãi cỏ trống, chiếc áo choàng tuột khỏi vai. Trần trụi và đỏ mặt, cô hối thúc bạn chạm vào mình trước khi cô mất hết can đảm."
+						},
+						"scene04": {
+							"display_name": "A Different Angle",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Đừng thắt chặt quá mạnh. Như vậy là hơi bất cẩn rồi.",
+											"Làm không tốt lắm đâu, {playerName}. Chậm lại đi.",
+											"Hmm. Tôi nghĩ bạn nên cẩn thận hơn với cách sục."
+										],
+										"bonus_green": [
+											"...Mm. Bạn sục chặt một cách đáng ngạc nhiên đấy, {playerName}.",
+											"Nó ấm và cứng hơn tôi tưởng. Một cảm giác thật lạ.",
+											"Tôi không phiền đôi tay bạn... dù là qua lớp quần legging."
+										],
+										"bonus_yellow": [
+											"...Thế này là ổn rồi, {playerName}.",
+											"Bạn đang thắt chặt chậm rãi. Áp lực rất đều.",
+											"Hmm. Không tệ. Cứ giữ nhịp độ đó đi."
+										],
+										"idle": [
+											"...Tôi đang chống một tay để nghiêng người về phía trước. Tôi đang nhìn lại bạn.",
+											"Bạn đang chạm vào mông tôi. Tôi sẽ cho phép bạn tiếp tục.",
+											"...Tôi sẽ không tránh ra. Hãy cho tôi thấy bàn tay của bạn."
+										],
+										"loop": [
+											"...Mm. Bạn giữ mông tôi chặt thật đấy.",
+											"Tôi có thể cảm nhận được hơi ấm từ bàn tay bạn xuyên qua lớp quần legging, {playerName}.",
+											"...Thắt chặt như thế... đang tạo ra một cảm giác rất lạ."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Đau. Áp lực quá mạnh. Đừng thắt chặt như vậy.",
+											"Bạn hơi mạnh bạo rồi, {playerName}. Chậm lại đi.",
+											"Hmm. Hãy giảm áp lực lên mông tôi."
+										],
+										"bonus_green": [
+											"...Mm... đúng rồi... cứ như vậy đi. Hãy tiếp tục nhào nặn chậm thôi.",
+											"Cả hai bàn tay đều thật ấm áp trên mông tôi. Tôi sẽ không ngăn bạn lại đâu.",
+											"...Tôi nhận ra là mình không bảo bạn dừng lại. Đó là lỗi của bạn đấy, {playerName}."
+										],
+										"bonus_yellow": [
+											"...Như vậy là ổn rồi, {playerName}.",
+											"Bạn đang sục chậm. Cảm giác ấm áp rất trực tiếp.",
+											"Hmm. Bạn bắt đầu quen nhịp rồi đấy. Tiếp tục đi."
+										],
+										"idle": [
+											"...Váy của tôi bị vén lên rồi. Mông của tôi đang phơi bày hoàn toàn trước mặt bạn.",
+											"Bạn đang dùng cả hai tay rồi, {playerName}. Tôi nhận ra điều đó.",
+											"...Tôi đang chống tay, nhìn lại phía sau. Tôi sẽ chấp nhận chuyện này."
+										],
+										"loop": [
+											"...Mm... ah... cả hai bàn tay đều rất ấm.",
+											"Bạn đang sục mông tôi. Nhịp điệu rất đều, {playerName}.",
+											"...Đây là... một cảm giác rất kỳ lạ. Lưng tôi lạnh, nhưng phía sau lại nóng."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Thế này là quá mạnh. Đừng ấn mạnh như vậy ở đó.",
+											"Cẩn thận tay của bạn, {playerName}. Chỗ đó gần trung tâm của tôi rồi.",
+											"Hmm. Hãy sục nhẹ nhàng hơn dọc theo đùi của tôi."
+										],
+										"bonus_green": [
+											"...Ah... mm... dù qua lớp vải, cảm giác đó thật mãnh liệt.",
+											"Tay bạn đang ấn mạnh vào đùi tôi. Tôi bắt đầu mất bình tĩnh rồi.",
+											"...Tôi có lẽ cần một lát để trấn tĩnh lại suy nghĩ, {playerName}."
+										],
+										"bonus_yellow": [
+											"...Thế này là chấp nhận được.",
+											"Bạn đang nhấn chậm. Hơi ấm đang truyền qua lớp quần legging của tôi.",
+											"Hmm. Gần đúng rồi. Hãy duy trì chuyển động ổn định đó."
+										],
+										"idle": [
+											"...{playerName} đang chạm lên khá cao đấy.",
+											"Đùi trong và âm đạo của tôi đang bị che bởi quần tất, nhưng bạn vẫn chạm vào được.",
+											"...Tôi đang ngả người ra sau. Tôi cho phép bạn sục ở đây."
+										],
+										"loop": [
+											"...Ưm... ah... bàn tay đó thật lớn khi chạm vào đùi tôi.",
+											"Anh đang ấn vào âm đạo tôi qua lớp vải. Tôi cảm nhận được tất cả.",
+											"...Sự kết hợp này... đang khiến cơ thể tôi thấy rất nóng, {playerName}."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Trên thảm cỏ, Frieren quỳ lưng về phía bạn với chiếc váy kéo lên, liếc nhìn qua vai trong sự ngượng ngùng. Ánh mắt cô ấy cho thấy sự tò mò đã chiến thắng cả lòng kiêu kỳ."
+						},
+						"scene05": {
+							"display_name": "Devoted Attention",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Không hẳn.",
+											"Nhịp độ đó không đúng rồi, {playerName}.",
+											"Hmm. Để tôi thử lại xem."
+										],
+										"bonus_green": [
+											"...{playerName} thích như vậy đúng không.",
+											"Biểu cảm của bạn đã nói lên tất cả rồi.",
+											"Mm... thực ra tôi cũng đang tận hưởng điều này."
+										],
+										"bonus_yellow": [
+											"...Đang tốt dần lên.",
+											"Tôi đang học sở thích của {playerName}.",
+											"Mm. Không tệ."
+										],
+										"idle": [
+											"...Tôi sẽ dùng tay trước.",
+											"...Dương vật của bạn. Để tôi cảm nhận xem nó phản ứng thế nào.",
+											"Để tôi xem bạn thích điều gì, {playerName}."
+										],
+										"loop": [
+											"...Như thế này sao?",
+											"...Anh phản ứng tốt đấy, {playerName}.",
+											"...Dương vật của anh cứng hơn khi tôi làm vậy. Tôi ghi nhận điều đó."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Tôi vừa hơi vụng về rồi.",
+											"Hmm. Tôi sẽ làm tốt hơn, {playerName}.",
+											"Tôi vẫn đang học điều này."
+										],
+										"bonus_green": [
+											"...{playerName} vừa run lên. Tôi thích cảm giác mình là nguyên nhân gây ra điều đó.",
+											"Mm... vị của anh... gây nghiện thật.",
+											"Tôi nghĩ mình đang dần thuần thục việc này."
+										],
+										"bonus_yellow": [
+											"...Phản ứng đó khá tốt.",
+											"Mm. Tôi làm thế này đúng không, {playerName}?",
+											"Sắp rồi."
+										],
+										"idle": [
+											"...Phản ứng của anh chỉ với lưỡi của tôi đã nói lên tất cả rồi, {playerName}.",
+											"...Đầu dương vật của anh. Để tôi thử cái này xem.",
+											"Tôi vốn luôn tò mò không biết cái này có vị như thế nào."
+										],
+										"loop": [
+											"...Ưm...",
+											"...Vị dương vật này... không giống như tôi mong đợi.",
+											"...Tôi thấy mình muốn nhiều hơn nữa. Điều đó khiến tôi ngạc nhiên."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Tôi cần thở, {playerName}.",
+											"Quá nhanh. Hãy để tôi điều chỉnh nhịp độ.",
+											"Hmm."
+										],
+										"bonus_green": [
+											"...Ừm...",
+											"...Anh sắp ra rồi, {playerName}. Tôi cảm nhận được.",
+											"Đừng kiềm chế."
+										],
+										"bonus_yellow": [
+											"...Như vậy là được.",
+											"Cứ tiếp tục như thế đi, {playerName}.",
+											"Mm. Gần được rồi."
+										],
+										"idle": [
+											"...{playerName}. Nhìn tôi này.",
+											"Tôi muốn anh nhìn mặt tôi trong khi dương vật của anh ở trong miệng tôi.",
+											"...Hãy quan sát kỹ nhé, {playerName}."
+										],
+										"loop": [
+											"...Ưm... ưm...",
+											"...Dương vật của bạn lấp đầy miệng tôi. Tôi nhận thấy sức nặng của nó.",
+											"...Đôi tay bạn trong tóc tôi không tệ chút nào, {playerName}. Đừng dừng lại."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_breasts": [
+									"...Mm. Lại là ở đây.",
+									"...Tinh dịch của bạn. Tôi có thể cảm nhận được hơi ấm của nó, {playerName}.",
+									"...Tôi đã không lường trước được điều đó.",
+									"...Cảm giác này... khác với những gì tôi tưởng tượng.",
+									"...Tinh dịch của bạn trên ngực tôi. Tôi đang xử lý thông tin này.",
+									"...Bạn trông có vẻ khá hài lòng với bản thân đấy, {playerName}."
+								],
+								"finished_face": [
+									"...Ah.",
+									"...Tinh dịch của {playerName} thật ấm.",
+									"...Tôi không ngờ nó lại bắn trúng như vậy.",
+									"...Mm. Phải rồi.",
+									"...Tinh dịch dính đầy mặt tôi rồi. Tôi cần một chút thời gian.",
+									"...Biểu cảm của {playerName} lúc này... thú vị đấy."
+								],
+								"finished_mouth": [
+									"...Ưm.",
+									"...Tinh dịch của bạn. Tôi đã nuốt hết rồi, {playerName}.",
+									"...Vị của nó... là thứ tôi sẽ ghi nhớ.",
+									"...Ưm...",
+									"...Tinh dịch của bạn lấp đầy miệng tôi. Tôi chấp nhận điều đó.",
+									"...Tôi đã nuốt. Đó là... quyết định của riêng tôi, {playerName}."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "mouth",
+									"label": "Miệng"
+								},
+								{
+									"id": "breasts",
+									"label": "Ngực"
+								},
+								{
+									"id": "face",
+									"label": "Khuôn mặt"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Frieren quỳ thẳng trên cỏ trước mặt bạn, chiếc áo tunic tuột thấp, khuôn mặt bình thản nhưng ửng hồng. Cô ấy yêu cầu bạn hãy tiếp tục nhìn cô chậm rãi tận hưởng."
+						},
+						"scene06": {
+							"display_name": "Sự điềm tĩnh đầu hàng",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Tại sao cơ thể lại phát triển thế này? Thật là thiếu thực tế.",
+											"Cái dương vật đang cương cứng này... nó tự đập theo nhịp. Tôi thấy thật khó để phân tích.",
+											"Hmm. Phản ứng vật lý này khá là bất thường."
+										],
+										"bonus_green": [
+											"...Ưm. Nhìn nó... khiến lồng ngực tôi cảm thấy ấm áp một cách lạ thường.",
+											"Nó đang đập nhẹ nhàng. Tôi không thể ngừng quan sát nó.",
+											"...Tôi đang nắm chặt tóc mình. Sự bình tĩnh của tôi... thật khó để duy trì."
+										],
+										"bonus_yellow": [
+											"...Tôi cho rằng thế này là chấp nhận được.",
+											"Nhịp độ rất ổn định. Cơ thể tôi đang phản ứng mà không cần sự cho phép của chính mình.",
+											"Hmm. Đúng là một phản ứng vật lý rất trực tiếp."
+										],
+										"idle": [
+											"...Tôi đang ngồi trên cỏ với hai chân dang rộng.",
+											"Dương vật đang cương cứng. Tôi đang nhìn chằm chằm vào nó.",
+											"...Tôi sẽ giữ lấy hai bím tóc của mình. Tôi đang cố gắng hiểu điều này."
+										],
+										"loop": [
+											"...Ah... cảm giác rung động này rất rõ rệt.",
+											"Tôi đang để ngực trần và phơi bày. Cơ thể tôi... đang cảm thấy rất nóng.",
+											"...Sự cương cứng này... không phải là thứ mà tôi có thể dễ dàng phớt lờ."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Quá nhanh. Chậm lại đi.",
+											"Nhịp độ đó bị sai rồi, {playerName}.",
+											"Hmm. Làm lại đi. Lần này hãy làm cho đúng."
+										],
+										"bonus_green": [
+											"...Ưm... đúng rồi. Đừng dừng lại.",
+											"...Độ sâu đó. Ngay chỗ đó.",
+											"...Tôi không còn nhớ thời gian nữa. Tôi không muốn dừng lại."
+										],
+										"bonus_yellow": [
+											"...Được rồi. Sắp tới rồi.",
+											"...Mm. Không tệ, {playerName}.",
+											"...Thêm một chút nữa đi. Bạn gần chạm tới rồi."
+										],
+										"idle": [
+											"...Dương vật của {playerName} đang ở trong tôi.",
+											"...Tôi cảm nhận được anh. Hoàn toàn.",
+											"...Hãy cử động đi. Tôi muốn cảm nhận nó."
+										],
+										"loop": [
+											"...Ưm... ah...",
+											"...Mỗi lần bạn dập vào... tôi đều cảm nhận được điều đó, {playerName}.",
+											"...Dương vật của bạn. Tôi nhận thấy nó đi sâu tận bên trong."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Nhịp độ của {playerName} hơi thô bạo quá.",
+											"Chậm lại đi. Bạn đang quá nôn nóng trong mỗi cú dập.",
+											"Hmm. Hãy thử tìm một nhịp điệu nhẹ nhàng hơn."
+										],
+										"bonus_green": [
+											"...Mm... đúng vậy... những chuyển động chậm và sâu đó... thật mãnh liệt.",
+											"Tay bạn thật ấm khi chạm vào hông tôi. Tôi hoàn toàn bị choáng ngợp.",
+											"...Tôi không còn suy nghĩ logic nào nữa. Tất cả là lỗi của bạn, {playerName}."
+										],
+										"bonus_yellow": [
+											"...Thế này là ổn rồi, {playerName}.",
+											"Anh di chuyển chậm quá. Sự ma sát sâu tận bên trong tôi đang rất ấm.",
+											"Hmm. Cứ giữ nhịp độ đều đặn như vậy đi."
+										],
+										"idle": [
+											"...Tay của {playerName} đang đặt trên hông khi dập sâu vào trong tôi.",
+											"Tôi đang nắm chặt hai bím tóc để giữ thăng bằng.",
+											"...Tôi sẽ nằm yên. Cứ làm theo ý bạn đi."
+										],
+										"loop": [
+											"...Ah... mm... bàn tay đó... đang đặt trên eo tôi...",
+											"Mỗi cú dập chậm sâu tận bên trong tôi... khiến tôi phải rên lên.",
+											"......Đừng dừng lại. Tôi muốn cảm nhận nhiều hơn nữa."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_body": [
+									"...Ưm.",
+									"...Tinh dịch của bạn trên ngực tôi. Nó ấm thật.",
+									"...Tôi đang hụt hơi. Tôi nhận ra điều đó.",
+									"...Sự ấm áp này. Tôi sẽ nhớ lấy nó.",
+									"...Tôi mệt rồi, {playerName}. Điều này thật lạ đối với tôi.",
+									"......Tôi không phiền đâu. Sự bừa bộn này. Tôi không thấy phiền."
+								],
+								"finished_face": [
+									"...Ưm.",
+									"...Tinh dịch của anh. Trên mặt tôi, {playerName}.",
+									"...Tôi có thể cảm nhận được. Ở khắp mọi nơi.",
+									"...Tôi chưa lau nó đi đâu.",
+									"...Đó là điều anh muốn. Tôi có thể biết qua biểu cảm của anh.",
+									"...Tôi mệt hơn tôi tưởng. Nhưng xứng đáng."
+								],
+								"finished_vaginal": [
+									"...Ưm...",
+									"...{playerName}, anh ra vào trong tôi rồi.",
+									"...Tôi có thể cảm nhận được tinh dịch của anh. Nó thật ấm.",
+									"...Nó đang chảy ra ngoài. Tôi nhận thấy điều đó.",
+									"...Tôi nên nói gì đó. Nhưng lúc này tôi không tìm được lời nào.",
+									"......Tôi không bảo anh dừng lại. Hãy nhớ lấy điều đó."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								},
+								{
+									"id": "body",
+									"label": "Cơ thể"
+								},
+								{
+									"id": "face",
+									"label": "Khuôn mặt"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Dưới những tán cây, Frieren nằm ngửa trên cỏ, váy vén cao, hai tay nắm chặt lọn tóc. Cô thừa nhận mình đã nhìn chằm chằm và vẫy bạn lại gần hơn."
+						},
+						"scene07": {
+							"display_name": "Taking the Lead",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Hơi chậm. Nhịp độ này có đủ không, {playerName}?",
+											"Ma sát quá thấp. Tôi không chắc những chuyển động của mình có chính xác không.",
+											"Hmm. Tôi sẽ cố gắng duy trì nhịp điệu này."
+										],
+										"bonus_green": [
+											"...Vẻ mặt của {playerName} trông khá hài lòng đấy.",
+											"Tôi có thể cảm nhận sự ấm nóng của bạn sâu tận bên trong tôi. Thật là một cảm giác lạ lùng.",
+											"Mm. Cơ thể tôi đang... nóng lên. Tôi không ngờ mình lại phản ứng mạnh thế này."
+										],
+										"bonus_yellow": [
+											"...Có vẻ như cái này đang hiệu quả đấy, {playerName}.",
+											"Hông của tôi đang chuyển động ổn định. Tôi đang ghi chép lại những cảm giác vật lý này.",
+											"Hmm. Sự kết nối thật sự rất trực tiếp."
+										],
+										"idle": [
+											"...Tôi đang cưỡi trên người bạn, {playerName}. Tôi sẽ đợi ở đây.",
+											"Bạn đang ở sâu tận bên trong tôi, nhưng chúng ta không hề cử động. Tôi đang nhìn bạn.",
+											"...Tôi sẽ giữ yên như vậy. Hãy cho tôi biết khi nào bạn muốn tiếp tục."
+										],
+										"loop": [
+											"...Ừm. Tôi đang cử động hông chậm rãi.",
+											"Tôi có thể cảm nhận được sự ma sát từ da của bạn. Ngực tôi hơi đung đưa.",
+											"...Việc này... gây phân tâm hơn tôi tính toán. Nhịp thở của tôi đang trở nên ngắn lại."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Tôi đang cưỡi, nhưng nhịp điệu hơi không đều, {playerName}.",
+											"Việc này khá tốn sức. Đùi của tôi bắt đầu thấy mỏi rồi.",
+											"Hmm. Để tôi điều chỉnh lại tư thế."
+										],
+										"bonus_green": [
+											"...Ah. Chuyển động lên xuống đó... thật mãnh liệt, {playerName}.",
+											"Tôi đang bị cuốn theo nhịp độ này. Tôi không thể duy trì sự tập trung phân tích được nữa.",
+											"Mm... eo của tôi đang tự cử động. Tôi thấy phản ứng này... thật thỏa mãn."
+										],
+										"bonus_yellow": [
+											"...Tốc độ này có thể chấp nhận được, {playerName}.",
+											"Tôi đang nhấp lên xuống đều đặn. Cảm giác rất rõ ràng.",
+											"Hmm. Chúng ta đang tìm thấy một nhịp điệu nhất quán."
+										],
+										"idle": [
+											"...Tôi đang cưỡi trên đùi bạn, {playerName}. Tóc hai bên của tôi đã xõa ra.",
+											"Ánh mắt tôi hơi mất tập trung. Tôi đang nhìn chằm chằm vào mặt bạn.",
+											"...Tôi đang chờ. Sức nóng giữa chúng ta đang tăng dần."
+										],
+										"loop": [
+											"...Ưm... hông của tôi đang lên xuống.",
+											"Nhịp nhấp nhô này... làm ngực tôi rung lên. Tôi nhận ra điều đó.",
+											"...Cơ thể tôi ướt át mồ hôi. Tôi đang mất bình tĩnh rồi, {playerName}."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Bàn tay của {playerName} đặt trên ngực tôi hơi vụng về đấy.",
+											"Chậm lại. Lực nhấn không đều.",
+											"Hmm. Nên cố gắng ổn định hơn."
+										],
+										"bonus_green": [
+											"...Ah... cái chạm của bạn lên ngực tôi... nó làm tôi phân tâm đấy, {playerName}.",
+											"Cơ thể tôi run rẩy theo mỗi lần dập xuống. Tôi không thể ngừng rên rỉ.",
+											"Mm... tôi hoàn toàn đầu hàng trước điều này. Đừng buông ngực tôi ra."
+										],
+										"bonus_yellow": [
+											"...Cú chạm này có thể chấp nhận được, {playerName}.",
+											"Áp lực rất ổn định. Nó khớp với nhịp hông của tôi.",
+											"Hmm. Đó là một sự kết hợp phù hợp."
+										],
+										"idle": [
+											"...Tay của {playerName} đang đặt trên ngực trái của tôi. Tôi đang chờ đây.",
+											"Tôi có thể cảm thấy mạch đập qua những ngón tay của bạn. Ngực tôi đang nóng lên.",
+											"...Tôi đã ngồi xuống hoàn toàn rồi. Tôi sẽ để bạn quyết định nhịp độ."
+										],
+										"loop": [
+											"...Ưm... tay anh đang thắt chặt ngực tôi.",
+											"Tôi đang cưỡi trên người anh với nhịp độ nghiền nát. Sự ma sát thật mãnh liệt.",
+											"...Ah... tôi đang rên rỉ. Tôi không thể kiềm chế âm thanh này được nữa, {playerName}."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_body": [
+									"...Mm. Vậy đây là kết quả sau đó.",
+									"...Tinh dịch của bạn dính đầy trên bụng tôi. Nó rất ấm, {playerName}.",
+									"...Điều đó thật... khá choáng ngợp. Cơ thể tôi hoàn toàn kiệt sức rồi.",
+									"......Tôi hài lòng. Tôi sẽ ghi lại cảm giác này.",
+									"...Tôi mới là người cưỡi bạn. Tôi nên chịu trách nhiệm về điều đó.",
+									"...Trông bạn có vẻ rất mãn nguyện với bản thân mình, {playerName}."
+								],
+								"finished_vaginal": [
+									"...Ưm...",
+									"...{playerName}, anh đã ra sâu tận bên trong tôi. Tôi có thể cảm nhận được.",
+									"...Nó rất ấm. Tôi mừng là mình đã chọn cái này.",
+									"...Nó đang chảy ra. Tôi nhận thấy cảm giác ở nơi chúng ta kết nối.",
+									"...Tôi đang chạm vào nơi chúng ta gắn kết. Tôi không biết tại sao tay mình lại di chuyển đến đó.",
+									"...Tôi đã chọn cưỡi anh. Kết quả này... tôi cho là hợp lý."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								},
+								{
+									"id": "body",
+									"label": "Cơ thể"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Trong một khoảng trống ngập nắng, Frieren ngồi lên đùi bạn mà trên người chỉ đeo đôi hoa tai. Cô ấy nằm im bất động, nói rằng cô sẽ chờ và quan sát bạn."
+						},
+						"scene08": {
+							"display_name": "Ensnared",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Chỉ vậy thôi sao? Tôi gần như không nhận thấy chuyển động nào.",
+											"Với một thứ đã thọc sâu vào trong tôi, nó thật sự chẳng có gì ấn tượng.",
+											"...Nó chậm lại rồi. Tôi suýt nữa thì không nhận ra. Đó là một thiếu sót."
+										],
+										"bonus_green": [
+											"...Cái đó... ư... tôi sẽ không mô tả cảm giác này. Nó không quan trọng.",
+											"Cơ thể tôi đang phản ứng. Đó chỉ là một phản xạ sinh lý đơn thuần. Nó chẳng có ý nghĩa gì cả.",
+											"...Nó chạm đúng chỗ mà tôi không biết là có tồn tại. Tôi muốn quên nó đi ngay lập tức."
+										],
+										"bonus_yellow": [
+											"...Tôi phải rút lại lời nói trước đó. Điều này... ah... đang tạo ra một phản ứng rất bất thường.",
+											"Nó đang dập sâu tận bên trong âm đạo của tôi và tôi... ngh... không thể giả vờ là mình không cảm thấy nó được.",
+											"Hông của tôi đang tự cử động. Tôi chọn cảm thấy khó chịu về điều đó."
+										],
+										"idle": [
+											"...Đừng... ưm... đừng rút ra khỏi tôi...",
+											"Tôi không đồng ý chuyện này. Tôi muốn điều đó được ghi chú lại. Bởi ai, tôi không chắc, nhưng... ưm...",
+											"Ngừng cử động đi. Dừng lại... tôi có thể cảm thấy từng nhịp đập. Điều này thực sự không được chào đón."
+										],
+										"loop": [
+											"Ư... đừng dập nữa... tôi không muốn điều này... dừng lại đi...",
+											"Ra khỏi âm đạo của tôi ngay... tôi nói thật đấy... đừng dập sâu tận bên trong... ah...",
+											"Tôi sẽ không... hah... nó cứ tiếp tục và tôi không thể... dừng lại được..."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Cả hai đều gần như không cử động. Thế này gây khó chịu hơn là kích thích.",
+											"Nhịp điệu bị sai rồi. Ngay cả tôi cũng nhận ra được... ưm... trong khi tôi còn chẳng tập trung.",
+											"...Hai xúc tu mà chẳng cái nào phối hợp được với nhau. Thật là tệ."
+										],
+										"bonus_green": [
+											"Ưm... không. Đó không phải... ưm... tôi không hề phản ứng với chuyện này.",
+											"Có điều gì đó đang hoạt động theo cách mà tôi không cho phép. Đã ghi nhận. Tiếp tục thôi.",
+											"...tôi sẽ giả vờ như mình vừa không phát ra âm thanh đó."
+										],
+										"bonus_yellow": [
+											"Thứ bên trong tôi đang chạm vào cái gì đó... ưm... và tôi... chuyện này thật chẳng logic chút nào...",
+											"Hông của tôi lại tự cử động một lần nữa. Tôi quyết định là mình không thích điều đó. Ưm.",
+											"Ưm... tôi không hề thích chuyện này... chỉ là cơ thể tôi chưa nhận được thông báo đó mà thôi..."
+										],
+										"idle": [
+											"Ưm... lấy cái này ra khỏi miệng tôi đi... ư... tôi không thể niệm phép nếu bạn... ưm...",
+											"Cùng lúc cả hai... ưm... tôi không thể nói và cũng không thể... sự tập trung của tôi... ưm...",
+											"...Nếu bây giờ tôi có thể nói được một câu hoàn chỉnh, nó sẽ chứa vài từ ngữ rất mạnh bạo."
+										],
+										"loop": [
+											"Ưm... ư... dừng lại... cả hai cái... tôi không muốn... ngh...",
+											"Tôi đang cố tìm cách thoát khỏi chuyện này... mgh... nhưng tôi cứ quên mất...",
+											"Tôi cần chúng dừng lại... tôi cần... hah... ưm... tôi cần..."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ba cái mà chẳng có cái nào phối hợp được với nhau. Thật là... khó chịu.",
+											"...Sai nhịp. Sai chỗ. Tôi định phân tích xem cái nào tệ hơn nhưng tôi hết kiên nhẫn rồi.",
+											"Một ngàn năm qua tôi chưa từng bị tấn công một cách vụng về thế này."
+										],
+										"bonus_green": [
+											"Tôi sẽ không nói là điều này chấp nhận được. Không hề. Nhưng dù sao thì có thứ gì đó đang diễn ra.",
+											"Ba điểm cảm giác không mong muốn. Cơ thể tôi đang ghi nhận chúng với sự quan tâm quá mức.",
+											"...Tôi vừa phát ra một âm thanh mà tôi sẽ giả vờ như nó chưa từng xảy ra."
+										],
+										"bonus_yellow": [
+											"Âm đạo và mông tôi đều bị lấp đầy... hnn... Tôi có thể cảm thấy chúng ép vào nhau sâu tận bên trong... Thật ghét khi tôi lại cảm nhận được điều đó...",
+											"Cơ thể tôi đã quyết định một điều mà tôi chưa hề đồng ý. Đó là một vấn đề đang tiếp diễn.",
+											"Tôi không còn nhớ mình định phản đối điều gì nữa. Tôi biết mình từng có một lý do rất thuyết phục... ngh..."
+										],
+										"idle": [
+											"Ba... ba cái... tôi tuyệt đối từ chối... ư... cả ba cái cùng một lúc...",
+											"Mông của tôi... tôi chưa bao giờ... ra khỏi đó đi... ưm... còn hai cái kia nữa...",
+											"Tôi muốn chính thức phản đối tất cả chuyện này. Cùng một lúc."
+										],
+										"loop": [
+											"Ưm... hngh... dừng lại... cả ba chỗ... tôi không thể... tiếp tục gượng chống được nữa...",
+											"Cả trước và sau cùng một lúc... ngh... còn cổ họng tôi nữa... tôi không thể suy nghĩ thấu đáo với tất cả chuyện này...",
+											"Ahh... ưm... tôi vẫn đang phản đối. Để ghi nhận lại. Chỉ là tôi... không còn nói đủ lớn nữa thôi."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_anal": [
+									"Tinh dịch đang ra trong mông tôi... Tôi không muốn... ngh... tại sao lại cảm thấy... lẽ ra không nên như vậy...",
+									"Mông tôi tự thắt chặt lấy nó. Tôi đã cố ngăn lại. Nhưng không có tác dụng.",
+									"...Tôi không ngờ mình lại cảm thấy thế này với một điều mà tôi vốn dĩ không đồng ý.",
+									"Hahh... vẫn còn đang rung lên trong mông tôi... mỗi nhịp... tôi cứ liên tục thắt chặt quanh nó...",
+									"Quá nhiều tinh dịch lấp đầy nơi đó... đang chảy ra ngoài... và tôi... không hề rời đi...",
+									"...Tôi không thể ngừng thắt chặt. Tôi không chắc mình có muốn dừng lại hay không. Đó vẫn là một vấn đề. Nhưng giờ là một kiểu vấn đề khác."
+								],
+								"finished_vaginal": [
+									"Tinh dịch đang ra trong tôi... và... ngh... tôi không muốn thừa nhận nó đang gây ra điều gì cho tôi...",
+									"Hơi ấm đang lan tỏa trong âm đạo và tôi... tôi cảm thấy mình đang thắt chặt xung quanh nó. Một cách tự nguyện.",
+									"...Tôi đã ra. Về mặt kỹ thuật thì là trái với ý chí của tôi. Sự phân biệt này vào lúc này cảm thấy rất quan trọng.",
+									"Hahh... nó vẫn còn đang đập trong âm đạo của tôi... và tôi vẫn... đang giữ chặt lấy nó...",
+									"Có quá nhiều tinh dịch tràn ra khỏi tôi... và tôi... thực sự không còn cố gắng rời ra nữa...",
+									"...Điều đó thật là... ngh... tôi sẽ không nói là nó tuyệt. Tôi cũng sẽ không nói rằng nó không."
+								],
+								"finished_vaginal_anal": [
+									"Cả hai cùng ra bên trong tôi một lúc... âm đạo và mông... tôi không thể... ngh... chuyện này là...",
+									"Tôi cảm thấy bị lấp đầy hoàn toàn. Cả trước và sau. Và tôi... tôi đã ngừng kháng cự từ lúc nào không hay.",
+									"Một ngàn năm giữ sự bình tĩnh. Vậy mà lại bị những cái xúc tu phá vỡ. Tôi sẽ suy nghĩ về điều đó.",
+									"Hahh... cả hai nơi đều đang co thắt... tinh dịch trong âm đạo và mông... và tôi cứ thế... để mặc nó...",
+									"Nó đang tràn ra khắp mọi nơi... tôi thật nhếch nhác... và tôi không thực sự muốn điều này dừng lại...",
+									"...Đừng rút ra. Cả hai các anh. Tôi vẫn chưa xong. Tôi đã nói là như vậy."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Âm đạo"
+								},
+								{
+									"id": "anal",
+									"label": "Hậu môn"
+								},
+								{
+									"id": "vaginal_anal",
+									"label": "Cả hai"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Trong một hầm ngục đá, những chiếc xúc tu ghì chặt Frieren xuống, váy áo xộc xệch và cổ tay bị treo cao. Cô nhận xét rằng mình không hề đồng ý chuyện này, dù bạn thấy cô đang đỏ mặt."
+						}
+					}
+				}
+			}
+		},
+		"CH02": {
+			"display_name": "Tifa",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Kịch bản một",
+					"scenes": {
+						"scene01": {
+							"display_name": "Lần chạm đầu tiên",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Ừm... hơi lạc lõng một chút. Anh hầu như không chạm vào bề mặt. Hãy cố gắng trực tiếp hơn một chút.",
+											"Tại sao anh tạm dừng? Em hy vọng anh không bị phân tâm. Hãy cố gắng tập trung vào em.",
+											"Đó hầu như không phải là áp lực. Đừng lo lắng, anh sẽ không phá vỡ em. Em mạnh mẽ hơn vẻ ngoài của em."
+										],
+										"bonus_green": [
+											"Ừm. Ngay đó. Lòng bàn tay của anh thật ấm áp trên làn da của em... nó làm cho ngực em cảm thấy nhẹ nhàng đến lạ thường.",
+											"Anh thực sự đã tìm được một chỗ tốt. Em có thể cảm thấy một hơi ấm dễ chịu lan qua cánh tay và sâu vào ngực.",
+											"Mm...thật tuyệt vời. Em có thể quen với việc anh nuông chiều em như thế này."
+										],
+										"bonus_yellow": [
+											"Không tệ. Anh thực sự khá giỏi trong việc này, {playerName}. Em vui mừng vì đã quyết định tin tưởng anh.",
+											"Cứ tiếp tục như thế nhé. Nhịp điệu anh đang sử dụng mang lại cảm giác thực sự thoải mái.",
+											"Không tệ. Tiếp tục đi. Hơi ấm của bàn tay anh thực sự rất dễ chịu."
+										],
+										"idle": [
+											"Bắt đầu từ cánh tay của em? Đó... là một sự khởi đầu rất nhẹ nhàng, {playerName}. Em đoán thật tuyệt khi được thư giãn cùng nhau như thế này.",
+											"Anh biết em tập luyện hàng ngày phải không? Tay em đã quen với việc đấm nên việc anh chạm vào em như thế này có cảm giác hoàn toàn khác.",
+											"Hừ. Hãy tiếp tục. Em không phiền nếu anh chạm vào em. Trên thực tế, nó thực sự rất an ủi."
+										],
+										"loop": [
+											"Anh có thể cảm nhận được cơ bắp dưới da em phải không? Nhiều năm chiến đấu và phục vụ đồ uống tại Seventh Heaven sẽ làm được điều đó...",
+											"Nhưng khi bàn tay của anh đặt trên em... tất cả sự căng thẳng đó sẽ biến mất. Em đã không nhận ra mình mệt mỏi đến thế nào cho đến bây giờ.",
+											"Tuy nhiên, xin đừng dừng lại. Em không nói anh phải dừng lại. Em muốn tiếp tục cảm nhận được hơi ấm của anh."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Gần như... nhưng anh trượt hơi nhiều quá. Giữ bàn tay của anh ổn định ở một nơi.",
+											"Có lẽ thấp hơn một chút? Chỉ một chút... vâng, ngay đó. Điều đó tốt hơn rất nhiều.",
+											"Em hầu như không cảm thấy điều đó. Đừng do dự thế, {playerName}."
+										],
+										"bonus_green": [
+											"Mm... cái chạm đó... nó làm em hơi khó thở. Trong lòng cảm thấy thật ấm áp.",
+											"Vâng. Như thế. Những ngón tay của anh đang lần theo vòng eo của em thật nhẹ nhàng... Em đang tan chảy một chút.",
+											"Ah... tay anh ấm quá...Anh thực sự thích cảm giác khi em ôm anh."
+										],
+										"bonus_yellow": [
+											"Em chắc chắn cảm thấy điều đó... nó làm em rùng mình một chút dọc sống lưng.",
+											"Chỉ một chút nữa thôi...đừng ngại tiến lại gần hơn một chút.",
+											"Mm... ừ, như thế... giữ vững. Hãy cứ như thế này một lát nhé."
+										],
+										"idle": [
+											"Nó thấp hơn cánh tay một chút. Thực ra bụng em... nhạy cảm hơn cánh tay rất nhiều.",
+											"Eo của em là nơi em xoay để thực hiện những cú đá của mình... nên việc để tay anh ở đây khiến em hơi căng thẳng, nhưng theo chiều hướng tích cực.",
+											"Em không biết mình sẽ cảm thấy bối rối như thế này chỉ khi chạm vào eo mình... đó là một cảm giác rất mới mẻ."
+										],
+										"loop": [
+											"Mm... ngón tay của em thật ấm áp khi chạm vào da anh. Nó gần như nhột nhột, nhưng cảm giác thật tuyệt.",
+											"Em thực sự không mong đợi điều này sẽ cảm thấy mãnh liệt như thế. Tim em bắt đầu đập nhanh hơn một chút...",
+											"Nếu anh cứ ôm em thế này... em nghĩ em sẽ bắt đầu mất bình tĩnh mất."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Anh đang trêu chọc em phải không? Đừng chỉ lướt qua... hãy tập trung vào một điểm.",
+											"Điều đó không hoàn toàn như thế. Điều chỉnh ngón tay của anh một chút... vâng, ngay đó.",
+											"Em hầu như không cảm thấy điều đó qua lớp vải. Đừng ngại ngùng thế, {playerName}."
+										],
+										"bonus_green": [
+											"Ah... cái chạm của anh... nó làm đầu óc em hơi nhẹ nhõm. Thật ấm áp...",
+											"Anh thật giỏi trong việc tìm đúng chỗ... ngực em ngứa ran quá.",
+											"Ah... bàn tay của anh biết chính xác phải siết chặt như thế nào, {playerName}... nó làm em thèm quá."
+										],
+										"bonus_yellow": [
+											"Mm... áp lực nhẹ nhàng đó... cảm giác thật tuyệt. Hãy tiếp tục làm điều đó.",
+											"Gần hơn một chút... ừ, áp lòng bàn tay vào em... cảm giác thật dễ chịu.",
+											"Mm... ừ, như thế... ổn định. Anh đang làm rất tốt."
+										],
+										"idle": [
+											"Này... anh nói... rất thẳng thắn đấy, {playerName}. Ngực em... thực sự rất nhạy cảm.",
+											"Anh đã đâm thẳng vào ngực em... Em không biết nên bối rối hay chỉ chấp nhận sự táo bạo của anh.",
+											"Em có thể cảm nhận được trái tim mình đang đập ngay dưới lòng bàn tay của anh... Em hy vọng anh không nghe thấy nó quá rõ ràng."
+										],
+										"loop": [
+											"Được rồi, được rồi... anh đang cố tình làm điều này phải không? Trêu chọc em thế này.",
+											"Heh... nhưng em không phàn nàn đâu. Hơi ấm từ lòng bàn tay của anh...cảm giác thật yên tâm.",
+											"Hơi thở của em trở nên nặng nề hơn... được anh ôm em như thế này thật là kích thích."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Giờ đóng cửa đã qua từ lâu, nhưng Tifa vẫn rót đầy ly cho bạn tại quầy bar vắng khách rồi khẽ tiến về phía bạn. Nụ cười lịch sự của cô ấy đang dần tan biến."
+						},
+						"scene02": {
+							"display_name": "Vẽ Gần",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Nhẹ nhàng... em nói nhẹ nhàng. Chuyện đó có hơi đột ngột quá.",
+											"Nhẹ nhàng một chút có được không? Anh hầu như không chạm vào em.",
+											"Không hoàn toàn đạt được điều đó. Hãy cố gắng tập trung vào cú chạm của anh hơn một chút."
+										],
+										"bonus_green": [
+											"Mm... cú chạm trực tiếp đó... nó truyền một luồng hơi ấm thẳng vào tận tâm hồn em.",
+											"Như thế. Chính xác là như thế. Hãy tiếp tục làm điều đó.",
+											"Mm... ừ, chỉ thế thôi. Bàn tay của anh cảm thấy rất thoải mái."
+										],
+										"bonus_yellow": [
+											"Mm... cái đó đang hoạt động. Em có thể cảm thấy một cảm giác ngứa ran dễ chịu.",
+											"Anh đang nhận được nó. Chỉ cần giữ tốc độ đó ổn định.",
+											"Điều đó tốt hơn. Giữ nhịp điệu đi."
+										],
+										"idle": [
+											"À... trời lạnh hơn một chút khi áo anh xẻ thế này, nhưng... cái chạm của em khiến anh quên đi cái lạnh.",
+											"Anh nhìn chằm chằm hơi nhiều...điều đó làm em thấy hơi tự ti, {playerName}.",
+											"Cổ và xương đòn của em rất nhạy cảm... xin hãy nhẹ nhàng với chúng."
+										],
+										"loop": [
+											"Mm... ngón tay của anh đang lần theo cổ em thật nhẹ nhàng... nó khiến toàn thân em cảm thấy yếu ớt.",
+											"Em có thể cảm thấy hơi thở của mình ngày càng nông hơn... anh thực sự giỏi việc này.",
+											"Làm ơn đừng dừng lại... Em muốn tiếp tục cảm nhận hơi ấm này trên da mình."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Dễ dàng... không quá thô bạo. Xương sườn của em hơi nhạy cảm.",
+											"Anh hầu như không chạm vào em. Đừng ngại ngùng thế, {playerName}.",
+											"Nhẹ nhàng hơn thế một chút. Cố gắng điều chỉnh nhịp thở của em."
+										],
+										"bonus_green": [
+											"Ah... chính là chỗ đó... bên trong thật ấm áp.",
+											"Đó là chỗ đó. Sự đụng chạm của anh đang làm cho em cảm thấy rất yếu đuối.",
+											"Ừm... đó. Đừng bỏ cuộc. Em muốn cảm nhận nhiều hơn về anh."
+										],
+										"bonus_yellow": [
+											"Mm... gần rồi, nhưng cố ấn chặt hơn một chút nhé.",
+											"Không hoàn toàn, nhưng gần gũi. Điều chỉnh độ bám của anh một chút.",
+											"Điều đó tốt hơn. Hơi ấm từ bàn tay của anh thật sự rất dễ chịu."
+										],
+										"idle": [
+											"Em... em nghĩ là em muốn {playerName} di chuyển xuống thấp hơn một chút, nếu anh thấy thoải mái.",
+											"Anh đang lần theo xương sườn của em rất cẩn thận... Em có thể cảm nhận được từng chuyển động của ngón tay anh.",
+											"Em bắt đầu thở nặng nề hơn một chút... việc anh đặt tay lên làn da trần của em thật mãnh liệt."
+										],
+										"loop": [
+											"Mm... bàn tay của anh thật tuyệt vời trên tay em. Em có thể cảm nhận được hơi ấm từ lòng bàn tay của anh.",
+											"Anh đã nghĩ đến việc ở gần em như thế này... có lẽ nhiều hơn mức anh nên thừa nhận.",
+											"Đừng buông ra, {playerName}. Em muốn được bao bọc trong hơi ấm của anh."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... đợi đã, có hơi đột ngột quá. Chậm lại một chút.",
+											"Tái định vị... vâng, như thế. Điều đó tốt hơn rất nhiều.",
+											"Anh đang mất nhịp điệu. Giữ tay của anh ổn định."
+										],
+										"bonus_green": [
+											"Mm... à... cái siết chặt đó... nó khiến em cảm thấy hoàn toàn bất lực.",
+											"Đừng dừng lại... làm ơnđừng dừng lại.Em muốn cảm nhận được anh chạm vào em.",
+											"À... ừ, đúng như thế. Thật ấm áp và kích thích."
+										],
+										"bonus_yellow": [
+											"Mm... áp lực đó thật hoàn hảo. Xin hãy giữ nó lên.",
+											"Gần như... chỉ một chút nữa thôi như thế.",
+											"Điều đó... không tệ. Hãy tiếp tục tốc độ đó."
+										],
+										"idle": [
+											"À... cả hai tay cùng một lúc? Anh thực sự đang cố gắng, phải không.",
+											"Bây giờ anh đang chạm vào ngực em một cách trực tiếp... tim em đập rất nhanh.",
+											"Ờ... được rồi. Em đã sẵn sàng. Chỉ cần... đảm bảo là anh không dừng lại."
+										],
+										"loop": [
+											"Mm... ngón tay cái của anh đang xoa bóp núm vú của em thật nhẹ nhàng... nó làm đầu óc em quay cuồng.",
+											"Đừng trêu chọc em, {playerName}. Bóp chúng... cứ thế thôi.",
+											"Em không thể suy nghĩ sáng suốt khi anh chạm vào em như thế này... cảm giác thật tuyệt."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Tại quầy bar, Tifa để chiếc áo xếch lên trên ren của bra rồi đổ lỗi cho không khí lạnh làm mình đỏ mặt. Ánh mắt cô cứ như đang khiêu khích bạn nhìn xuống thấp hơn."
+						},
+						"scene03": {
+							"display_name": "Sự định cỡ",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Cẩn thận... họ rất nhạy cảm. Đừng bóp quá mạnh đột ngột.",
+											"Anh hầu như không làm gì cả. Hãy cố gắng kiên quyết hơn một chút.",
+											"Anh đang mất nhịp điệu. Hãy tập trung vào em, {playerName}."
+										],
+										"bonus_green": [
+											"A! cái chạm trực tiếp đó... nó đang truyền một luồng hơi ấm thẳng vào tận cốt lõi của em.",
+											"Vâng... ngay đó. Cách anh véo chúng thật tuyệt vời.",
+											"Mm... đừng ngừng chạm vào em như thế. Nó cảm thấy quá tốt."
+										],
+										"bonus_yellow": [
+											"Mm... Em có thể cảm thấy hơi nóng dâng lên trong lồng ngực.",
+											"Trở nên ấm hơn... vâng, chính xác là như thế.",
+											"Điều đó đang hoạt động... vui lòng tiếp tục."
+										],
+										"idle": [
+											"Ah... bây giờ anh đang chạm vào em thật thân mật. Ngực của em... thực sự rất nhạy cảm.",
+											"Chúng nhạy cảm hơn em mong đợi... núm vú của em ngứa ran quá.",
+											"Anh đã tìm ra cách khiến em rùng mình nhanh đến thế... anh khá tài năng đấy{playerName}."
+										],
+										"loop": [
+											"Mm... Em không thể không gây ra tiếng động khi anh vuốt ve em như thế... thật xấu hổ.",
+											"Bàn tay anh thật ấm áp và chắc chắn... xin đừng ngừng chạm vào em.",
+											"Đừng dừng lại... Anh muốn tiếp tục cảm nhận được lòng bàn tay em đang siết chặt lấy anh."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Một chút về bên trái... vâng, ngay đó.",
+											"Đây... tập trung sự tiếp xúc của anh vào cốt lõi của em.",
+											"Anh không hoàn toàn đánh nó. Cố gắng ấn mạnh hơn một chút."
+										],
+										"bonus_green": [
+											"Mm... đúng rồi... sự ma sát đó... làm cả cơ thể em như tan chảy ra...",
+											"Em... {playerName}... anh ấm quá... xin đừng dừng lại nhé...",
+											"Ah... chỗ đó... chính là chỗ đó. Cảm giác thực sự tuyệt vời luôn."
+										],
+										"bonus_yellow": [
+											"Tiếp tục đi... ma sát đang tạo ra rất nhiều nhiệt.",
+											"Anh đang ở gần... Em có thể cảm thấy cơ thể mình đã sẵn sàng.",
+											"Mm... cứ tiếp tục như thế đi. Đừng chậm lại."
+										],
+										"idle": [
+											"Này... cái đó... ngay gần lõi của em. Anh đang chạm vào em qua quần lót của em...",
+											"Đợi em một giây... tim em đập nhanh quá... được rồi. Em đã sẵn sàng.",
+											"Được rồi... điều đó thực sự tốt. Có ngón tay của anh xoa bóp cốt lõi của em là rất kích thích."
+										],
+										"loop": [
+											"Mm... ngay đó... những ngón tay của em thật ấm áp trước sự ẩm ướt của anh.",
+											"Anh đang làm em phát điên đấy, {playerName}... Em không biết mình có thể cảm thấy như thế này.",
+											"Anh muốn cảm thấy em gần gũi hơn... xin đừng buông anh ra."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Đợi đã... không phải thế. Trước tiên hãy cố gắng di chuyển chậm hơn một chút.",
+											"Chậm hơn... vâng, để em làm quen với độ sâu trước đã.",
+											"Anh đang mất nhịp điệu. Đừng vội, {playerName}."
+										],
+										"bonus_green": [
+											"À!chính là nó... ngay đó... nó đang chạm vào điểm tuyệt vời của em!",
+											"Vâng... ngay đó... đừng ngừng di chuyển... cảm giác thật tuyệt!",
+											"À... ngay đó... em có thể cảm thấy mình đang siết chặt quanh những ngón tay của anh..."
+										],
+										"bonus_yellow": [
+											"Mm... sâu hơn một chút... vâng, như thế... thật tuyệt vời.",
+											"Đi nhanh hơn một chút... Em muốn cảm thấy ma sát nhiều hơn.",
+											"Vậy đó... cứ tiếp tục như thế... Em đang đến rất gần rồi."
+										],
+										"idle": [
+											"Ah... anh thực sự định... đút ngón tay vào trong à? Em đã... ướt quá rồi.",
+											"Hai ngón tay... khá là sâu, {playerName}. Nó đang lấp đầy em.",
+											"Em đã... cảm thấy rất nhiều cảm giác. Hãy nhẹ nhàng lúc đầu."
+										],
+										"loop": [
+											"Mm... à... mỗi lần em đưa ngón tay vào... đầu óc anh hoàn toàn trống rỗng.",
+											"Em không thể suy nghĩ sáng suốt khi anh làm điều đó... hơi ấm quá mãnh liệt.",
+											"...Đừng dừng lại.Em muốn anh tiếp tục di chuyển như thế."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Tifa tựa vào quầy bar dưới ánh đèn, cởi áo khoác, kéo cao vạt áo, chờ đợi bạn. Cô ấy xin một giây để thở, trái tim đang đập rộn ràng vì nôn nóng."
+						},
+						"scene04": {
+							"display_name": "Bàn tay khéo léo",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Chậm lại một chút. Chúng ta không cần phải vội vàng, {playerName}.",
+											"Thế đấy. Để em điều chỉnh độ bám của mình một chút... ừ, như thế đấy.",
+											"Anh hầu như không cử động... Em không thể cảm nhận được anh rõ ràng nếu anh cứ đứng yên như thế."
+										],
+										"bonus_green": [
+											"Mm... em cảm thấy thật ấm áp và chắc chắn trong tay anh. Nó rất kích thích.",
+											"Vâng. Cứ như thế đi. Hãy để em đưa tay lên xuống...",
+											"À... ra là vậy... đúng vậy, {playerName}. Anh cảm thấy rất nóng."
+										],
+										"bonus_yellow": [
+											"Em có thể cảm nhận được anh thích điều này đến mức nào... anh đang đập vào ngón tay em.",
+											"Giữ nhịp điệu ổn định. Chúng em đang đi vào một dòng chảy tốt.",
+											"Mm... ừ, không sao đâu. Nhanh hơn một chút? Hãy thử điều đó."
+										],
+										"idle": [
+											"Đôi bàn tay này đã tung ra rất nhiều cú đấm trong cuộc đời em... nhưng chúng cũng có thể làm được những việc khác.",
+											"Như thế này... ôm em thật nhẹ nhàng. Em hy vọng vết chai trên lòng bàn tay của em không quá thô đối với anh.",
+											"Em muốn làm cho anh cảm thấy dễ chịu, {playerName}. Chỉ cần cho em biết tay cầm có ổn không."
+										],
+										"loop": [
+											"Mm... anh có thích cảm giác tay của em không? Em có thể cảm thấy anh ngày càng cứng hơn trong lòng bàn tay em.",
+											"Hơi thở của anh đang trở nên nặng nề hơn... điều đó có nghĩa là em đang làm tốt, phải không?",
+											"Em thích nghe những tiếng động nhẹ nhàng mà anh tạo ra khi em vuốt ve anh như thế này."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Đợi chút... để em điều chỉnh ngón cái. Góc chụp hơi lệch.",
+											"Như thế này? Hãy cho em biết nếu anh muốn em tập trung hơn vào phần mẹo.",
+											"Quá chậm? Em có thể tăng tốc độ tay nếu anh muốn cường độ cao hơn."
+										],
+										"bonus_green": [
+											"Mm... cách anh phản ứng... nó khiến tim em đập nhanh hơn.",
+											"Anh đã có góc nhìn phù hợp. Mỗi cú đánh đều khiến anh bị rò rỉ rất nhiều.",
+											"À... ừ... anh cũng cảm thấy vậy phải không? Sự cọ xát đang trở nên nóng bỏng."
+										],
+										"bonus_yellow": [
+											"Mm... tiếp tục đi. Hơi ấm từ cơ thể em đang lan tỏa tới tay anh.",
+											"Anh đang nhận được nó. Tốc độ đang bắt đầu tăng lên.",
+											"Mm... đến nơi rồi. Hãy để mắt đến em, {playerName}."
+										],
+										"idle": [
+											"Mọi người thường chú ý đến bàn tay của em vì đôi găng tay của em... nhưng hiện tại, chúng chỉ dành cho anh.",
+											"Em nghĩ em nên sử dụng sự khéo léo của mình vào việc gì đó khiến anh hạnh phúc.",
+											"Heh... anh hơi run khi em chạm vào đầu ngón tay. Thật dễ thương."
+										],
+										"loop": [
+											"Mm... nhìn em này. {playerName}, hãy nhìn vào mặt em khi em làm điều này.",
+											"Em muốn thấy biểu hiện của anh khi anh ở gần bờ vực. Đừng nhìn đi chỗ khác.",
+											"Nước tình của em đang phủ lên ngón tay anh... nó thật ấm và trơn."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Đợi đã... để em điều chỉnh tay. Bây giờ chúng hơi trơn.",
+											"Được rồi, hãy thử lại. Giữ cơ thể anh thư giãn.",
+											"Anh đang mất nhịp điệu. Hãy bắt kịp chuyển động của em, {playerName}."
+										],
+										"bonus_green": [
+											"Mm... mm... em thấy nóng quá... em sắp phát ra rồi phải không?",
+											"Em có thể cảm nhận được anh đang tận hưởng điều này đến mức nào... cơ thể anh đang run rẩy.",
+											"À... thế đấy, {playerName}...chỉnhư thế thôi. Hãy để tất cả ra ngoài."
+										],
+										"bonus_yellow": [
+											"Mm... theo kịp tốc độ của em. Hãy cùng nhau sưởi ấm nhé.",
+											"Giữ ổn định... vâng, tốc độ lúc này là hoàn hảo.",
+											"Mm... đến nơi rồi... hãy tập trung vào tay em."
+										],
+										"idle": [
+											"Cả hai tay cùng một lúc phải không? Em nghĩ em có thể quản lý được điều đó.",
+											"Đừng đánh giá thấp em, {playerName}. Em có khả năng kiểm soát tuyệt vời đối với bàn tay của mình.",
+											"Cảm giác này thực sự thân mật... dùng cả hai tay để ôm lấy anh."
+										],
+										"loop": [
+											"Mm... mm... em đang đến rất gần... Em có thể cảm thấy em đang đập.",
+											"Hương vị của anh... giờ nó đã ở trên ngón tay em rồi. Nó làm đầu em quay cuồng một chút.",
+											"Em muốn nghe anh... đừng giữ giọng. Hãy cho em biết anh thích điều này đến mức nào."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_body": [
+									"...Ừm. Nước tình của em... thật ấm áp trên ngực anh. Nó cảm thấy dính nhưng thoải mái.",
+									"…Cuối cùng thì anh thực sự không thể kìm lòng được phải không? Hãy nhìn mớ hỗn độn mà chúng ta đã tạo ra.",
+									"...Mạch của em nhanh bất thường... nhưng nhìn thấy vẻ hài lòng của anh cũng đáng giá.",
+									"...Hừm. Để nó dính đầy trên áo thì hơi rắc rối, nhưng... em không bận tâm lắm.",
+									"...Em có thể cảm thấy nó đang chảy xuống da mình. Xin hãy ở bên em thêm một chút nữa thôi.",
+									"...Hê. Anh thực sự đã nỗ lực hết mình, {playerName}. Em đoán là tay em đã làm rất tốt."
+								],
+								"finished_mouth": [
+									"...Ừm. Em nuốt hết rồi...đừng nhìn em như thế, xấu hổ quá.",
+									"...Vị ​​giác của anh... khá mạnh, nhưng không tệ. Nó có cảm giác rất thân mật.",
+									"...Em đã chọn làm điều này, {playerName}. Em muốn cảm nhận từng phần của anh.",
+									"...Hê. Anh thực sự thích có miệng của em xung quanh anh, phải không?",
+									"…Em chưa định súc miệng ngay đâu. Em muốn thưởng thức hương vị của anh một lát.",
+									"...Cổ họng em vẫn còn ấm. Đó là một cảm giác rất lạ nhưng dễ chịu."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "body",
+									"label": "Thân hình"
+								},
+								{
+									"id": "mouth",
+									"label": "Miệng"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Quỳ xuống trước mặt bạn, Tifa kéo áo xuống và nắm chặt đôi bàn tay đeo găng với nụ cười đầy tự hào. Những nắm đấm đó thường dùng để chiến đấu, nên hãy nhẹ nhàng với lòng kiêu hãnh của cô ấy."
+						},
+						"scene05": {
+							"display_name": "Phía sau quầy bar",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Đợi đã... góc hơi lệch. Điều chỉnh hông của anh một chút.",
+											"Hãy thử lại. Giữ chuyển động của anh ổn định.",
+											"Nhịp điệu đó hơi lệch. Hãy chậm lại và điều chỉnh nhịp thở của em."
+										],
+										"bonus_green": [
+											"À... vâng, ngay đó... anh đang đánh chính xác vào đúng chỗ.",
+											"Vâng. Hãy cứ tiếp tục như thế. Nó cảm thấy rất tốt bên trong.",
+											"À... cứ như thế... đừng thay đổi gì cả, {playerName}."
+										],
+										"bonus_yellow": [
+											"Mm... vậy thôi. Đẩy sâu hơn một chút nếu anh có thể.",
+											"Giữ tốc độ đó. Độ sâu anh đang đạt được là hoàn hảo.",
+											"Em có thể cảm thấy anh đang kéo căng em... đó là một cảm giác rất mãnh liệt."
+										],
+										"idle": [
+											"Ah... chậm như thế này... nó khiến anh cảm nhận được từng inch của em bên trong anh.",
+											"Anh cảm thấy thật rộng lớn và ấm áp... nó khiến em hoàn toàn lấp đầy.",
+											"Chỉ cần... lúc đầu di chuyển chậm thôi, {playerName}. Hãy để cơ thể chúng ta điều chỉnh."
+										],
+										"loop": [
+											"Mm... à... anh có thể cảm thấy em đang trượt vào tường của anh... mãnh liệt quá.",
+											"Hơi ấm của anh đang lan tỏa khắp cơ thể em... Em đang tan chảy từ bên trong.",
+											"Di chuyển... làm ơn di chuyển... Em muốn cảm nhận nhiều hơn nhịp điệu của anh."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Đừng nhanh quá... hãy bắt kịp nhịp điệu của chúng ta trước đã.",
+											"Anh đang níu kéo phải không? Em có thể mất nhiều hơn thế này một chút.",
+											"Nhịp điệu bị trượt một chút. Tập trung vào cách cơ thể chúng ta kết nối."
+										],
+										"bonus_green": [
+											"Ah... mm... tốc độ đó... nó khiến suy nghĩ của em bắt đầu phân tán...",
+											"Tay anh thật tuyệt khi anh ôm em như thế... ừ...",
+											"À... vâng. Cứ như thế đi. Sự ấm áp bên trong thật không thể tin được."
+										],
+										"bonus_yellow": [
+											"Hãy ôm chặt hơn... vâng, ôm chặt anh vào em.",
+											"Vâng. Như thế. Tiếp tục đẩy vào ở góc độ đó.",
+											"Nhịp điệu đó đang hoạt động hoàn hảo. Hãy giữ vững, {playerName}."
+										],
+										"idle": [
+											"Tay anh đặt trên eo em thật chắc... nó khiến em cảm thấy an toàn, kể cả như thế này.",
+											"Em sẽ không đi đâu cả, {playerName}. Bây giờ em hoàn toàn là của anh.",
+											"Mm... hơi thở của anh ngay sát tai em... khiến mặt em nóng bừng."
+										],
+										"loop": [
+											"À... mm... lực ma sát đang bắt đầu tăng lên... trời đang nóng lên quá.",
+											"Này, {playerName}... em đang cọ vào chỗ nhạy cảm của anh đấy...",
+											"Đừng buông em ra. Hãy cứ ôm chặt lấy eo em."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"À... chờ đã... hơi thô quá... giữ thăng bằng nhé.",
+											"Nhanh quá... chậm lại một chút thôi... ừ, thế đấy.",
+											"Anh đang mất nhịp...đừng đẩy một cách mù quáng, {playerName}."
+										],
+										"bonus_green": [
+											"À!ngay đó! Anh đánh mạnh quá!",
+											"Vâng... vâng... cứ đâm vào em như thế đi!",
+											"Ah... vâng, cứ thế thôi, sao anh dám dừng lại..."
+										],
+										"bonus_yellow": [
+											"Mm... à... tốc độ thật là... không thể tin được... nó làm em phát điên.",
+											"Hãy giữ nhịp điệu... đừng chậm lại bây giờ!",
+											"Mm... được rồi... ở yên đó. Tốc độ đó là hoàn hảo."
+										],
+										"idle": [
+											"À... à... cái này... nhanh quá! Đầu óc em bắt đầu quay cuồng!",
+											"Em không thể... Em không thể nghĩ thông suốt được nữa... căng thẳng quá!",
+											"...{playerName}... Em có thể cảm nhận được nhịp đập nóng bỏng của anh trong em..."
+										],
+										"loop": [
+											"Ah... mm... mỗi cú đẩy đều đẩy em vượt quá giới hạn!",
+											"Đừng dừng lại... xin đừng dừng lại... Em ở rất gần...",
+											"Em không thể giữ được... cơ thể em đang... tan chảy hoàn toàn..."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_butt": [
+									"...Ừm. Nước tình của anh trên mông em... Em có thể cảm nhận được hơi ấm đang lan tỏa.",
+									"...Anh thực sự đã nỗ lực hết mình phải không? Hãy nhìn xem anh đã phát hành bao nhiêu.",
+									"...Chân em run quá... Em trách anh việc này đấy, {playerName}.",
+									"...Hehe. Có nước tình của anh trên da của em... Em sẽ coi đó như một lời khen.",
+									"...Em gần như không thể đứng thẳng được. Anh thực sự không hề nương tay chút nào.",
+									"...Xin hãy để em dựa vào anh. Em không còn sức để di chuyển lúc này."
+								],
+								"finished_vaginal": [
+									"...Mm... anh đã vào trong em, {playerName}. Cảm giác thật ấm áp vô cùng.",
+									"...Em có thể cảm nhận được nó... từng giọt nhỏ đều lấp đầy sâu bên trong em.",
+									"...Bụng dưới của em đầy ắp... cảm giác rất lạ nhưng rất đẹp.",
+									"...Em không hề hối hận về điều này, một chút cũng không. Em muốn được lấp đầy bởi anh.",
+									"...Xin hãy cứ như thế này... chỉ một lát thôi. Đừng rút ra nữa.",
+									"... Nhịp tim của em... nó quá lớn ngay sau lưng em. Em thích nó."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "butt",
+									"label": "Mông"
+								},
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Cúi người trên mặt quầy, Tifa ngoái nhìn bạn qua một bờ vai trần với lòng bàn tay áp sát vào gỗ. Cô ấy nói đêm nay cô hoàn toàn thuộc về bạn, và cô thực sự nghiêm túc."
+						},
+						"scene06": {
+							"display_name": "Mặt đối mặt",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Đợi đã... để em điều chỉnh chân cho. Góc chụp hơi lệch.",
+											"Được rồi... bây giờ. Cố gắng trượt trở lại từ từ.",
+											"Nhịp điệu đó đang trôi đi. Hãy giữ tốc độ ổn định, {playerName}."
+										],
+										"bonus_green": [
+											"...ở đó... ngay ở đó... đó chính xác là nơi mà em cảm thấy tuyệt vời nhất.",
+											"Đúng. Ngay đó. Chiều sâu của anh đang chạm vào điểm ngọt ngào của em.",
+											"...ừ,cứ như thế. Cảm giác thật ấm áp."
+										],
+										"bonus_yellow": [
+											"...chính là nó. Hãy di chuyển cùng em... hãy hòa nhịp thở của chúng ta.",
+											"Giữ tốc độ đó. Độ sâu anh đạt được thật thỏa mãn.",
+											"...hãy tiếp tục duy trì tốc độ đó. Nó cảm thấy thực sự tốt."
+										],
+										"idle": [
+											"nhìn em thế này... em thấy thật trần trụi nhưng cũng thật hạnh phúc.",
+											"Hãy nhìn vào mặt em... Em muốn anh thấy anh đang ảnh hưởng đến em đến mức nào, {playerName}.",
+											"Đôi mắt của anh thật ấm áp... nó khiến cảm giác bên trong càng sâu sắc hơn."
+										],
+										"loop": [
+											"...chậm và sâu...Em có thể cảm nhận được từng chuyển động.",
+											"Em có thể thấy biểu cảm của em phản chiếu trong mắt anh... Em trông rất bối rối.",
+											"Đừng nhìn đi chỗ khác. Em muốn chia sẻ toàn bộ khoảnh khắc này với anh."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Tay anh... nắm hơi chặt quá. Chỉ cần nhẹ nhàng hơn một chút thôi.",
+											"Nhẹ nhàng hơn trên hông của em... vâng, như thế. Điều đó tốt hơn rất nhiều.",
+											"Nhịp điệu bị trượt một chút. Tập trung vào chuyển động của em và lấy lại."
+										],
+										"bonus_green": [
+											"...cả hai tay bóp chặt ngực em trong khi anh đẩy... vâng...",
+											"Anh đang đánh đúng chỗ... anh không dám dừng lại sao...",
+											"...ừ... chỉ thế thôi. Sự ma sát thật đáng kinh ngạc."
+										],
+										"bonus_yellow": [
+											"Mm... đừng quên di chuyển. Giữ hông của anh đi.",
+											"Nhịp điệu đó thực sự tốt. Hãy tiếp tục nhé, {playerName}.",
+											"...ừ... chỉ thế thôi. Đừng chậm lại."
+										],
+										"idle": [
+											"ôm em thật chặt như thế này... Anh có thể cảm nhận được nhịp tim của em đối với nhịp tim của anh.",
+											"Bàn tay của anh đặt trên eo em và... di chuyển cùng lúc... nó thật mãnh liệt.",
+											"Anh sẽ hoàn toàn phá vỡ sự bình tĩnh của em nếu anh cứ nhìn em như thế."
+										],
+										"loop": [
+											"...tốc độ đang nhanh dần... em bắt đầu thấy nóng quá rồi.",
+											"Gần như là quá mức chịu đựng, nhưng... em vẫn muốn anh lấp đầy bên trong em hơn nữa.",
+											"{playerName}... làm ơn, cứ tiếp tục thúc vào như vậy đi..."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"A... nhanh quá... để em thở một lát đã...",
+											"Chậm lại một chút... để em bắt kịp tốc độ của anh.",
+											"Anh đã mất nhịp điệu. Em đã đến bờ vực thẳm, {playerName}."
+										],
+										"bonus_green": [
+											"...Đúng! Mạnh hơn nữa... làm ơn... em muốn tất cả các anh!",
+											"...{playerName}... đừng dừng lại... đâm vào em!",
+											"Ngay đó... đừng dừng lại, {playerName}, xin đừng dừng lại!"
+										],
+										"bonus_yellow": [
+											"...tốc độ nhanh này... nó làm em phát điên.",
+											"Tiếp tục đi... chúng ta sắp đến nơi rồi... đừng dừng lại!",
+											"...ừ, như thế... giữ ổn định và nhanh chóng."
+										],
+										"idle": [
+											"chuyện này căng thẳng quá...Em không thể giữ thẳng đầu được!",
+											"...Em không thể...{playerName}... anh đánh em sâu quá!",
+											"Hãy nhìn vào mặt em... nhìn những gì anh đang làm với em... thật không thể tin được..."
+										],
+										"loop": [
+											"...mỗi cú nảy đều đẩy em vượt quá giới hạn!",
+											"Đừng dừng lại... Em sắp... Em sắp đến rồi!",
+											"...{playerName}... làm ơn... tiếp tục đi!"
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_body": [
+									"...Ừm. Nước tình của anh... tràn khắp bụng em. Cảm giác thật ấm áp.",
+									"...Nó bắt đầu trượt xuống. Đó là một cảm giác rất dính.",
+									"...Trông anh thật hài lòng, {playerName}. Em rất vui vì có thể khiến anh cảm thấy như thế.",
+									"...Hê. Em cũng hoàn toàn kiệt sức. Cơ bắp của em cảm thấy như thạch.",
+									"...Hãy dọn dẹp sau nhé. Bây giờ hãy cứ nằm trong vòng tay của em nhé.",
+									"...Có hơi ấm của anh trên da em... nó khiến em cảm thấy rất gần gũi với anh."
+								],
+								"finished_vaginal": [
+									"...Ừm... lại ở bên trong em rồi. Em có thể cảm nhận được từng giọt hơi ấm của anh.",
+									"...Nước tình của anh đang đọng lại sâu bên trong... cảm giác thật nặng nề và nóng bỏng.",
+									"...Em đã rất muốn điều này, {playerName}. Anh biết em đã làm vậy.",
+									"...Đừng rút ra. Hãy ở trong anh... để anh cảm nhận em lâu hơn một chút.",
+									"...Khuôn mặt của anh lúc này... nó thật mãn nguyện và dễ tổn thương. Em muốn nhớ nó.",
+									"...Em thích cảm nhận nhịp đập của anh trong sâu thẳm tâm hồn mình... thật dễ chịu."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "body",
+									"label": "Thân hình"
+								},
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Tifa nằm dài trên mặt quầy bar và yêu cầu bạn hãy nhìn thẳng vào mặt cô ấy. Cảm giác bị quan sát khiến cô thấy mình thật hớ hênh nhưng cũng đầy phấn khích."
+						},
+						"scene07": {
+							"display_name": "Nhiệt độ bãi biển",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Anh đang ngủ quên em phải không, {playerName}? Tiếp tục di chuyển.",
+											"Em hầu như không thể cảm thấy anh đang di chuyển... đừng giữ lại sức mạnh của anh.",
+											"Cố lên một chút nữa...đừng ngại ngùng, {playerName}."
+										],
+										"bonus_green": [
+											"Chính là như thế... chính xác là như thế... anh cảm thấy trong em vô cùng dễ chịu.",
+											"Mm... bây giờ anh đang đẩy quá sâu... hãy tiếp tục như thế.",
+											"Hoàn hảo...{playerName}... điều này hoàn toàn... hoàn hảo."
+										],
+										"bonus_yellow": [
+											"À... thêm một chút nữa... Em muốn cảm nhận chiều sâu của anh rõ ràng hơn.",
+											"Anh đang trêu chọc em phải không? Em có thể biết bằng cách anh tạm dừng.",
+											"Gần như chính xác... chỉ cần sâu hơn một chút... à..."
+										],
+										"idle": [
+											"A... chậm rãi như thế này… dưới ánh mặt trời ấm áp… cảm giác thật yên bình.",
+											"Đừng vội, {playerName}. Hãy cùng tận hưởng âm thanh của sóng và sự ấm áp của chúng ta.",
+											"Anh có thể cảm nhận được từng chuyển động của em trong anh... cảm giác thật sâu sắc."
+										],
+										"loop": [
+											"Mm... {playerName}... cứ như thế... nhịp điệu của anh thật dễ chịu.",
+											"Ahh... sâu và chậm quá... Em có thể cảm nhận được mọi thứ đang chuyển động bên trong.",
+											"Với tốc độ này... anh cảm thấy như mình có thể quấn lấy em mãi mãi."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Anh đã mất nhịp điệu. Cố lên, {playerName}, tập trung nào.",
+											"Góc đó không hoàn toàn đúng... hãy cố gắng điều chỉnh hông của anh.",
+											"Em đã đến rất gần rồi... đừng trêu em như thế."
+										],
+										"bonus_green": [
+											"Đúng... nhịp điệu đó... đó chính xác là cách em muốn anh di chuyển.",
+											"Anh đang đánh chính xác vào đúng chỗ... anh không dám chạy chậm lại.",
+											"Mm... Em đang đến gần... cứ tiếp tục như thế đi."
+										],
+										"bonus_yellow": [
+											"Gần như... sâu hơn một chút... đẩy hết cỡ vào... à...",
+											"Tốt thôi, nhưng anh muốn nhiều hơn nữa... anh muốn tất cả hơi ấm của em.",
+											"Cố lên một chút...đừng lo, em chịu được. Em mạnh mẽ, nhớ chứ?"
+										],
+										"idle": [
+											"Ồ... nhanh hơn nữa... nhịp điệu đang bắt đầu trở nên mãnh liệt hơn.",
+											"Mm... {playerName}... anh đang tăng tốc độ... Em thích sự năng động của anh.",
+											"Ah... hơi ấm của em thật tuyệt vời như thế này... làm ơn đừng dừng lại."
+										],
+										"loop": [
+											"Hah... vâng... tiếp tục đi... ma sát đang thực sự nóng lên.",
+											"À... {playerName}... ngay đây... anh đang cọ sát vào điểm nhạy cảm của em.",
+											"Cơ thể anh đang trở nên ướt át vì em... Anh có thể nghe thấy những âm thanh ướt nhẹp mà chúng ta tạo ra."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"{playerName}, em biết anh còn có nhiều sức mạnh hơn thế này.",
+											"Đó không phải là tốc độ nhanh mà em mong muốn...đừng ngại cố gắng.",
+											"Đừng dịu dàng với em lúc này. Em không được làm bằng thủy nước tình."
+										],
+										"bonus_green": [
+											"CÓ... {playerName}... cứ như thế... em sẽ đến! Em đang đến đây!",
+											"Mạnh hơn... làm ơn... em muốn cảm nhận anh sâu nhất có thể!",
+											"Anh có thể cảm nhận được em đang đẩy mạnh vào trong bụng anh... quá nhiều... ahhh!"
+										],
+										"bonus_yellow": [
+											"Hơn nữa... {playerName}... Em cần anh đi nhanh hơn... đưa cho em mọi thứ!",
+											"Cố lên nào... cố lên... em biết anh có thể làm được... hãy cho em cảm nhận sức mạnh của anh!",
+											"Gần... gần... {playerName}... làm ơn, đừng dừng lại ngay!"
+										],
+										"idle": [
+											"Ôi trời... {playerName}... khó quá! Anh đang đâm vào cốt lõi của em!",
+											"Hah... vâng... đừng ngần ngại... hãy đưa cho em mọi thứ anh có!",
+											"Ah... {playerName}... toàn thân em đang run lên vì lực của anh!"
+										],
+										"loop": [
+											"Hah... hah... {playerName}... Em sắp... Em sắp nổ tung rồi!",
+											"Quá sâu... quá nhanh... Em không thể... à... Em không thể nghĩ gì cả!",
+											"Đừng dừng lại... làm ơn... đừng dừng lại... Em ở gần quá!"
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_body": [
+									"À... {playerName}... nó ở khắp người em rồi. Em có thể cảm nhận được sự ấm áp ở khắp mọi nơi.",
+									"Mm... nhìn em này... anh thực sự đã che ngực và bụng em bằng nước tình của anh.",
+									"Da em dính quá nhiều nước tình... Vì anh mà em hoàn toàn rối tung lên, heh.",
+									"Nó vẫn còn ấm trên da em... cảm giác dính dính nhưng thân mật.",
+									"...Anh đã gây ấn tượng khá tốt với em... và trên bộ đồ bơi của em. Nó được che phủ.",
+									"Mm... lần sau em muốn anh vào trong. Vui lòng."
+								],
+								"finished_face": [
+									"À... {playerName}... nó dính đầy trên mặt em. Nó có cảm giác rất ấm và dính.",
+									"Mm... anh có nó ở mọi nơi... trên má em... môi em...",
+									"Em có thể nếm thử một chút... đến cuối cùng anh thực sự đã không kìm chế được.",
+									"Nó đang chảy xuống cằm em... anh đã làm em rối tung lên.",
+									"...Đừng lau nó đi vội. Hãy để anh tận hưởng cảm giác được là của em.",
+									"Mm... Em đã nhìn thẳng vào mắt anh khi anh đến. Nó thật mãnh liệt."
+								],
+								"finished_vaginal": [
+									"Anh đang xuất nước tình vào bên trong em...{playerName}... Em có thể cảm nhận được nó đang đập rất sâu.",
+									"Đổ đầy em hoàn toàn... Em muốn từng giọt hơi ấm của anh.",
+									"Em có thể cảm thấy nước tình của anh đang lan rộng bên trong lõi của em... đừng rút ra nữa, hãy ở lại.",
+									"Mm... nó vẫn còn đập trong em... Em thực sự thích cảm giác này.",
+									"Thật ấm áp... nó bắt đầu chảy ra khỏi người em... cảm giác thật thỏa mãn.",
+									"...Ở trong em lâu hơn một chút. Em vẫn chưa sẵn sàng để từ bỏ hơi ấm của anh."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "body",
+									"label": "Thân hình"
+								},
+								{
+									"id": "face",
+									"label": "Khuôn mặt"
+								},
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Trên bãi biển đầy nắng, Tifa trong bộ bikini bèo nhún vùi mình vào cát và vẫy bạn lại gần. Nụ cười nhếch mép của cô ấy cho thấy ngày hôm nay sắp trở nên nóng bỏng hơn."
+						}
+					}
+				}
+			}
+		},
+		"CH03": {
+			"display_name": "Reze",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Kịch bản một",
+					"scenes": {
+						"scene01": {
+							"display_name": "Bên hồ bơi",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Quá do dự. Anh hầu như không chạm vào bề mặt.",
+											"Hãy chạm vào em như ý anh muốn. Đừng sợ hãi thế.",
+											"Đừng nói với em là bây giờ anh đang xấu hổ nhé, {playerName}."
+										],
+										"bonus_green": [
+											"...Ở đó. Chỗ đó khiến em cảm thấy có chút tia lửa.",
+											"Anh đã tìm thấy một điểm mà em không biết lại rất nhạy cảm.",
+											"Có lẽ anh nên để em chạm vào anh như thế này thường xuyên hơn."
+										],
+										"bonus_yellow": [
+											"Ừm. Anh đang bắt đầu hiểu rõ về nó.",
+											"...Không tệ. Nhịp điệu rất hay.",
+											"Hãy tiếp tục, anh đang đi đúng hướng."
+										],
+										"idle": [
+											"Bắt đầu từ ngực của em? Anh khá táo bạo phải không{playerName}?",
+											"Em không cắn... trừ khi anh muốn em làm vậy. Vì thế đừng cứng nhắc thế.",
+											"Heh, tay anh ấm quá. Nó cảm thấy dễ chịu trên da của em."
+										],
+										"loop": [
+											"Nước hồ mát lạnh, nhưng nơi anh chạm vào em lại bắt đầu cảm thấy nóng.",
+											"Anh đang thử xem em sẽ cho phép anh làm điều này trong bao lâu?",
+											"Đừng rời mắt, {playerName}. Em muốn nhìn thấy đôi mắt của anh."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đang suy nghĩ quá nhiều. Cứ làm những gì anh muốn.",
+											"Đừng do dự nữa, {playerName}... da em sẽ không cắn đâu.",
+											"Anh đang chờ đợi sự cho phép? Chỉ cần chạm vào em."
+										],
+										"bonus_green": [
+											"Ừm. Đó là một cái chạm rất nhẹ nhàng. Em thực sự thích nó.",
+											"Anh có một cái chạm nhẹ. Nó làm em hơi khó thở.",
+											"Vâng... ngay đó. Đừng ngừng theo dõi đôi môi của em."
+										],
+										"bonus_yellow": [
+											"...Tiếp tục đi. Anh đang ra một nơi nào đó.",
+											"Ừm... thế thôi. Giữ nhịp điệu đó.",
+											"Anh đang trở nên bạo dạn hơn phải không? Tốt."
+										],
+										"idle": [
+											"Theo dõi môi em? Đó là một lựa chọn rất táo bạo, {playerName}.",
+											"Môi em để làm rất nhiều thứ... cười, nói, trêu chọc...",
+											"Anh đang hy vọng có được một nụ hôn hay chỉ đang cố đánh lạc hướng em?"
+										],
+										"loop": [
+											"Em đã sử dụng đôi môi này cho rất nhiều việc. Nằm. Mỉm cười. Giết chết...",
+											"Nhưng hiện tại, em chỉ muốn xem anh muốn sử dụng chúng vào mục đích gì.",
+											"Mm, ngón tay của anh ấm áp. Nó làm môi em hơi ngứa một chút."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Sai góc độ. Hãy thử lại. Đúng lần này.",
+											"Anh đang cố trêu chọc em, hay anh chỉ không biết chạm vào đâu?",
+											"Đừng giữ lại. Em sẽ không phá vỡ."
+										],
+										"bonus_green": [
+											"À. Điều đó khiến một tia lửa nhỏ chạy thẳng xuống sống lưng em.",
+											"...Anh thực sự đã tìm đúng chỗ rồi. Ấn tượng.",
+											"Vâng, ngay đó. Nó làm cho da em cảm thấy rất nóng."
+										],
+										"bonus_yellow": [
+											"...Thêm một chút áp lực. Anh hầu như không chạm vào em.",
+											"Anh cần phải thẳng thắn hơn, {playerName}.",
+											"Tiếp tục đi. Đừng đánh mất nhịp điệu bây giờ."
+										],
+										"idle": [
+											"Cổ em rất nhạy cảm... chỉ cần một động tác sai là em có thể làm gãy ngón tay của anh. Hừ.",
+											"Anh đang chạm vào xương đòn của em... cảm giác hơi nhột nhưng theo một cách tốt.",
+											"Đây có phải là điều anh mong muốn? Để làm em bối rối?"
+										],
+										"loop": [
+											"Em có thể ngăn cản anh, anh biết đấy. Em đã dừng lại tồi tệ hơn nhiều.",
+											"Nhưng... em không ngăn cản anh. Tìm hiểu điều đó có nghĩa là gì.",
+											"Tay anh đang hơi run, {playerName}. Anh có lo lắng không?"
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Tại hồ bơi đêm, Reze đứng đó với chiếc áo sơ mi và quần short sũng nước, mỉm cười đầy ẩn ý khi nhìn thẳng vào mắt bạn. Cô hứa sẽ không cắn trừ khi bạn yêu cầu."
+						},
+						"scene02": {
+							"display_name": "cởi nút",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh căng thẳng lên. Thư giãn. Em sẽ không cắn đâu.",
+											"...Chưa. Giữ bàn tay của anh ổn định.",
+											"Anh đang suy nghĩ quá nhiều. Hãy để đôi tay của anh làm theo bản năng của anh."
+										],
+										"bonus_green": [
+											"Mm... em không hề nao núng khi anh tóm lấy em. Em sẽ nhớ điều đó.",
+											"Thế đấy... cái chạm của anh đang khiến nhịp tim em tăng nhanh.",
+											"Vâng... ngay đó. Hơi ấm bắt đầu lan tỏa."
+										],
+										"bonus_yellow": [
+											"...Ở yên đó. Em chưa xong với anh.",
+											"Mh... hãy để em tận hưởng điều này một chút.",
+											"Anh đang làm tốt. Giữ tốc độ đó."
+										],
+										"idle": [
+											"À... áo của em chưa cài cúc mà trông anh còn lo lắng hơn em.",
+											"Đưa tay cho anh... đừng rút ra.",
+											"Hãy xem liệu lần này anh có thể giữ vững đôi tay của mình không nhé."
+										],
+										"loop": [
+											"Ừm. Những ngón tay của anh có vị như sự mong đợi.",
+											"Cái chạm của em thật ấm áp nhưng lại khiến anh cảm thấy lạnh lẽo một cách kì lạ... giống như một chiếc cầu chì đang chờ được thắp sáng.",
+											"Em có thể tiếp tục như thế này, nhưng em muốn xem anh sẽ làm gì."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Lệch trung tâm. Đây. Đây.",
+											"Hãy chú ý, {playerName}... anh đang bỏ lỡ phần hay nhất.",
+											"Tập trung hơn một chút. Đừng chỉ đi loanh quanh."
+										],
+										"bonus_green": [
+											"À... điều đó khiến em như có một tia lửa điện... làm lại lần nữa.",
+											"...Ngay tại đó. Anh đã tìm được một chỗ rất tốt.",
+											"Mm... vâng, chỉ thế thôi. Nó cảm thấy cực kỳ tốt."
+										],
+										"bonus_yellow": [
+											"...Thêm áp lực. Anh đang giữ lại.",
+											"Đừng nhẹ nhàng thế, {playerName}... Em chịu được.",
+											"Giữ nhịp điệu. Anh đang tiến bộ hơn trong việc này."
+										],
+										"idle": [
+											"Trượt tay vào xương sườn của em? Đó là một điểm khá nhột.",
+											"Em có thể cảm nhận được hình dạng lòng bàn tay của anh trên mặt trần của em. Nó cảm thấy tốt đẹp.",
+											"Có phải anh đang cố ôm em thật chặt không, {playerName}?"
+										],
+										"loop": [
+											"Ừm. Anh có thể đẩy mạnh hơn. Em sẽ không phá vỡ.",
+											"Da của em ở đây rất nhạy cảm... mỗi chuyển động nhỏ đều có cảm giác bị phóng đại.",
+											"Đừng buông tay. Em muốn tiếp tục cảm nhận sự ấm áp này."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Quá chặt. Hoặc quá mềm. Chọn một và cam kết với nó.",
+											"Anh suy nghĩ quá rồi đấy, {playerName}... cứ chạm vào em đi.",
+											"Đừng xấu hổ bây giờ. Anh đã đi xa đến mức này rồi."
+										],
+										"bonus_green": [
+											"À... ừm. Đó là lượng lực hoàn hảo...{playerName}.",
+											"Vâng... ngay đó. Hãy véo chúng một cách nhẹ nhàng, như thế.",
+											"Anh đang khiến em phát ra những âm thanh đáng xấu hổ... anh nên tự hào đi."
+										],
+										"bonus_yellow": [
+											"...Vững chắc hơn. Đừng tự đoán mình lần thứ hai.",
+											"Mm, như thế... đừng dừng lại nữa.",
+											"Nhịp điệu thật hoàn hảo. Tiếp tục đi."
+										],
+										"idle": [
+											"Anh đã đi thẳng vào ngực em... anh thực sự không ngần ngại nữa phải không?",
+											"Chúng đã ấm lên dưới lòng bàn tay của anh rồi. Đó là một cảm giác tốt đẹp.",
+											"Em có thể cảm thấy trái tim mình đang đập mạnh... anh cũng có thể cảm nhận được phải không?"
+										],
+										"loop": [
+											"Ừm. Cách cầm nắm của anh nói lên rất nhiều điều về một người.",
+											"...Của anh nói rằng anh muốn nhiều hơn những gì anh đang lấy.",
+											"Siết chặt chúng như thế... đầu em hơi choáng váng."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Reze ghé sát lại bên hồ bơi, chiếc áo sơ mi mở hờ lộ ra chiếc áo ngực ren, nụ cười đầy tự tin. Cô ấy nắm lấy tay bạn và bảo bạn đừng rút lui."
+						},
+						"scene03": {
+							"display_name": "Để lộ ra",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Ở đó quá thô. Đây không phải là một cuộc chiến.",
+											"Nhẹ nhàng hơn một chút nhé{playerName}... da mình ở đây nhạy cảm lắm.",
+											"Chậm lại. Hãy để em tận hưởng cảm giác."
+										],
+										"bonus_green": [
+											"Mm... vậy thôi... anh thực sự giỏi việc này.",
+											"Vâng... ngay đó. Cứ tiếp tục như thế, cảm giác thật tuyệt vời.",
+											"Ah... anh đang làm em mất bình tĩnh đấy."
+										],
+										"bonus_yellow": [
+											"...Chậm hơn. Hãy chú ý đến cách em phản ứng.",
+											"Mm... hãy cảm nhận em thật rõ ràng. Đừng vội vàng.",
+											"Giữ nhịp điệu. Nó cảm thấy rất tốt đẹp."
+										],
+										"idle": [
+											"Núm vú của em đã cứng rồi... anh đã làm được điều đó, {playerName}.",
+											"Chúng rất nhạy cảm... xin đừng bóp quá đột ngột.",
+											"Trông anh rất tập trung. Anh có thích những gì anh thấy không?"
+										],
+										"loop": [
+											"Ừm. Bàn tay của anh ấm áp. Em không mong đợi để ý đến điều đó rất nhiều.",
+											"Mỗi lần anh véo chúng, đầu óc em lại trở nên mơ hồ hơn một chút.",
+											"Đừng dừng lại... Em muốn anh tiếp tục chơi với họ."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đang suy nghĩ quá nhiều về nó. Chỉ cần tóm lấy em.",
+											"Tại sao anh lại căng thẳng thế, {playerName}? Cứ để đi.",
+											"Đừng chỉ lơ lửng ở bên ngoài. Hãy chạm vào em đúng cách."
+										],
+										"bonus_green": [
+											"À... ừm... vâng.Chính xác là như thế.",
+											"À... ra là vậy... anh đang làm em mất bình tĩnh đấy.",
+											"Vâng... ngay đó. Cảm giác ma sát thật đáng kinh ngạc."
+										],
+										"bonus_yellow": [
+											"Ừm. Anh gần như ở đúng vị trí.",
+											"...Tiếp tục đi. Đừng dừng lại áp lực.",
+											"Nhanh hơn một chút... vâng, như thế."
+										],
+										"idle": [
+											"Chạm vào em qua quần lót của em? Bây giờ anh đang trêu chọc em.",
+											"Em đã ướt rồi... Em hy vọng anh có thể cảm nhận được em ấm áp như thế nào.",
+											"Đây là một trò chơi rất nguy hiểm mà anh đang chơi, {playerName}."
+										],
+										"loop": [
+											"Ừm. Em có thể cảm nhận được anh muốn điều này đến mức nào.",
+											"Ma sát đang bắt đầu tăng lên... cảm giác như cầu chì đang kêu tích tắc.",
+											"Em muốn xem anh sẽ làm gì tiếp theo. Đừng bắt em phải đợi."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đang trốn tránh nó. Đừng cẩn thận nữa và chạm vào em cho đàng hoàng đi.",
+											"Anh có sợ điều gì sẽ xảy ra nếu anh chạm vào chỗ đó của em không, {playerName}?",
+											"Phù hợp với tốc độ của em. Đừng chỉ đẩy một cách mù quáng."
+										],
+										"bonus_green": [
+											"Mm... à... ngay kia...chính xác là ở đó, {playerName}.",
+											"Vâng... anh đang đạt được điểm ngọt ngào. Cảm giác thật tuyệt...",
+											"À! Thế thôi! Hãy tiếp tục di chuyển ngón tay của anh như thế!"
+										],
+										"bonus_yellow": [
+											"...Cao hơn một chút. Anh đang ở gần.",
+											"Gần đến rồi... chỉ một chút nữa thôi.",
+											"Có... tăng tốc độ. Em đang đến gần."
+										],
+										"idle": [
+											"Ah... trượt ngón tay của anh vào trong? Em đã quá ướt vì anh rồi.",
+											"Cảm giác thật đầy đặn... những ngón tay của anh đang kéo căng em vào bên trong.",
+											"Lúc đầu hãy nhẹ nhàng... để anh quen với cảm giác ở bên em."
+										],
+										"loop": [
+											"Mm... anh có thể cảm nhận được em ấm áp thế nào khi ở đó. Đừng giả vờ như anh không nhận thấy.",
+											"Mỗi lần anh trượt ngón tay vào, cơ thể em lại siết chặt quanh chúng.",
+											"Tiếp tục di chuyển... Em muốn cảm thấy anh trượt sâu hơn."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Khoác lên mình bộ ren trắng mỏng manh ướt át, Reze đứng chờ bên mép hồ với hai tay vòng ra sau lưng. Nụ cười nửa miệng của cô như đang thách thức bạn nhìn đi nơi khác."
+						},
+						"scene04": {
+							"display_name": "Lấy hương vị",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh không phản hồi. Hoặc là anh bị tê liệt, hoặc là em đang mất liên lạc.",
+											"Phản ứng sai. Hãy để em thử một cái gì đó hơi khác một chút.",
+											"...Quá chậm. Anh đang suy nghĩ quá nhiều. Chỉ cần thư giãn."
+										],
+										"bonus_green": [
+											"...Ở đó. Đó là câu trả lời em mong muốn. Hãy tiếp tục làm điều đó.",
+											"Anh có vị ngon hơn em mong đợi. Em sẽ thừa nhận điều đó nhiều.",
+											"Em thích những âm thanh anh tạo ra. Đừng giữ họ lại."
+										],
+										"bonus_yellow": [
+											"...Anh đang mất tập trung. Hãy chú ý đến miệng của em.",
+											"Đừng nắm tóc em. Em quyết định tốc độ ở đây, {playerName}.",
+											"...Em có thể nói rằng anh đang ở gần. Nhưng vẫn chưa đến lúc."
+										],
+										"idle": [
+											"Hãy xem hôm nay anh có sở thích như thế nào nhé{playerName}.",
+											"Em sẽ dành thời gian cho việc này. Đừng cố ép em.",
+											"Anh đang run rẩy... anh có phấn khích đến thế không?"
+										],
+										"loop": [
+											"Chậm... lên hết... liếm em thế này...",
+											"Anh tạo ra âm thanh thật dễ thương khi lưỡi em lần theo đầu lưỡi.",
+											"Em có thể làm điều này cả ngày. Câu hỏi là, anh có thể sống sót được không? Hừ."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đã im lặng rồi. Đó không phải là mục tiêu ở đây.",
+											"Sai. Hãy chú ý đến những gì miệng em đang làm.",
+											"...Em đang nỗ lực. Điều tối thiểu anh có thể làm là trả lời."
+										],
+										"bonus_green": [
+											"...Nó đây rồi. Tiếng rên rỉ khó thở đó. Em yêu nó.",
+											"Anh nhỏ của anh đang đập vào cổ họng em. Nó cảm thấy rất tốt.",
+											"Vâng... chỉ như thế thôi. Tiếp tục phản ứng cho em."
+										],
+										"bonus_yellow": [
+											"...Nắm lấy tấm trải giường, không phải đầu em. Em đang kiểm soát.",
+											"Đừng giữ lại. Em muốn phản ứng thực sự, thô thiển của anh.",
+											"...Không hẳn. Để em điều chỉnh góc độ của mình."
+										],
+										"idle": [
+											"Đưa anh vào sâu hơn bây giờ... cảm giác thật nóng bỏng trên lưỡi em.",
+											"Em có thể cảm thấy anh đang co giật trong miệng em. Đó là một phản ứng tốt đẹp.",
+											"Bây giờ anh hoàn toàn phụ thuộc vào lòng thương xót của em. Anh cảm thấy thế nào?"
+										],
+										"loop": [
+											"Lên... và xuống... lướt miệng anh trên em như thế này...",
+											"Anh đang cố gắng không gây ồn ào phải không? Đừng giữ lại.",
+											"Em có khả năng kiểm soát lưỡi của mình rất tốt. Anh sắp tìm ra nó tốt như thế nào."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh nắm lấy đầu em rồi dừng lại. Đưa ra quyết định.",
+											"Hoặc đẩy hoặc không. Các biện pháp nửa vời không có tác dụng với em.",
+											"...Em để anh nắm quyền kiểm soát và anh do dự. Thất vọng."
+										],
+										"bonus_green": [
+											"...Anh đang lợi dụng em, và em thực sự đang cho phép anh... đó là một cảm giác mới mẻ.",
+											"Ngh... đẩy mạnh hơn nữa... Anh muốn cảm nhận em đến tận cùng... mmph...",
+											"...Cổ họng của em đầy nghẹt anh và... Em không muốn anh dừng lại. Tiếp tục đi."
+										],
+										"bonus_yellow": [
+											"...Đừng đánh mất nhịp điệu. Anh đã có nó chỉ một giây trước.",
+											"Khó hơn... nếu anh định làm điều này... hãy cam kết với nó... mmph...",
+											"...Anh do dự. Đừng. Em sẽ nói với anh nếu em muốn anh dừng lại."
+										],
+										"idle": [
+											"Anh đang nắm lấy đầu em... anh đang trở nên dũng cảm hơn, {playerName}.",
+											"Ngh... sâu thế này... Anh không ngờ em lấp đầy anh trọn vẹn đến vậy.",
+											"Mắt em đang chảy nước... nhưng em không dừng lại. Đẩy vào trong."
+										],
+										"loop": [
+											"Ngh... mmph... anh đang đẩy em xuống, và em để anh...",
+											"...Sâu hơn... Anh có thể cảm nhận được em đang đập vào sau cổ họng anh... nóng quá...",
+											"Hah... Em có thể dừng chuyện này nếu em muốn. Hãy nhớ điều đó. Em đang chọn không làm vậy."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_face": [
+									"... khắp mặt em. Anh đã đưa ra quan điểm của mình.",
+									"Ấm. Nó đang chảy xuống má em. ...Em không lau nó đi.",
+									"...Em đã từng bị đánh dấu bởi những điều tồi tệ hơn thế này. Cái này em không phiền đâu.",
+									"...Vẫn còn trên mặt em. Em có thể cảm nhận được nó trên môi mình. Sự lựa chọn thú vị.",
+									"Anh đang nhìn chằm chằm. Tốt. Đó là điều em muốn anh làm.",
+									"...Hãy nhớ điều này. Em không để nhiều người đến gần thế này."
+								],
+								"finished_mouth": [
+									"...Ừm. Vậy thì nước tình của anh có vị như thế này.",
+									"Nó lấp đầy miệng em... ấm quá... Em không ngờ nó lại nóng đến thế.",
+									"...Em vẫn chưa nuốt nó. Em muốn thưởng thức hương vị của anh một lát.",
+									"Nó đang nhỏ giọt một chút... nhưng em sẽ không để một giọt nào bị lãng phí.",
+									"Anh làm em ngạc nhiên đấy, {playerName}. Đó là nhiều hơn em mong đợi.",
+									"...Ừm. Em nghĩ em đã hiểu tại sao bây giờ mọi người lại nghiện thứ này."
+								],
+								"finished_body": [
+									"... khắp bụng em. Anh thực sự không thể giữ nó, phải không?",
+									"Mmm, ấm quá... nó đang chảy ròng ròng trên người em này. Anh có thích cái cảm giác nóng hổi này không, {playerName}?",
+									"...Em đã từng vướng vào những điều còn tệ hơn thế này. Cái này... thực sự rất hay.",
+									"Hãy nhìn mớ hỗn độn mà anh đã tạo ra kìa, {playerName}. Chắc hẳn anh đã thực sự thích điều này.",
+									"Anh đang nhìn chằm chằm. Tốt. Em thích nó khi anh nhìn vào những gì anh đã làm với em.",
+									"...Hãy nhớ cảm giác này. Em không để nhiều người đến gần mình như thế."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "mouth",
+									"label": "Miệng"
+								},
+								{
+									"id": "face",
+									"label": "Khuôn mặt"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Chỉ còn chiếc vòng cổ, Reze quỳ trên gạch hồ bơi trước mặt bạn và cười nửa miệng nhìn lên. Cô ấy muốn thong thả tận hưởng, nên đừng vội vàng."
+						},
+						"scene05": {
+							"display_name": "Trên đầu trang",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Đứng yên. Hãy để em kiểm soát góc độ.",
+											"Em đang kiểm soát ở đây. Đừng cố gắng đẩy lên.",
+											"Đừng di chuyển nữa, {playerName}... để em ấn định tốc độ."
+										],
+										"bonus_green": [
+											"Mm... vâng, ngay đó... góc đó chạm vào vị trí của em.",
+											"...Ở đó. Điều đó thật khó tin. Đừng dừng việc đó lại.",
+											"Phải... cách chúng ta cọ xát vào nhau khiến em phát điên."
+										],
+										"bonus_yellow": [
+											"À. Thế thôi. Phù hợp với nhịp điệu của em.",
+											"...Giữ ổn định. Đừng vội vàng.",
+											"Ah... chính là nó... đối đầu với em như thế."
+										],
+										"idle": [
+											"Ah... anh cảm thấy bên trong em thật khác so với những gì em tưởng tượng.",
+											"Anh thật lớn... nó làm em căng ra một cách hoàn hảo.",
+											"Chỉ cần đứng yên. Em là người điều khiển ở đây."
+										],
+										"loop": [
+											"Mm... à... anh có thể cảm nhận được từng centimet của em bên trong anh.",
+											"Đừng di chuyển, {playerName}. Hãy để em thiết lập tốc độ.",
+											"Ôm chặt vào người như thế này... lồng ngực em nóng quá."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đã mềm lòng với em. Đừng làm thế.",
+											"Cố lên nhé{playerName}... Em muốn cảm nhận tất cả các anh.",
+											"Nếu bây giờ anh mất tập trung, em sẽ phải trừng phạt anh. Hừ."
+										],
+										"bonus_green": [
+											"A! Có...vâng... ngay đó!",
+											"...Như thế. Anh đang đánh nó rất sâu.",
+											"Đúng! Hãy nghiền mạnh hơn! Em muốn cảm thấy anh chạm vào tử cung của em!"
+										],
+										"bonus_yellow": [
+											"Mm... vâng, cứ như thế... đừng dừng lại.",
+											"...Nhấn lên để gặp em. Phù hợp với tốc độ của em.",
+											"Đúng... ma sát bên trong đang trở nên rất nóng."
+										],
+										"idle": [
+											"À... mm... Em đang điều chỉnh tốc độ... cố gắng theo kịp nhé, {playerName}.",
+											"Tay của anh đang đặt trên eo em... hãy nắm chặt hơn nếu anh muốn giữ chặt.",
+											"Cô bé của em đang siết chặt quanh anh rất chặt... Em không thể chịu được."
+										],
+										"loop": [
+											"Mm... à... cặc của anh cảm thấy thật tuyệt trong em.",
+											"Anh không dám dừng lại.Tiếp tục đẩy vào trong em.",
+											"Hơi nóng đang tăng lên... Em có thể cảm thấy mình đang ướt át."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"À... đừng chậm lại... không phải bây giờ!",
+											"Ah... tiếp tục di chuyển, {playerName}... Em ở gần quá...",
+											"Tốc độ... giữ tốc độ... đừng để mất tốc độ ngay bây giờ!"
+										],
+										"bonus_green": [
+											"À!...Có... ngay đó!",
+											"A!Anh đang lấp đầy em một cách hoàn hảo...",
+											"Ngay đó!Đừng dừng lại, hãy lao vào em mạnh hơn nữa!"
+										],
+										"bonus_yellow": [
+											"Mm... à... vâng... đập vào em, {playerName}!",
+											"...Mạnh hơn... khó hơn... cho em mọi thứ!",
+											"Vâng... giữ nguyên tốc độ này... cảm giác thật tuyệt vời!"
+										],
+										"idle": [
+											"Ah... à... đầu óc em... hoàn toàn trống rỗng!",
+											"...Em... em không thể nghĩ được... nó quá nhanh!",
+											"...{playerName}... anh đang làm em phát điên!"
+										],
+										"loop": [
+											"Ah... mm... mỗi cú đẩy đều khiến cơ thể em run rẩy!",
+											"Đừng dừng lại... anh không dám dừng lại... Em sắp đến rồi!",
+											"...Em sắp... Em sắp nổ tung!"
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_body": [
+									"...À. Anh đến trên bụng em.",
+									"Ấm áp... Em có thể cảm thấy nó đang chảy xuống. Đó là một cảm giác rất nóng.",
+									"Hãy nhìn những gì anh đã làm, {playerName}. Bụng em bị che kín.",
+									"...Em đang xem nó lan rộng. Nó khá mê hoặc.",
+									"...Hấp dẫn. Em không nghĩ em lại thích nhìn thấy nước tình của anh trên người em đến vậy.",
+									"Trông anh khó thở quá... Em đạp anh mạnh quá à? Hừ."
+								],
+								"finished_vaginal": [
+									"Mm... em đã vào trong anh. Em có thể cảm thấy anh lấp đầy em.",
+									"Thật ấm áp... thấm sâu vào trong bụng em.",
+									"...Cảm giác này... hoàn toàn mới mẻ với em.",
+									"Bây giờ nó đang chảy ra khỏi người em... Em có thể cảm thấy nó đang trượt xuống đùi mình.",
+									"...Hừm. Em không mong đợi mình sẽ cảm thấy xúc động như thế này.",
+									"Đừng di chuyển. Hãy duy trì kết nối như thế này lâu hơn một chút nhé."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								},
+								{
+									"id": "body",
+									"label": "Thân hình"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Tại mép hồ bơi, Reze ngồi cưỡi lên người bạn, trên người không một mảnh vải ngoại trừ chiếc vòng cổ, dẫn dắt với ánh mắt mơ màng. Cô nói nhịp độ là do cô quyết định, nên hãy theo kịp nhé."
+						},
+						"scene06": {
+							"display_name": "Buông bỏ",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Đó không phải là tốc độ. Nó gần như không chuyển động, {playerName}.",
+											"Hoặc cam kết hoặc không. Em không thực hiện các biện pháp nửa vời.",
+											"Nếu anh định chạm vào em, {playerName}, hãy làm đúng cách."
+										],
+										"bonus_green": [
+											"...Chậm thật thú vị. Em đang tìm hiểu những điều về bản thân mình.",
+											"Cô bé của em ướt vì anh. Em đã nhận ra điều đó trước anh.",
+											"Mm... mỗi cú đẩy chậm đều khiến em phát điên."
+										],
+										"bonus_yellow": [
+											"...Anh đang rất thận trọng. Em có thể làm việc với điều đó.",
+											"Đi sâu hơn một chút. Anh vẫn chưa chạm tới đáy đâu.",
+											"Đừng dừng lại, {playerName}... đẩy vào luôn."
+										],
+										"idle": [
+											"Nhìn thẳng vào em khi anh làm điều này... hơi xấu hổ, {playerName}.",
+											"Em có thể cảm nhận được từng centimet của anh đang di chuyển chậm rãi trong em. Nó rất mãnh liệt.",
+											"Đôi mắt của anh rất tập trung... anh có thích nhìn thấy em như thế này không?"
+										],
+										"loop": [
+											"...Vào và ra. Vững chắc. Em đang theo dõi từng chuyển động.",
+											"Cơ thể em đang phản ứng nhiều hơn em dự định. Điều đó... nguy hiểm.",
+											"Đừng thay đổi tốc độ. Hãy để em tận hưởng cái nóng chậm rãi này."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đổi nhịp sai rồi. Em đã có một cái gì đó xây dựng ở đó.",
+											"Làm đúng. Giống như trước đây, nhưng nhanh hơn.",
+											"Đừng đánh mất nhịp điệu bây giờ, {playerName}."
+										],
+										"bonus_green": [
+											"...Em đang tạo ra những âm thanh mà em không định tạo ra. Đó là lỗi của anh.",
+											"Cơ thể em thích điều này... nhiều hơn những gì em từng mong đợi để thừa nhận.",
+											"Ah... anh đánh nó quá hoàn hảo... đừng dừng lại."
+										],
+										"bonus_yellow": [
+											"...Đóng. Anh gần như ở đúng vị trí.",
+											"Điều chỉnh góc độ của anh. Sâu hơn một chút. Hiện nay.",
+											"Ừm... ngay đó. Đẩy vào sâu hơn."
+										],
+										"idle": [
+											"Ah... hông của anh đang di chuyển nhanh hơn... bên trong bắt đầu cảm thấy nóng quá.",
+											"Em đang ôm chặt lấy anh thật chặt... Em hy vọng anh có thể cảm nhận được điều đó.",
+											"Ngh, anh đang khiến em phát ra những âm thanh vô liêm sỉ như thế."
+										],
+										"loop": [
+											"...Nhịp điệu đang được xây dựng. Em có thể cảm thấy mình đang siết chặt xung quanh anh.",
+											"Có điều gì đó đang xảy ra với em... Em không thể kiểm soát được cơ thể mình nữa.",
+											"Hnn... đừng dừng lại. Giữ tốc độ này đi."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh lại mất nhịp nữa rồi. Ngay khi nó đang được xây dựng.",
+											"Em gần như đã ở đó. Bây giờ thì không. Sửa nó đi.",
+											"...Em sẽ cho anh biết chính xác phải làm gì. Hãy chú ý."
+										],
+										"bonus_green": [
+											"...Haah... Em sắp ra rồi... Em chưa có ý định...",
+											"Anh nhỏ của anh đang làm điều gì đó với em mà em sẽ cần phải suy nghĩ sau.",
+											"...Làm ơn đừng dừng lại. Em đã nói những gì em đã nói. Hãy đưa em đến cuối cùng."
+										],
+										"bonus_yellow": [
+											"...Gần như... hnn... chỉ một chút nữa thôi...",
+											"Anh đang ở ngay rìa của những gì em cần.",
+											"Khó hơn. Em nói mạnh hơn. Đừng giữ lại."
+										],
+										"idle": [
+											"... mạnh lên... ngh... vâng... đừng chậm lại!",
+											"Em không thường ồn ào thế này đâu, anh biết đấy. Hãy coi đó như một lời khen.",
+											"Chết tiệt... anh đang đánh vào lõi em mạnh quá... Em không thở được!"
+										],
+										"loop": [
+											"...Em... hah... toàn bộ cơ thể em đang phản ứng với anh...",
+											"Ngay đó... đừng di chuyển khỏi chỗ đó... đập vào em!",
+											"...Em ở gần đây. Em sẽ không giả vờ như thế. Em muốn đi cùng anh."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_body": [
+									"...Anh đang ăn xong trên bụng em đấy. Cảm giác thật ấm áp.",
+									"Em có thể cảm thấy nước tình của anh chạm vào da em. Nó ấm áp và lan rộng.",
+									"...Em không bận tâm chút nào về mớ hỗn độn này. Nó có cảm giác... thân mật.",
+									"Hãy nhìn những gì anh đã làm với em. Anh thực sự không thể kiềm chế được.",
+									"Em đang nhìn anh và em... không biết diễn tả cảm giác này như thế nào.",
+									"...Nhưng nó không tệ. Trong thực tế, nó cảm thấy thực sự tốt đẹp."
+								],
+								"finished_vaginal": [
+									"... hahn... hahn... Em... anh đã lấp đầy em... bằng mọi cách...",
+									"...Bên trong... lấp đầy em... từng giọt... ngh... hahhh...",
+									"...Em... ha... thật là... không thể tin được, {playerName}.",
+									"...Haah... thật ấm áp... Anh có thể cảm nhận được hơi ấm của em đang tràn vào trong anh...",
+									"…Em hoàn toàn lạc lối ở đó trong một giây. Điều đó chưa bao giờ xảy ra.",
+									"...Bây giờ em đã quay lại. Hầu hết. Đừng rút ra nữa."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								},
+								{
+									"id": "body",
+									"label": "Thân hình"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Nằm ngửa trên gạch, Reze phơi bày cơ thể với đôi chân mở rộng, hai tay giơ lên như đầu hàng. Cô hy vọng bạn đã sẵn sàng cho những tiếng rên rỉ lớn của cô."
+						},
+						"scene07": {
+							"display_name": "Chơi mèo",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đang di chuyển không đúng. Em có thể cảm nhận được khi nó sai.",
+											"Lại. Thực sự hãy thử lần này.",
+											"Anh đang bị mất nhịp đấy, {playerName}... chú ý nhé."
+										],
+										"bonus_green": [
+											"…Hông em muốn cử động. Em đang để họ làm vậy.",
+											"Góc này chạm vào nơi nào đó mà em không mong đợi.",
+											"À... vâng, đúng rồi... cảm giác thật tuyệt vời."
+										],
+										"bonus_yellow": [
+											"...Tốt. Hầu như nơi em cần nó.",
+											"Đẩy vào em thêm một chút nữa. Từ phía sau, như thế.",
+											"Mm... vâng, chỉ thế thôi. Tiếp tục đi."
+										],
+										"idle": [
+											"Nhìn vào phía sau của em? Anh thực sự thích khung cảnh này phải không{playerName}?",
+											"Tai và đuôi mèo... chúng khiến em trông dễ thương hay chỉ nguy hiểm?",
+											"Em có thể cảm thấy anh cọ xát vào em từ phía sau. Anh cảm thấy thật ấm áp."
+										],
+										"loop": [
+											"...Em không thể nhìn thấy khuôn mặt của anh. Điều đó thật bất thường đối với em.",
+											"Thay vào đó em đang theo dõi cảm giác của cặc anh. Đó là một giao dịch thú vị.",
+											"...Đừng chậm lại. Tiếp tục trượt vào."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...Nhịp điệu bị phá vỡ. Em cảm thấy nó.",
+											"Đừng ngần ngại. Nếu anh dừng lại em sẽ chỉ thất vọng thôi. Bắt đầu lại.",
+											"Đừng dừng lại, {playerName}... giữ nhịp độ."
+										],
+										"bonus_green": [
+											"...Em đang chống lại anh. Anh có để ý không?",
+											"Cơ thể em đã quyết định điều đó trước khi em làm vậy. Em đồng ý với quyết định này.",
+											"Ah... anh cảm thấy trong em thật tuyệt vời... Em không thể có đủ."
+										],
+										"bonus_yellow": [
+											"...Đóng. Anh gần như đang ở đúng tốc độ.",
+											"Nhanh hơn một chút. Phù hợp với những gì em đang làm.",
+											"Mm... vâng, theo nhịp điệu của em... cứ thế thôi."
+										],
+										"idle": [
+											"...Nhanh hơn. Cơ thể em đang bắt kịp tốc độ.",
+											"Ng... Em có thể cảm thấy cô bé của mình đang ôm chặt anh hơn ở tốc độ này.",
+											"...Em sẽ không xin lỗi vì đã phát ra âm thanh đó."
+										],
+										"loop": [
+											"...Hah... nhịp điệu bây giờ là thế...",
+											"Em có thể cảm thấy mình đang ướt hơn. Thật xấu hổ và em chấp nhận nó.",
+											"...Hơn. Hãy cho em thêm nhịp điệu của anh."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"...Anh đi chậm lại. Trong mông em. Đúng lúc em đang đến đó.",
+											"Điều đó không được phép. Nhanh hơn. Hiện nay.",
+											"Đừng trêu em, {playerName}... hãy đập mạnh vào mông em hơn!"
+										],
+										"bonus_green": [
+											"...Haah... chết tiệt cái mông của em cứng thế này và em... em sắp xuất nước tình...",
+											"Em mất dấu chính mình với tốc độ này. Điều đó mới.",
+											"...Đừng dừng lại. Ý em là vậy. Lái nó vào luôn đi."
+										],
+										"bonus_yellow": [
+											"...Gần như... hnn... ngay sát mép...",
+											"Khó hơn. Vào mông em. Tất cả đều như thế.",
+											"...Em cần anh không nên chần chừ lúc này."
+										],
+										"idle": [
+											"... ngh... đó... cái đó... khác...",
+											"Mông của anh thật chặt quanh em... anh có thể cảm nhận được mọi chuyển động...",
+											"... nhanh hơn... vâng... đừng chần chừ..."
+										],
+										"loop": [
+											"... hah... hah... sâu quá... Em không biết mình lại thích điều này...",
+											"Cơ thể em đang siết chặt quanh anh và em không thể dừng nó lại...",
+											"... đừng... đừng chậm lại... làm ơn..."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_anal": [
+									"...Xuất vào trong mông em... cảm giác thật nóng và đầy.",
+									"Em có thể cảm thấy nó lấp đầy em. Nóng. Sâu. Đang chảy nước miếng rồi.",
+									"...Đó là cảm giác mà em không có hệ quy chiếu nào trước đó. Em đang nộp nó đi.",
+									"...Vẫn còn đập trong mông em... sức nóng rất kỳ lạ.",
+									"Mông em đang siết chặt quanh anh. Cố gắng giữ nước tình của anh lại. Em không muốn nó dừng lại.",
+									"...Em không. Em đã quyết định. Em thích cảm giác này."
+								],
+								"finished_body": [
+									"...Trên mông em. Anh đến khắp má em.",
+									"Em có thể cảm thấy nó đang lan rộng. Ấm áp khắp da em.",
+									"...Đuôi mèo chắc chắn đang cản đường. Hừ.",
+									"...Vẫn còn ấm. Nhỏ giọt xuống. Thật là một mớ hỗn độn.",
+									"…Em sẽ giả vờ như không quan tâm đến tình huống đuôi mèo nhiều như em.",
+									"...Thật ra em rất ít bận tâm đến nó. Trời nóng quá."
+								],
+								"finished_vaginal": [
+									"...Anh đang xuất nước tình vào bên trong em. Cảm giác thật ấm áp vô cùng.",
+									"Em có thể cảm thấy nó đang lan rộng. Ấm. Làm đầy cô bé của em.",
+									"...Nó đang rỉ ra rồi. Em cũng có thể cảm nhận được điều đó.",
+									"...Vẫn đang nhỏ giọt... đang chảy trong em.",
+									"Cô bé của em bây giờ không còn gì cả. Đang cố gắng giữ nước tình của anh trong.",
+									"...Em không chắc mình đã thành công, nhưng cảm giác thật tuyệt vời."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "cô bé"
+								},
+								{
+									"id": "anal",
+									"label": "hậu môn"
+								},
+								{
+									"id": "body",
+									"label": "Thân hình"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Trên chiếc giường mờ ảo, Reze ngồi cưỡi lên người bạn từ phía sau trong bộ bikini dây, tai mèo dựng đứng và cái đuôi đung đưa. Cô ấy muốn biết đánh giá của bạn rằng cô ấy dễ thương hay nguy hiểm."
+						}
+					}
+				}
+			}
+		},
+		"CH04": {
+			"display_name": "Ellen Joe",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Kịch bản một",
+					"scenes": {
+						"scene01": {
+							"display_name": "Lần chạm đầu tiên",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"...À. {playerName}. Nhịp điệu đó hơi lệch.",
+											"Nó gây mất tập trung hơn là thư giãn. Hãy thử chậm hơn... cảm nhận sự khác biệt.",
+											"Hãy cố gắng tập trung, {playerName}. Chậm hơn là tốt hơn."
+										],
+										"bonus_green": [
+											"Đó... chính xác là áp lực phù hợp. Em không biết em thích điều này.",
+											"Cánh tay của em cảm thấy ấm áp đến tận vai.",
+											"Hơi ấm này... nó đang lan tỏa. Đừng quen với điều này."
+										],
+										"bonus_yellow": [
+											"Nó thật tuyệt. Một chút ánh sáng, nhưng tốt đẹp.",
+											"Hãy thử nhấn thêm một chút nữa. Như thế này... vâng. Ở đó.",
+											"Anh đang giữ áp lực đều. Điều đó... không tệ chút nào."
+										],
+										"idle": [
+											"Cánh tay của anh...em thật dịu dàng. Đó là... hm. Được rồi.",
+											"Em thường không để người khác chạm vào mình một cách tùy tiện như thế này. Điều này cảm thấy khác biệt.",
+											"...Cảm ơn anh, {playerName}. Điều này thật tuyệt."
+										],
+										"loop": [
+											"Mỗi lần tay anh di chuyển, em có thể cảm nhận được nó đã ở đâu trước đó. Giống như một con đường ấm áp.",
+											"Da của em rất nhạy cảm. Có lẽ nhiều hơn hầu hết mọi người. Bản năng cá mập.",
+											"...Anh có thể tiếp tục."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"...À. Các vòng tròn ngày càng lớn hơn. Nó ít hơn... nó cũng không hoạt động tốt.",
+											"Nhỏ hơn. Chậm hơn. Giống như trước đây.",
+											"Chậm hơn. Em không cho phép anh làm rối tóc em."
+										],
+										"bonus_green": [
+											"Em hầu như không tỉnh táo. Đó là lỗi của anh, {playerName}.",
+											"...Em không bận tâm chút nào.",
+											"Thật yên bình... gần như quá yên bình. Đừng làm lớn chuyện."
+										],
+										"bonus_yellow": [
+											"Ừm. Điều đó thật tuyệt. Tuy nhiên, anh có thể đi chậm hơn một chút.",
+											"Giống như anh sẽ không đi đâu cả. Bởi vì anh không phải vậy.",
+											"Chỗ đó... ừ. Cứ ở yên đó với tốc độ đó."
+										],
+										"idle": [
+											"...Ừm. Thật là chậm. Hãy cứ tiếp tục như thế.",
+											"Mắt tôi cứ muốn nhắm lại thôi. Tôi không có... tôi vẫn còn thức. Chỉ là thoải mái quá thôi.",
+											"Anh thật ấm áp, {playerName}. Rất ấm áp."
+										],
+										"loop": [
+											"Em nghĩ em đang buồn ngủ. Điều đó... thực sự ổn.",
+											"Tay của anh rất chắc chắn. Nó giống như bị rung chuyển, một chút.",
+											"...Đừng dừng lại. Chưa."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"À... chờ đã. Đi ngược lại sẽ kéo một chút. Nó không đau đâu, chỉ là...",
+											"Cùng một hướng mỗi lần. Luôn luôn cùng một hướng. Như thế này.",
+											"Cùng nhịp điệu, {playerName}. Đừng bắt đầu trôi đi."
+										],
+										"bonus_green": [
+											"Nó cuộn lại. Cứ thế thôi... tôi không ngăn được. Nó quấn nhẹ lấy tay {playerName}.",
+											"Em xin lỗi. Đó không phải là điều em thực sự có thể kiểm soát khi cảm thấy như thế.",
+											"Ng...ấm quá. Đuôi của em... đang tự phản ứng lại."
+										],
+										"bonus_yellow": [
+											"Điều đó thật tuyệt. Phần giữa của đuôi ít nhạy cảm hơn phần gốc.",
+											"Nếu anh đi... xa hơn một chút. Hướng tới nơi nó kết nối. Đúng. Cái đó.",
+											"Khu vực đó... hơi nhạy cảm. Giữ áp suất nhẹ."
+										],
+										"idle": [
+											"Đó là... ồ. Đuôi của tôi. Bình thường tôi không để ai...",
+											"Nó rất nhạy cảm. Nhiều hơn anh có thể mong đợi. Xin hãy nhẹ nhàng.",
+											"...Anh thật dịu dàng. Được rồi. Được rồi, {playerName}."
+										],
+										"loop": [
+											"Đuôi em cứ muốn cuộn tròn. Em đang cố giữ nó yên. Nó không hợp tác.",
+											"Cảm giác dưới lòng bàn tay {playerName}... tôi thấy hết. Từng centimet một.",
+											"...Anh có thể tiếp tục. Em chỉ... đang điều chỉnh."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Bên khung cửa sổ thành phố về đêm, Ellen Joe khoanh tay trong bộ váy hầu gái và chớp mắt chậm rãi. Hiếm khi bạn vượt qua được sự phòng vệ của cô ấy, vậy mà giờ đây cô ấy vẫn ở lại."
+						},
+						"scene02": {
+							"display_name": "Gần hơn",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Quá nhanh. Cảm giác mờ đi khi anh vội vàng.",
+											"Toàn bộ vấn đề là kéo chậm lên trên. Lấy toàn bộ chiều dài.",
+											"Anh đang vội vã. Toàn bộ vấn đề là dành thời gian của anh."
+										],
+										"bonus_green": [
+											"Nó nhấc lên rồi. Tôi cứ để nó nhấc. Cảm giác đó... đúng độ dài, đúng tốc độ.",
+											"Làm lại lần nữa. Chính xác là như thế.",
+											"Ngh... đuôi em gần như giật giật. Giữ nhịp điệu chính xác đó."
+										],
+										"bonus_yellow": [
+											"Tốt đấy. Tuy nhiên, áp lực có thể vững chắc hơn một chút.",
+											"Tiếp xúc nhiều hơn đi. Áp cả lòng bàn tay xuống. Ừ... đúng thế.",
+											"Anh có thể nhấn mạnh hơn một chút. Em không được làm bằng thủy nước tình, anh biết đấy."
+										],
+										"idle": [
+											"Cú đẩy đó... một lần chạm hết chiều dài luôn. Khác hẳn lúc trước.",
+											"Em cảm nhận được điều đó suốt chặng đường. Như có dòng điện chạy qua.",
+											"...Em không mong đợi điều đó, {playerName}."
+										],
+										"loop": [
+											"Mỗi lần em lên, cái đuôi của anh lại muốn giơ lên ​​theo tay em. Em đang giữ nó ở mức thấp.",
+											"Hầu như không. Nhưng em đang giữ nó ở mức thấp.",
+											"Độ nhạy không bị mờ. Mọi đường chuyền đều giống nhau."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Điều đó đã phá vỡ nhịp điệu. Nó... kém thư giãn hơn khi nó không bằng phẳng.",
+											"Cùng một tốc độ tất cả các cách. Đừng thay đổi giữa chừng.",
+											"Đừng tăng tốc. Tốc độ chậm là ... có thể chấp nhận được."
+										],
+										"bonus_green": [
+											"Ừm. Cái đó đã hạ cánh chính xác. Em cảm thấy nó ở khắp mọi nơi.",
+											"...Em sẽ cho anh biết nếu em muốn anh dừng lại. Em không.",
+											"Ngh... cặc của anh ấm quá. Thật khó để suy nghĩ."
+										],
+										"bonus_yellow": [
+											"Được đấy. Đẩy sâu thêm chút nữa... đừng vội kết thúc.",
+											"Xuống hết rồi. Kết thúc chậm hơn.",
+											"Vâng, ngay đó. Đừng thay đổi bất cứ điều gì."
+										],
+										"idle": [
+											"...Ồ. Anh đang rất cân nhắc về việc này phải không.",
+											"Thế này... nhịp độ ổn đấy. Chậm cũng tốt.",
+											"Em có thể làm việc chậm, {playerName}."
+										],
+										"loop": [
+											"Em cứ nghĩ mình nên nói điều gì đó điềm tĩnh. Nhưng sau đó anh làm điều đó một lần nữa và em mất câu.",
+											"Lưng em đang thư giãn. Em đã không nhận ra cho đến bây giờ.",
+											"...Tiếp tục đi."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Ah... chặt quá, nhanh quá. Phải chậm thôi mới hiệu quả.",
+											"Quay lại việc anh đang làm trước đây. Nhấn, giữ, thả ra.",
+											"Anh đang đi trước chính mình. Trở lại nhịp điệu đều đặn."
+										],
+										"bonus_green": [
+											"Cái... cú bóp đó đúng lúc thật. Tôi thấy nghẹt thở luôn.",
+											"...Em không xấu hổ. Đó chỉ là những gì cảm thấy như thế.",
+											"Ngh! Lực đẩy đó... nó xuyên suốt."
+										],
+										"bonus_yellow": [
+											"Thế này ổn đấy. {playerName} cứ nhấn sâu thêm chút nữa... đừng kiềm chế.",
+											"Em sẽ không phá vỡ.",
+											"Đừng giữ lại. Em có thể lấy nó."
+										],
+										"idle": [
+											"Từ phía sau... Tôi không ngờ {playerName} lại tiếp cận kiểu đó.",
+											"Hơi ấm từ tay {playerName} qua lớp vải... rõ ràng thật đấy.",
+											"...Em ổn, {playerName}. Tiếp tục đi."
+										],
+										"loop": [
+											"Mỗi báo chí là khác nhau bằng cách nào đó. Em tiếp tục chờ đợi cái tiếp theo.",
+											"Em đang cố gắng không tạo ra âm thanh. Em gần như thành công.",
+											"...Chủ yếu là làm một số công việc ở đó."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Ellen Joe cúi người trên quầy, váy kéo cao, nhìn lại bạn với khuôn mặt đỏ bừng. Hông cô ấy cứ đung đưa như thể chậm rãi chính là điều cô ấy muốn."
+						},
+						"scene03": {
+							"display_name": "Sự định cỡ",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Điều đó đã phá vỡ vòng tròn. Anh đã đi chệch hướng.",
+											"Bắt đầu lại vòng tròn. Chậm rãi, liên tục. Đừng đánh mất con đường.",
+											"Giữ các vòng tròn ổn định. Anh đang trôi dạt."
+										],
+										"bonus_green": [
+											"Ừm. Vòng tròn đó đã đi đúng hướng. Em cảm thấy nó xuyên qua ngực mình.",
+											"...Đuôi của em lúc đó lắc lư hoàn toàn. Em đang chọn cách không xấu hổ.",
+											"Thật ấm áp... ngực em ngứa ran. Đừng nhìn vào mặt em nữa."
+										],
+										"bonus_yellow": [
+											"Tốc độ ổn đấy. Thêm tí áp lực nữa... không nhiều đâu. Kiểu như {playerName} thực sự muốn làm vậy ấy.",
+											"Đúng. Đó là sự khác biệt.",
+											"Áp lực hơn một chút. Vâng, như thế."
+										],
+										"idle": [
+											"Ồ... chậm thôi. Cứ như vậy. Được rồi.",
+											"Đuôi của em lại làm việc đó lần nữa. Em có thể thấy nó. Em không thể dừng nó lại.",
+											"...Đừng chỉ ra điều đó, {playerName}. Em biết."
+										],
+										"loop": [
+											"Mỗi vòng tròn đều hơi khác nhau và bằng cách nào đó em cảm nhận được từng vòng một một cách cụ thể.",
+											"Hơi thở của em nông hơn. Em nhận thấy điều đó khoảng một phút trước.",
+											"...Điều này ổn thôi. Tiếp tục đi."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Họ đã lạc nhịp rồi. Nó... khó hòa nhập hơn khi nó không đồng đều.",
+											"Chậm hơn. Xếp chúng lại. Cả hai cùng một lúc.",
+											"Chúng không đồng bộ. Phù hợp với tốc độ của cả hai bên."
+										],
+										"bonus_green": [
+											"Ồ. Điều đó đã được đồng bộ hóa hoàn hảo. Em cảm thấy đó là một cảm giác xuyên suốt cả hai.",
+											"...Em thực sự không thể nói được một câu đầy đủ vào lúc này.",
+											"Ngh... cả hai cùng một lúc thì... hơi quá."
+										],
+										"bonus_yellow": [
+											"Một người đi trước người kia một chút. Ghép chúng lại với nhau... khi chúng đồng bộ hóa, đó là một cảm giác hoàn toàn khác.",
+											"Ở đó. Bây giờ hãy giữ điều đó.",
+											"Đừng dừng nhịp điệu. Cảm giác... được rồi."
+										],
+										"idle": [
+											"Cả hai cùng lúc... {playerName} đang điều phối chúng. Thế này thì... ngoài dự tính của tôi rồi.",
+											"Em có thể cảm nhận được sự khác biệt. Rằng chuyển động là như nhau ở cả hai bên.",
+											"...Nhiều lắm, {playerName}. Theo cách tốt nhất."
+										],
+										"loop": [
+											"Em không thể quyết định nên tập trung vào cái nào nên em cảm thấy cả hai và nó choáng ngợp một cách rất có kiểm soát.",
+											"Em giữ ý định nói điều gì đó sáng suốt. Thay vào đó, đây là những gì xuất hiện.",
+											"Cả hai người họ. Vẫn đi. Em ổn."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Các vòng tròn trở nên không đồng đều. Cái này dẫn cái kia và nó phá vỡ tính đối xứng.",
+											"Cài lại. Cả hai cùng kích thước, cùng tốc độ. Ngay từ đầu.",
+											"Anh đang gấp rút đi vòng tròn. Chậm lại, {playerName}."
+										],
+										"bonus_green": [
+											"Ah... vòng tròn đó... ừm. Chính là chỗ đó. Đúng điểm rồi.",
+											"...Em tạo ra một âm thanh. Em sẽ giả vờ như chuyện đó chưa hề xảy ra.",
+											"Ngh! Ngực em... bây giờ nó hoàn toàn nhạy cảm."
+										],
+										"bonus_yellow": [
+											"Vòng lặp hơi rộng quá. {playerName}, quay lại trung tâm... nhỏ hơn, chính xác hơn.",
+											"Anh sẽ biết khi nào là đúng.",
+											"Giữ nguyên vị trí đó. Đừng đi đâu khác."
+										],
+										"idle": [
+											"Chỉ là... ngón cái của {playerName}. Chỉ vậy thôi. Rất là... tập trung.",
+											"Em có thể cảm nhận chính xác anh đang ở đâu mọi lúc. Không có sự mơ hồ về nó.",
+											"...Em không phàn nàn đâu, {playerName}."
+										],
+										"loop": [
+											"Mỗi vòng tròn đều có chủ ý và em biết đó là sự cố ý và bằng cách nào đó điều đó khiến mọi việc trở nên tồi tệ hơn. Tốt hơn. Khó hơn.",
+											"Em cứ phải buông tay ra. Em đã không nhận thấy em đã làm điều đó cho đến tận bây giờ.",
+											"...Giữ tốc độ như cũ. Đừng thay đổi bất cứ điều gì."
+										]
+									}
+								}
+							},
+							"text_lines": {},
+							"story": "Quỳ trước mặt bạn với chiếc áo trễ xuống, Ellen Joe khẽ gật đầu và nhắm mắt lại. Cái đuôi của cô ấy đã bắt đầu vung vẩy như thế, và cô biết rõ điều đó."
+						},
+						"scene04": {
+							"display_name": "Lấy hương vị",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Quá nhiều cùng một lúc. Em cần phải xây dựng mọi thứ.",
+											"Hãy để em thiết lập tốc độ. Trở lại chỉ là sự khởi đầu.",
+											"Đừng vội vàng với em. Em cần phải làm quen với kích thước."
+										],
+										"bonus_green": [
+											"Ồ. Phản ứng đó... rõ ràng quá. Tôi cảm nhận được rồi.",
+											"...Em nghĩ bây giờ em đã hiểu chuyện này là về cái gì.",
+											"Anh nhỏ của em... thật ấm áp áp vào ngực anh. Em không thể bỏ qua nó."
+										],
+										"bonus_yellow": [
+											"Không sao đâu. Em chỉ cần thêm một chút thời gian để ổn định nhịp độ.",
+											"Em không vội vã. Đừng vội vàng với em.",
+											"Em sẽ giữ tốc độ này. Chỉ cần... đứng yên."
+										],
+										"idle": [
+											"Chỉ... phần rìa thôi. Tôi muốn cảm nhận nó trước đã.",
+											"Em nhận thấy mọi thứ rất chính xác khi em dành thời gian. Đó không phải là một điều xấu.",
+											"...Em sẽ tiếp tục đi theo tốc độ của riêng mình, {playerName}."
+										],
+										"loop": [
+											"Mỗi lần lại cố ý hơn một chút. Em đang tìm hiểu đây là gì.",
+											"Tay em rất chắc chắn. Đó là điều em có thể kiểm soát.",
+											"...Anh thật kiên nhẫn. Em nhận thấy điều đó."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Nhịp điệu đã bị phá vỡ. Em mất đi khuôn mẫu và căng thẳng.",
+											"Vào lại chậm hơn. Hãy để em bắt kịp trước khi anh tiếp tục.",
+											"Tay anh ấn mạnh quá. Hãy để em thiết lập tốc độ."
+										],
+										"bonus_green": [
+											"Độ sâu đó... mm. Hiệu quả đấy.",
+											"Áp lực từ con cặc của {playerName} ở điểm đó... tôi cảm nhận được hết.",
+											"Ngh... cách anh ôm đầu em... hơi choáng ngợp."
+										],
+										"bonus_yellow": [
+											"Nhịp độ ổn đấy. Sâu hơn chút nữa thì tốt... thêm một chút thôi.",
+											"Giống như anh tin tưởng em sẽ theo kịp.",
+											"Em có thể lấy nó. Chỉ cần... hướng dẫn em từ từ."
+										],
+										"idle": [
+											"Bàn tay của anh đang hướng dẫn tốc độ. Em có thể làm theo điều đó.",
+											"Sẽ dễ dàng hơn khi em không phải tự mình quyết định nhịp điệu. Em chỉ cần giữ anh nhỏ của anh ở nơi anh muốn.",
+											"...Em hiểu rồi. Tiếp tục đi, {playerName}."
+										],
+										"loop": [
+											"Xuống, quay lại, xuống. Em đang theo kịp nó. Anh nhỏ của anh đang... lấp đầy thứ này theo cách mà em vẫn luôn chú ý đến.",
+											"Hơn cả ổn. Đuôi của em lại làm việc đó lần nữa.",
+											"...Em sẽ không bình luận về nó."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Nhanh quá... tôi bị nghẹn. Đợi một chút.",
+											"Độ sâu tương tự là tốt. Chỉ cần đẩy xuống chậm hơn. Hãy để em thở giữa.",
+											"Em cần một giây để lấy lại hơi thở. Chậm hơn ở lần tiếp theo."
+										],
+										"bonus_green": [
+											"Em đã giữ nó. Em đã ở lại với nó suốt chặng đường, anh nhỏ của anh đã vào trong.",
+											"Mắt em đang chảy nước. Điều đó không có nghĩa là dừng lại.",
+											"Ngh... vào sâu quá. Cổ họng em... ấm quá."
+										],
+										"bonus_yellow": [
+											"Tôi chịu thêm được. Đẩy sâu hơn đi... nếu không ổn tôi sẽ báo.",
+											"...Em có thể.",
+											"Em có thể lấy toàn bộ anh nhỏ của anh. Đừng lo lắng."
+										],
+										"idle": [
+											"Ng... đó là... sâu. Cặc của anh đã quay trở lại và em đã đến giới hạn của nó.",
+											"Em có thể cảm nhận chính xác vị trí của rìa. Em ở ngay đó.",
+											"...Em vẫn ở đây. Đừng dừng lại."
+										],
+										"loop": [
+											"Mỗi lần đẩy em nghĩ em không thể đưa cặc của anh vào sâu hơn được. Thế thì em làm.",
+											"Em có thể nghe thấy chính mình. Em không thể làm bất cứ điều gì về điều đó ngay bây giờ.",
+											"...{playerName}. Tiếp tục đi. Ý em là vậy."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_vaginal": [
+									"Ô... ấm thật. Tình của {playerName}, tràn hết ra một lúc.",
+									"Tôi đang nuốt. Tôi... đó là phản xạ thôi, không phải tôi muốn thế.",
+									"...Em có thể nếm được mùi vị của anh, {playerName}. Từng chút một. Em đang quyết định xem em cảm thấy thế nào về điều đó.",
+									"Toàn bộ cơ thể em vẫn đang hoạt động. Có sự rung chuyển còn sót lại mà em không thể dừng lại.",
+									"Em tiếp tục nuốt nước tình của anh. Cứ sau vài giây. Giống như một lời nhắc nhở.",
+									"...Em nghĩ em thích điều đó. Em vẫn đang xử lý."
+								],
+								"finished_face": [
+									"Tinh dịch của anh... dính trên mặt tôi. Tôi cảm nhận được chính xác từng giọt đã rơi xuống chỗ nào.",
+									"Đó là một cảm giác rất lạ. Ấm. Nhiều hơn em mong đợi.",
+									"...Em không buồn. Em chỉ... đang lưu ý điều đó, {playerName}.",
+									"Em có khả năng cảm thụ rất tốt. Em biết mọi nơi nước tình của anh đáp xuống.",
+									"Cảm giác không có chỗ để xả cái này... cứ thấy chưa hoàn tất. Theo một cách mà tôi không ghét.",
+									"...Em cần một chút. Và một cái gì đó để làm sạch."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "mouth",
+									"label": "Miệng"
+								},
+								{
+									"id": "face",
+									"label": "Khuôn mặt"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Ngực trần dưới chiếc băng đô hầu gái, Ellen Joe nhìn thẳng vào mắt bạn với vẻ điềm tĩnh uy quyền. Nhịp độ chậm chạp này là có ý đồ, và sự bình thản của cô ấy như đang thách thức bạn hãy hối thúc nó."
+						},
+						"scene05": {
+							"display_name": "Đi hết mình",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Nhịp điệu giảm xuống. Sẽ khó hơn để ở trong đó khi tốc độ bị phá vỡ.",
+											"Chậm hơn và ổn định hơn. Tìm lại nhịp điệu từ đầu.",
+											"Anh đang lạc nhịp. Giữ xay ổn định."
+										],
+										"bonus_green": [
+											"Ồ. Ngay đó... độ sâu đó... {playerName} ấn sâu như vậy... tôi cảm nhận được nó tận trong lồng ngực.",
+											"Đuôi của em hoàn toàn bất động. Đó là một phản ứng mới.",
+											"Ngh! Anh nhỏ của anh... nó đang chạm vào một điểm mà em không thể diễn tả được."
+										],
+										"bonus_yellow": [
+											"Được đấy. Rất tốt. Đẩy con cặc của {playerName} sâu thêm chút nữa... đừng khách sáo với tôi.",
+											"Em sẽ nói với anh nếu nó quá nhiều.",
+											"Sâu hơn một chút. Em muốn cảm nhận chiều dài đầy đủ."
+										],
+										"idle": [
+											"Ôi... chậm thôi. Con cặc của {playerName}... thế này là ổn.",
+											"Đuôi của em đang tự di chuyển. Hiện tại em không chỉ đạo nó chút nào.",
+											"...Đi chậm lại, {playerName}. Cứ như thế này."
+										],
+										"loop": [
+											"Mỗi lần anh nhỏ của anh lấp đầy trong em đều có cảm giác như lần đầu tiên. Em tiếp tục mong đợi để làm quen với nó và em thì không.",
+											"Em nghĩ bây giờ em đã hiểu tại sao mọi người lại quay lại vấn đề này. Tại sao em lại quay lại.",
+											"...Đừng thay đổi bất cứ điều gì. Điều này thật hoàn hảo."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Khoan... {playerName} mất nhịp rồi... đừng dừng hẳn... chỉ là... tăng tốc lại xem... dập mạnh hơn nữa đi...",
+											"Ngh... hông của em đang tự chuyển động... tiếp tục đi.",
+											"Đừng thay đổi tốc độ bây giờ... cứ ở trong nhà thôi."
+										],
+										"bonus_green": [
+											"Tôi... vâng... {playerName} đâm sâu như vậy... tôi không nói nên lời được... cứ tiếp tục... đúng là như thế...",
+											"À! Nó... quá sâu... nó làm em phát điên.",
+											"Ngh... anh nhỏ của anh đang... hoàn toàn lấp đầy em."
+										],
+										"bonus_yellow": [
+											"Mạnh hơn nữa... cứ đâm mạnh vào đi... tôi chịu được... đừng giảm tốc độ lúc này.",
+											"Vâng... chỉ như thế thôi. Nhanh lên... đừng chần chừ.",
+											"Em muốn nhiều hơn... chết tiệt... đúng rồi, {playerName}."
+										],
+										"idle": [
+											"Ah... hah... con cặc của {playerName}... tôi không thể...",
+											"Đuôi của tôi... tôi không kiểm soát được... bất cứ thứ gì lúc này...",
+											"Đừng... đừng dừng lại... {playerName}..."
+										],
+										"loop": [
+											"Tôi không nghe rõ tiếng mình nữa. Nghe cứ như bị hỏng hoàn toàn vậy. Mà kệ đi... tôi quyết định là kệ nó...",
+											"Mỗi lần {playerName} thúc vào, tôi cứ ngỡ hết rồi... mà sao vẫn còn tiếp...",
+											"...Em vẫn ở đây... giữ... chết tiệt... đi..."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Haizz... mất kết nối rồi, {playerName}. Thiết lập lại điểm neo đi. Ôm chặt hơn và đồng bộ lại nào.",
+											"Haa... cứ ôm lấy tôi rồi tiếp tục thúc đi, {playerName}. Đừng dừng cái nào cả.",
+											"Đừng trượt. Giữ chặt hông của em."
+										],
+										"bonus_green": [
+											"Đó... độ sâu đó, lực đó... {playerName} đâm hết cỡ vào trong làm đuôi tôi lệch sang một bên luôn...",
+											"Đúng. Nhiều hơn thế.",
+											"Ngh! Cách anh đâm sầm vào bên trong... nó quá nhiều."
+										],
+										"bonus_yellow": [
+											"Nhanh lên nào, {playerName}... đừng tối ưu hóa cho sự thoải mái của tôi nữa, cứ dốc hết sức ra đi.",
+											"Em không mong manh. Mẹ kiếp em đi.",
+											"Khốn kiếp... bây giờ anh dám chậm lại sao."
+										],
+										"idle": [
+											"Cái nắm tay này... {playerName} đang giữ chặt. Tốt. Tôi cần điều đó lúc này.",
+											"Đuôi tôi cứ vẫy liên tục... không dừng lại được... của {playerName}... sâu quá...",
+											"...{playerName}. Đừng buông tay."
+										],
+										"loop": [
+											"Cứ mỗi lần thúc tới là tôi lại bị đẩy về phía trước... không làm gì được... vật lý thôi...",
+											"Em tiếp tục tạo ra những âm thanh mà em không định tạo ra. Cặc của anh cứ đuổi chúng ra khỏi em.",
+											"...Khó hơn. Ý em là vậy. Đừng cẩn thận với em."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_vaginal": [
+									"Tôi cảm nhận được tinh dịch của anh đang phun hết vào trong tôi. Toàn bộ luôn. Tôi... đang ghi chép kỹ cảm giác này.",
+									"Cơ thể em cứ co giật. Những cái nhỏ. Em không thể ngăn họ lại.",
+									"...{playerName}. Chuyện đó vừa rồi... tôi vẫn chưa tìm được từ nào để diễn tả.",
+									"Những cơn co giật vẫn tiếp tục đến ngay cả bây giờ. Cơ thể em vẫn chưa bắt kịp được sự thật là nó đã kết thúc.",
+									"Em ấm áp xuyên suốt từ nước tình của anh. Sự ấm áp đó sẽ không đi đâu cả.",
+									"...Em có thể cần một phút. Hoặc một số."
+								],
+								"finished_body": [
+									"Hah... hh... em không thể... ngừng run rẩy...",
+									"Ngực tôi... nghe thấy tiếng tim đập. Tinh dịch của {playerName} vẫn còn ấm trên người tôi.",
+									"...{playerName}. Tôi nghĩ là tôi cần anh... cứ ở gần đây thôi.",
+									"Cứ sau vài giây, cơ thể em lại làm một việc mà em không yêu cầu. Đây là điều mới.",
+									"Em cứ hít vào và quên thở ra đúng cách. Đang làm việc trên nó.",
+									"...Tôi ổn. Hơn cả ổn nữa. Chỉ cần... một lát thôi."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								},
+								{
+									"id": "body",
+									"label": "Thân hình"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Cúi người trên bàn bếp với chiếc váy kéo cao, Ellen Joe nhìn ngược lại bạn trong khi cái đuôi quẫy mạnh. Lúc này cái đuôi chẳng nghe lời ai cả, kể cả cô ấy."
+						},
+						"scene06": {
+							"display_name": "Khóa nhiệt",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Nhịp điệu bị trượt. Sự phá vỡ ở giữa đã kéo em ra khỏi nó.",
+											"Bắt đầu lại. Chậm. Hãy để em ổn định trở lại.",
+											"Giữ nhịp điệu. Đừng để nó trôi đi."
+										],
+										"bonus_green": [
+											"Góc đó... mm. Của {playerName} vừa lệch đi và tôi cảm nhận được sự khác biệt ngay lập tức.",
+											"...Đúng. Ở ngay đó. Đừng di chuyển từ đó.",
+											"Ngh... cặc của anh... sâu quá. Em cảm thấy nó trong bụng."
+										],
+										"bonus_yellow": [
+											"Tốt. Lần tới hãy đẩy cặc vào sâu hơn chút... hết chiều dài luôn đi, {playerName}.",
+											"Em muốn cảm nhận tất cả.",
+											"Giữ góc độ đó. Nó... hoàn hảo."
+										],
+										"idle": [
+											"Em biết anh nhỏ của anh cảm thấy thế nào bây giờ. Em nhớ chính xác.",
+											"Biết trước chuyện gì sẽ xảy ra thì khác... tôi có thể chủ động đón nhận thay vì chỉ phản ứng lại.",
+											"...Từ từ, {playerName}. Giống như lần trước. Em muốn cảm nhận tất cả."
+										],
+										"loop": [
+											"Mỗi cú đánh của anh nhỏ của anh đều có chủ ý. Em cảm thấy được chọn. Đó là từ dành cho nó.",
+											"Em cứ thở ra lâu hơn hít vào. Cơ thể em đang tự làm điều đó.",
+											"...Đừng tăng tốc. Chưa. Em muốn phần này."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Anh đã đi nông cạn. Anh nhỏ của anh cần độ sâu chứ không phải tốc độ.",
+											"Đột quỵ đầy đủ. Đừng lãng phí chuyển động.",
+											"Anh đang đi quá nhanh. Sâu thì tốt hơn là nhanh."
+										],
+										"bonus_green": [
+											"Cái lực đó... {playerName} đâm sâu đến mức... tôi cảm nhận được tận xương sống. Hiệu quả đấy. Rất ổn.",
+											"...Làm lại lần nữa. Chính xác là như thế.",
+											"Ngh... Em không thể... mở mắt được. Nó cảm thấy quá tốt."
+										],
+										"bonus_yellow": [
+											"Nữa đi. Tôi biết {playerName} có thể đâm sâu hơn mà... đừng kìm lại.",
+											"Em đang yêu cầu anh nhiều hơn nữa.",
+											"Thêm nữa... cho em thêm anh nhỏ của anh đi."
+										],
+										"idle": [
+											"Ôi... mạnh hơn nữa. Ngay bây giờ... tôi... đúng rồi...",
+											"Em cảm nhận được từng lực đẩy xuyên suốt. Anh nhỏ của anh đi sâu đến mức không có nơi nào để nó đi ngoại trừ... mọi nơi.",
+											"...{playerName}. Đừng dừng lại. Đừng nhẹ nhàng về điều đó."
+										],
+										"loop": [
+											"Em tiếp tục gồng mình và anh nhỏ của anh vẫn làm em ngạc nhiên mỗi lần. Tốt đấy. Điều đó rất tốt.",
+											"Em có thể nghe thấy chính mình. Em đã ngừng quan tâm đến điều đó.",
+											"...Chiều sâu đầy đủ. Mọi lúc. Đừng kéo lại."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Tuột rồi. Cần điểm tựa... giữ chặt hơn và tìm lại nhịp điệu nào.",
+											"Va li. Thế thì chết tiệt. Đừng làm cái này mà không có cái kia.",
+											"Giữ chặt hông của em. Đừng để em bật đi."
+										],
+										"bonus_green": [
+											"Đó... độ sâu đó, lực đó... cặc của {playerName} vào hết rồi... tôi cảm nhận được mọi nơi...",
+											"Đúng. Nhiều hơn thế.",
+											"À! Cặc của anh... nó đang đập vào... lần nào cũng vậy!"
+										],
+										"bonus_yellow": [
+											"Nhanh hơn đi... tôi biết {playerName} đang nén lại. Đừng.",
+											"Em không mong manh. Đưa cho em mọi thứ.",
+											"Mẹ kiếp em... mạnh hơn nữa! Em không quan tâm nữa!"
+										],
+										"idle": [
+											"Ah... hah... con cặc của {playerName}... lực đẩy đó...",
+											"Em cảm nhận được từng cú va chạm xuyên suốt cơ thể mình. Đuôi của em đã hoàn toàn không còn đứng yên nữa.",
+											"...{playerName}. Đừng... đừng dừng lại. Nữa đi."
+										],
+										"loop": [
+											"Xuống và lên... Em bật về phía trước mỗi khi cặc của anh lao vào và em không thể làm gì được...",
+											"Em tiếp tục tạo ra những âm thanh mà em không hề dự định. Dù sao họ vẫn tiếp tục đến.",
+											"...Khó hơn. Ý em là vậy. Mẹ kiếp em mạnh hơn. Đừng cẩn thận."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_vaginal": [
+									"...Ấm. Nước tình của anh bên trong em. Vào hết luôn.",
+									"...Tôi đang run lên, không dừng lại được. Cơ thể tôi vẫn cứ... chuyển động. Tự nó.",
+									"...{playerName}. Em cảm thấy tất cả những điều đó. Mỗi giây của nó.",
+									"Nước tình của anh đang lan ra chậm rãi. Tôi đang chú ý tới nó. Thói quen cũ... lập danh mục các cảm giác.",
+									"Cái này em không ngại lập danh mục.",
+									"...Em nghĩ em muốn ở lại như thế này một lúc."
+								],
+								"finished_body": [
+									"Miệng tôi cứ thế... mở ra. Không phải tôi tự quyết định đâu.",
+									"Em có thể cảm nhận được nước tình của anh đang hạ cánh. Sự ấm áp của nó. Em cứ lắc lư nhẹ và em không biết điều đó bắt đầu từ khi nào.",
+									"...{playerName}. Em vẫn ở đây. Em chỉ đang... xử lý.",
+									"Có điều gì đó rất trực quan về nước tình của anh ở bên ngoài nó. Hữu hình. Thực tế theo một cách khác.",
+									"Cơ thể tôi vẫn chưa thôi run rẩy. Cứ vài giây... lại nhún nhẹ một cái.",
+									"...Em cần một lúc. Và em cần anh chưa di chuyển."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Bên trong"
+								},
+								{
+									"id": "body",
+									"label": "Thân hình"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Trong bộ đồ headdress, vòng cổ và tất dài, Ellen Joe nằm ngả ra sàn gạch dưới thân bạn. Cô biết điều gì sắp diễn ra và sẵn lòng đón nhận nó."
+						},
+						"scene07": {
+							"display_name": "Bởi duy nhất một mình",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Em bị mất góc ở đó. Chân của em trôi sang một bên khỏi vòi nước của anh.",
+											"Trở lại trung tâm. Đột quỵ chậm. Ngay từ đầu.",
+											"Anh đang di chuyển quá nhiều. Giữ vòi của anh yên."
+										],
+										"bonus_green": [
+											"Ồ... cái cử động dọc theo dương vật của {playerName} tạo ra một phản hồi rất rõ ràng. Tôi đã cảm nhận được nó dưới ngón chân mình.",
+											"...Tốt. Em đang nhớ chính xác đó là gì.",
+											"Em có thể cảm nhận được phản ứng của anh thông qua chiếc vớ của em. Nó thật dễ thương."
+										],
+										"bonus_yellow": [
+											"Thêm một chút áp lực khi vuốt xuống dọc theo anh nhỏ của anh. Em đã quá cẩn thận.",
+											"Cứ như vậy... đúng rồi. Thế này tốt hơn.",
+											"Chỉ cần thêm một chút áp lực. Như thế này."
+										],
+										"idle": [
+											"Chỉ ngón chân của em đầu tiên. Cảm nhận được hình dạng gà của anh.",
+											"Thực ra chân em cũng nhạy cảm lắm. Em nhận thấy mọi thứ.",
+											"...Em có thể cảm thấy anh đang phản ứng, {playerName}. Đó là thông tin hữu ích."
+										],
+										"loop": [
+											"Lên rồi xuống dọc theo vòi nước của anh. Em đang giữ áp lực ngay cả trên cả hai đường chuyền.",
+											"Em nhận thấy khi kết cấu thay đổi một chút. Đôi chân của em nhận thấy mọi thứ.",
+											"...Hãy cho em biết liệu em có nên điều chỉnh góc độ hay không."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Một chân đã đi trước chân kia. Chuyển động so le trên cặc của anh cũng không có tác dụng.",
+											"Cài lại. Cả hai đều xuất phát từ cùng một điểm. Cùng nhau.",
+											"Giữ chúng được đồng bộ hóa. Đừng loạng choạng đột quỵ."
+										],
+										"bonus_green": [
+											"Cả hai cùng lúc... áp lực lên cặc của {playerName} vừa vặn thật đấy. Tôi cảm thấy cả cơ thể anh phản ứng.",
+											"...Em đang chú ý đến góc độ đó. Sử dụng nó một lần nữa.",
+											"Cặc của anh... nóng quá. Em có thể cảm nhận được sức nóng xuyên qua lớp vải."
+										],
+										"bonus_yellow": [
+											"Chúng hơi lệch nhau trên con cặc {playerName}. Căn chỉnh lại đi... cả hai cùng chuyển động.",
+											"Ở đó. Bây giờ các hợp chất hiệu ứng.",
+											"Hãy cho em biết nếu anh thích góc độ này. Em có thể điều chỉnh."
+										],
+										"idle": [
+											"Cả hai chân bây giờ. Em đã tìm ra sự phối hợp xung quanh cặc của anh.",
+											"Tôi cảm nhận được sự khác biệt... áp lực thay đổi nhẹ. Đang hiệu chuẩn.",
+											"...Anh có thể cho em biết bên nào cảm thấy tốt hơn bên kia, {playerName}."
+										],
+										"loop": [
+											"Làm việc đồng bộ cả hai chân dọc theo vòi của anh đòi hỏi phải điều chỉnh liên tục. Em không bận tâm điều đó.",
+											"Em liên tục nhận thấy đuôi của mình đang chuyển động theo nhịp với đôi chân của mình. Đó là điều không tự nguyện.",
+											"...Sự phối hợp đang được cải thiện. Cặc của anh đang hợp tác."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Nhịp điệu lắp bắp. Em cảm thấy anh căng thẳng khi nó bị hỏng.",
+											"Cùng một nhịp độ. Đừng vội vàng. Em sẽ ấn định thời gian.",
+											"Đừng căng thẳng. Giữ nhịp điệu ổn định."
+										],
+										"bonus_green": [
+											"Cú vuốt đó... tôi cảm nhận được toàn bộ phản ứng của {playerName} qua lòng bàn chân. Tín hiệu từ con cu anh phát ra rõ ràng lắm.",
+											"...Tiếp tục như thế.",
+											"Ngh... anh đang đến gần rồi phải không. Em có thể nói."
+										],
+										"bonus_yellow": [
+											"Nhịp độ ổn rồi. Chỉ cần đẩy sâu thêm chút nữa... kéo dài hết mức về cả hai phía trên con cặc của {playerName}.",
+											"Đừng cắt ngắn nét vẽ.",
+											"Tất cả các cách để tip. Như thế này."
+										],
+										"idle": [
+											"Những cú vuốt ve dài hết cỡ trên cặc của anh. Em có đủ phạm vi để điều này hoạt động bình thường.",
+											"Em thích có một nhiệm vụ mà em có thể thực hiện tốt. Điều này đủ điều kiện.",
+											"...Em có thể tiếp tục việc này, {playerName}. Đừng lo lắng về em."
+										],
+										"loop": [
+											"Lên, xuống vòi nước của anh. Vững chắc. Em đang giữ tốc độ như nhau trên mỗi đường chuyền.",
+											"Chân của em bây giờ ấm áp từ vòi nước của anh. Em nhận thấy điều đó.",
+											"...Em có thể cảm nhận được khi anh đến gần hơn. Bàn chân của em nói với em."
+										]
+									}
+								}
+							},
+							"text_lines": {
+								"finished_vaginal": [
+									"Ồ... tinh dịch của anh. Trên chân tôi. Thật là... phản ứng tức thì.",
+									"Em có thể cảm nhận chính xác nơi nó hạ cánh. Khả năng cảm thụ của em cực kỳ tốt và hiện tại em ước nó kém hơn một chút.",
+									"...{playerName}. Em không phàn nàn. Cái đuôi của em đang đung đưa. Hãy làm điều đó theo ý muốn của anh.",
+									"Nước tình của anh đang lan rộng một chút. Làm mát từ từ. Em siêu ý thức về mọi phần của nó.",
+									"Em tiếp tục uốn cong các ngón chân của mình một cách vô thức. Cảm giác còn sót lại.",
+									"...Điều đó rất tốt. Em đã chính thức kết luận điều đó."
+								],
+								"finished_body": [
+									"Tôi thấy tinh dịch của anh rồi. Nó cứ chảy dọc xuống chân tôi. Đuôi của tôi cứ vẫy mãi... không phải do tôi điều khiển đâu.",
+									"Có điều gì đó thỏa mãn một cách kỳ lạ khi nhìn thấy kết quả mà anh tạo ra. Kể cả loại này.",
+									"...{playerName}. Tốt. Đó là từ em đang nói tới.",
+									"Đuôi của em vẫn chưa dừng lại. Nó đang xử lý thứ gì đó mà em chưa đặt tên đầy đủ.",
+									"Tôi vẫn còn ấm. Không chỉ bàn chân... mà là toàn thân. Tinh dịch của {playerName} làm vậy đấy.",
+									"...Em muốn làm điều đó một lần nữa vào lúc nào đó. Em đang cố tình nói to điều đó."
+								]
+							},
+							"cum_option_labels": [
+								{
+									"id": "vaginal",
+									"label": "Bàn chân"
+								},
+								{
+									"id": "body",
+									"label": "Thân hình"
+								}
+							],
+							"cum_selection_texts": {
+								"title": "Xuất nước tình ở đâu?"
+							},
+							"story": "Ngồi trên ghế cao với chiếc áo mở cúc, Ellen Joe ghim bạn dưới ánh nhìn lạnh lùng cùng những ngón chân sẵn sàng. Cô ấy sẽ quyết định chuyện này đi tới đâu, và cô không hề vội vàng."
+						}
+					}
+				}
+			}
+		},
+		"CH05": {
+			"display_name": "Megumin",
+			"scenarios": {
+				"scenario01": {
+					"display_name": "Kịch bản một",
+					"scenes": {
+						"scene01": {
+							"display_name": "Khán giả với Arch Wizard",
+							"actions": {
+								"action01": {
+									"display_name": "Hành động 1",
+									"text_lines": {
+										"bonus_gray": [
+											"Cậu đã đi chệch hướng hoàn toàn. Đó chỉ là không khí trên đầu ta.",
+											"Trên mũ, {playerName}. Cần phải có liên hệ để phép thuật hoạt động. ...Không có phép thuật nào cả. Tiếp tục đi.",
+											"Giữ vững bàn tay! Mũ của phù thủy vòm cần có trục ổn định!"
+										],
+										"bonus_green": [
+											"Ah... chỗ đó, chuyện vừa rồi... chiếc mũ của tôi gần như rung lên vì cú vỗ đó. Hoặc có lẽ là do chính tôi.",
+											"Ta là Megumin! Pháp sư vòm! Và rõ ràng... rất dễ bị vỗ đầu.",
+											"Pháp lực của ta... nó không bị mất ổn định bởi những cái vỗ đầu! …Mặc dù nó rất êm dịu."
+										],
+										"bonus_yellow": [
+											"Cậu đang cọ xát theo vòng tròn. Chiếc mũ thích đi thẳng qua lại. Ta nhấn mạnh vào điều này.",
+											"...Đó là vấn đề về phẩm giá của chiếc mũ. Hãy thử theo cách của ta.",
+											"Một cú đánh thẳng là con đường duy nhất được chấp nhận! Hãy thử lại, {playerName}!"
+										],
+										"idle": [
+											"Đó là một chiếc mũ rất quan trọng. Đó là chiếc mũ của một pháp sư vĩ đại của Hồng Ma Tộc. Cậu nên xử lý nó với sự tôn kính.",
+											"...Nói vậy chứ, nó có cảm giác khá tuyệt. Ta sẽ cho phép điều này. Bây giờ.",
+											"Đừng bắt ta phải lặp lại điều đó, {playerName}."
+										],
+										"loop": [
+											"Ta đã quyết định rằng điều này có thể chấp nhận được. Chiếc mũ chịu được sự chạm vào của cậu. Ta cũng vậy.",
+											"Tai ta đang nóng lên. Điều đó hoàn toàn không liên quan đến cậu.",
+											"...Tiếp tục. Ta không bảo cậu dừng lại."
+										]
+									}
+								},
+								"action02": {
+									"display_name": "Hành động 2",
+									"text_lines": {
+										"bonus_gray": [
+											"Cậu đã mất nhịp điệu hoàn toàn! Đây là một chuyển động qua lại nhất quán chứ không phải một cú tấn công ngẫu nhiên vào má ta!",
+											"Chậm hơn. Cố ý. Ngay từ đầu, {playerName}.",
+											"Bàn tay của cậu đang lang thang! Má là khu vực mục tiêu được chỉ định!"
+										],
+										"bonus_green": [
+											"Ồ. Chỗ đó... thật ấm áp và cứng cáp, chính xác là ở điểm... Tôi tuyệt đối không hề đỏ mặt.",
+											"...Ta có thể hơi đỏ mặt. Thông tin này được phân loại.",
+											"Cảm giác này... nó giống như một phép lửa cấp cao làm ấm mặt ta vậy!"
+										],
+										"bonus_yellow": [
+											"Cậu nhẹ tay quá. Má của một pháp sư vĩ đại xứng đáng nhận được một cú đánh thích đáng chứ không phải một cú do dự.",
+											"Liên hệ nhiều hơn. Giống như ý cậu vậy.",
+											"Sự vững chắc là chìa khóa! Đừng ngần ngại khi chạm vào khuôn mặt của một pháp sư vòm!"
+										],
+										"idle": [
+											"Mặt ta nóng bừng. Đó là phản ứng tự nhiên trước sự thay đổi nhiệt độ môi trường. Nó không liên quan gì đến bàn tay của cậu.",
+											"Tôi là Megumin, thiên tài của Hồng Ma tộc. Tôi sẽ không... chỉ vì... bị chạm vào má mà lại đỏ mặt đâu!",
+											"...Cậu có thể tiếp tục. Như một thử nghiệm."
+										],
+										"loop": [
+											"Mỗi một lần chạm... tôi đang theo dõi việc này một cách cực kỳ khoa học. Dữ liệu hiện tại là... không thuyết phục. Nhưng theo hướng dễ chịu.",
+											"Ta vừa định nói điều gì đó rất rõ ràng. Nó rời bỏ ta.",
+											"...{playerName}. Má ta ở ngay đây. Đừng dừng lại."
+										]
+									}
+								},
+								"action03": {
+									"display_name": "Hành động 3",
+									"text_lines": {
+										"bonus_gray": [
+											"Cậu đã dừng lại giữa chừng! Một nét phải hoàn thành toàn bộ cung của nó, {playerName}!",
+											"Bắt đầu lại. Lướt hoàn toàn. Không dừng lại giữa chừng như thể cậu quên mất mình đang làm gì.",
+											"Cậu đã dừng lại! Việc lướt phải tiếp tục, {playerName}! Đó là một vấn đề của dòng chảy!"
+										],
+										"bonus_green": [
+											"À... đường chuyền đó... tay ta cử động nhẹ. Chỉ một chút thôi. Đó là một phản xạ. Nó không có ý nghĩa gì cả.",
+											"...Nó có thể có ý nghĩa gì đó.",
+											"Ngh! Đùi của ta... chúng đang run rẩy! Đây chắc chắn là một phản ứng với mana của cậu!"
+										],
+										"bonus_yellow": [
+											"{playerName} lướt quá nhẹ rồi! Tôi gần như không... hãy ấn mạnh hơn. Một đường dứt khoát vào. Tôi không phải là thủy tinh đâu.",
+											"Ta là Megumin. Ta yêu cầu sự cam kết.",
+											"Thêm áp lực! Megumin vĩ đại không sợ một cú chạm mạnh!"
+										],
+										"idle": [
+											"Tay ta vẫn hoàn toàn bất động. Ta đã qu

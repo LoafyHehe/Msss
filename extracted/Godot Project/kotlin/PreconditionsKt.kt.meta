@@ -1,0 +1,29 @@
+// =====================================================================
+// ByteLab KotlinBackend — @kotlin.Metadata SIGNATURES + DECOMPILED LOGIC
+// Metadata   : kotlinx-metadata-jvm (Multi-File Class Facade)
+// Bytecode   : JADX 1.5.6 (disk-cache (classes.dex))
+// Note       : Reconstructed from compiled DEX — not verbatim original .kt
+// =====================================================================
+
+package kotlin
+
+// Facade combining parts: kotlin/PreconditionsKt__AssertionsJVMKt, kotlin/PreconditionsKt__PreconditionsKt {
+}
+
+// ---------------------------------------------------------------------
+// DECOMPILED IMPLEMENTATION BODY (JADX 1.5.6)
+// ---------------------------------------------------------------------
+// ByteLab Fast Java Decompiler (Zero-JADX High-Speed Engine)
+// Source: Dalvik bytecode directly reconstructed into clean Java
+
+package kotlin;
+
+@Metadata(d1 = {"kotlin/PreconditionsKt__AssertionsJVMKt", "kotlin/PreconditionsKt__PreconditionsKt"}, k = 4, mv = {2, 1, 0}, xi = 49)
+public final class PreconditionsKt extends PreconditionsKt__PreconditionsKt {
+
+    private PreconditionsKt() {
+        super();
+        return;
+    }
+}
+
