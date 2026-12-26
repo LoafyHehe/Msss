@@ -1,0 +1,68 @@
+{
+    "projectId": "80fe8f3a-c5b",
+    "name": "DarlingTouch_0.16.0-64bit-android.apk",
+    "packageName": "com.bisuketdream.darlingtouch",
+    "versionName": "Darling Touch",
+    "sha256": "46c748d064e5357afd008c66d42ba10f4cd1300656387951cd24ac97d93789b9",
+    "fileSizeBytes": 315173056,
+    "primaryLanguage": "Kotlin",
+    "languageScores": {
+        "Kotlin": 1.0,
+        "GDScript (Godot)": 0.9,
+        "Java / Dalvik": 0.58256054,
+        "C / C++ (ELF)": 0.47
+    },
+    "primaryFramework": "Godot Engine",
+    "detectedFrameworks": [
+        "Godot Engine",
+        "Kotlin Android",
+        "Native C++ (NDK)"
+    ],
+    "isUnityIl2Cpp": null,
+    "dexFiles": [
+        {
+            "dexEntryName": "classes.dex",
+            "version": "037",
+            "fileSizeBytes": 5135696,
+            "stringCount": 34247,
+            "typeCount": 4933,
+            "protoCount": 8363,
+            "fieldCount": 9435,
+            "methodCount": 33092,
+            "classCount": 3882,
+            "kotlinAnnotatedCount": 2315,
+            "composeClassCount": 0
+        }
+    ],
+    "abis": [
+        "arm64-v8a"
+    ],
+    "manifestPermissions": [
+        "android.permission.INTERNET"
+    ],
+    "confidence": {
+        "overallScore": 0.9368,
+        "packageHierarchyScore": 0.9,
+        "frameworkMatchScore": 0.99,
+        "sourceRecoveryScore": 0.95,
+        "resourceClassificationScore": 0.88,
+        "assetExtractionScore": 0.96,
+        "notes": [
+            "Original recovered: 1959 • Decompiled: 396 • Metadata: 1 • Binary/Generated: 3",
+            "Native .so ELF symbols and JNI entrypoints are inspected honestly without fabricating C++ bodies.",
+            "Original comments, local variable names, and exact source formatting were stripped during compilation."
+        ]
+    },
+    "corpusVersion": "1.0.0",
+    "evidence": [
+        "2315/3882 DEX classes carry @kotlin.Metadata",
+        "1 DEX file(s) with 3882 indexed class defs",
+        "Detected Godot runtime or .pck resource pack",
+        "2 native .so library(s) across arm64-v8a",
+        "Godot native runtime or .pck pack detected",
+        "2315 Kotlin @Metadata classes present",
+        "Corpus match [fp-kotlin-android]: 0 path / 3 symbol marker(s)",
+        "Corpus match [fp-godot]: 1 path / 1 symbol marker(s)",
+        "Corpus match [fp-native-cpp]: 2 path / 0 symbol marker(s)"
+    ]
+}
