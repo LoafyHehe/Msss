@@ -1,220 +1,110 @@
-# FILE_LISTING.txt
-# Repo:    LoafyHehe/Msss
-# Branch:  main
-# Server:  https://github.com
+name: Generate File Listing
 
-## Summary
-Total files:  179
-Directories:  14
+on:
+  workflow_dispatch:
 
-  CONFIG     3
-  DOC        2
-  OTHER      174
+permissions:
+  contents: write
 
-## Format: <size_bytes>  <path>  <github_url>
+jobs:
+  list:
+    runs-on: ubuntu-latest
 
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
-## CONFIG (3)
+      - name: Generate FILE_LISTING.txt
+        env:
+          GH_SERVER: ${{ github.server_url }}
+          GH_REPO:   ${{ github.repository }}
+          GH_BRANCH: ${{ github.ref_name }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import urllib.parse
+          from pathlib import Path
 
-      3368  .github/workflows/Build.yaml  https://github.com/LoafyHehe/Msss/blob/main/.github/workflows/Build.yaml
-      5340  .github/workflows/List.yaml  https://github.com/LoafyHehe/Msss/blob/main/.github/workflows/List.yaml
-      3525  .github/workflows/Unz.yaml  https://github.com/LoafyHehe/Msss/blob/main/.github/workflows/Unz.yaml
+          SERVER = os.environ["GH_SERVER"]
+          REPO   = os.environ["GH_REPO"]
+          BRANCH = os.environ["GH_BRANCH"]
+          ROOT   = Path.cwd()
 
-## DOC (2)
+          # Skip ONLY the .git directory (VCS metadata, not repo content).
+          # Every other file and directory is listed regardless of extension.
+          SKIP_DIRS = {".git"}
 
-     10464  FILE_LISTING.txt  https://github.com/LoafyHehe/Msss/blob/main/FILE_LISTING.txt
-   7112208  extracted/assets/cars.txt  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/cars.txt
+          def is_skipped(rel: Path) -> bool:
+              return any(part in SKIP_DIRS for part in rel.parts)
 
-## OTHER (174)
+          def url_for(rel: Path, is_dir: bool = False) -> str:
+              kind = "tree" if is_dir else "blob"
+              encoded = "/".join(urllib.parse.quote(seg)
+                                 for seg in rel.as_posix().split("/"))
+              return f"{SERVER}/{REPO}/{kind}/{BRANCH}/{encoded}"
 
-    522012  extracted/assets/cloudnoise.png  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/cloudnoise.png
-    144074  extracted/assets/decals.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/decals.webp
-   1029136  extracted/assets/foliage.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/foliage.webp
-    568952  extracted/assets/noise.png  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/noise.png
-    168416  extracted/assets/people/amira.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/amira.bin
-     50102  extracted/assets/people/amira_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/amira_cs.webp
-     31518  extracted/assets/people/amira_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/amira_ns.webp
-    172644  extracted/assets/people/ben.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/ben.bin
-     67872  extracted/assets/people/ben_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/ben_cs.webp
-     23100  extracted/assets/people/ben_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/ben_ns.webp
-    213844  extracted/assets/people/claire.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/claire.bin
-    111760  extracted/assets/people/claire_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/claire_cs.webp
-     28274  extracted/assets/people/claire_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/claire_ns.webp
-    177468  extracted/assets/people/daniel.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/daniel.bin
-     45438  extracted/assets/people/daniel_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/daniel_cs.webp
-     23072  extracted/assets/people/daniel_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/daniel_ns.webp
-    208980  extracted/assets/people/emma.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/emma.bin
-     95956  extracted/assets/people/emma_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/emma_cs.webp
-     28468  extracted/assets/people/emma_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/emma_ns.webp
-    160352  extracted/assets/people/frank.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/frank.bin
-     44854  extracted/assets/people/frank_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/frank_cs.webp
-     15982  extracted/assets/people/frank_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/frank_ns.webp
-    174756  extracted/assets/people/leo.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/leo.bin
-     66022  extracted/assets/people/leo_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/leo_cs.webp
-     23640  extracted/assets/people/leo_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/leo_ns.webp
-    272388  extracted/assets/people/mike.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/mike.bin
-    147340  extracted/assets/people/mike_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/mike_cs.webp
-     33178  extracted/assets/people/mike_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/mike_ns.webp
-   2895520  extracted/assets/people/moves.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/moves.bin
-    227924  extracted/assets/people/nina.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/nina.bin
-     63684  extracted/assets/people/nina_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/nina_cs.webp
-     24812  extracted/assets/people/nina_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/nina_ns.webp
-    184344  extracted/assets/people/rosa.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/rosa.bin
-     36130  extracted/assets/people/rosa_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/rosa_cs.webp
-     23056  extracted/assets/people/rosa_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/rosa_ns.webp
-    187980  extracted/assets/people/victor.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/victor.bin
-     86058  extracted/assets/people/victor_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/victor_cs.webp
-     27370  extracted/assets/people/victor_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/victor_ns.webp
-    229392  extracted/assets/people/zoe.bin  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/zoe.bin
-     61424  extracted/assets/people/zoe_cs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/zoe_cs.webp
-     30712  extracted/assets/people/zoe_ns.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/people/zoe_ns.webp
-    158758  extracted/assets/ripples.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/ripples.webp
-    373262  extracted/assets/signs.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/signs.webp
-    336284  extracted/assets/tex/asphalt_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/asphalt_c.webp
-    527496  extracted/assets/tex/asphalt_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/asphalt_h.webp
-    397398  extracted/assets/tex/asphalt_old_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/asphalt_old_c.webp
-    496966  extracted/assets/tex/asphalt_old_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/asphalt_old_h.webp
-     72738  extracted/assets/tex/bark_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/bark_c.webp
-    153754  extracted/assets/tex/bark_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/bark_h.webp
-    131638  extracted/assets/tex/brick_buff_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/brick_buff_c.webp
-    330728  extracted/assets/tex/brick_buff_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/brick_buff_h.webp
-    128078  extracted/assets/tex/brick_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/brick_c.webp
-    327936  extracted/assets/tex/brick_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/brick_h.webp
-     13290  extracted/assets/tex/cement_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/cement_c.webp
-     16066  extracted/assets/tex/cement_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/cement_h.webp
-     55204  extracted/assets/tex/concrete_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/concrete_c.webp
-    391540  extracted/assets/tex/concrete_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/concrete_h.webp
-     37516  extracted/assets/tex/crop_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/crop_c.webp
-     59932  extracted/assets/tex/crop_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/crop_h.webp
-     47504  extracted/assets/tex/dirt_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/dirt_c.webp
-     69986  extracted/assets/tex/dirt_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/dirt_h.webp
-    143906  extracted/assets/tex/forest_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/forest_c.webp
-    346918  extracted/assets/tex/forest_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/forest_h.webp
-    214752  extracted/assets/tex/grass_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/grass_c.webp
-    448560  extracted/assets/tex/grass_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/grass_h.webp
-    233342  extracted/assets/tex/gravel_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/gravel_c.webp
-    395392  extracted/assets/tex/gravel_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/gravel_h.webp
-    156814  extracted/assets/tex/hedge_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/hedge_c.webp
-    354788  extracted/assets/tex/hedge_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/hedge_h.webp
-    238478  extracted/assets/tex/meadow_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/meadow_c.webp
-    422854  extracted/assets/tex/meadow_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/meadow_h.webp
-      6954  extracted/assets/tex/metal_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/metal_c.webp
-     58562  extracted/assets/tex/metal_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/metal_h.webp
-     26348  extracted/assets/tex/pavers_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/pavers_c.webp
-      2390  extracted/assets/tex/pavers_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/pavers_h.webp
-       630  extracted/assets/tex/plain_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/plain_c.webp
-     22382  extracted/assets/tex/plain_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/plain_h.webp
-     38236  extracted/assets/tex/planks_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/planks_c.webp
-     95518  extracted/assets/tex/planks_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/planks_h.webp
-     16096  extracted/assets/tex/plough_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/plough_c.webp
-     43752  extracted/assets/tex/plough_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/plough_h.webp
-     57628  extracted/assets/tex/rock_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/rock_c.webp
-    130310  extracted/assets/tex/rock_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/rock_h.webp
-      8896  extracted/assets/tex/seam_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/seam_c.webp
-      3350  extracted/assets/tex/seam_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/seam_h.webp
-    259562  extracted/assets/tex/shingle_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/shingle_c.webp
-    440424  extracted/assets/tex/shingle_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/shingle_h.webp
-     50956  extracted/assets/tex/shore_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/shore_c.webp
-     64700  extracted/assets/tex/shore_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/shore_h.webp
-      9808  extracted/assets/tex/siding_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/siding_c.webp
-     40784  extracted/assets/tex/siding_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/siding_h.webp
-     73112  extracted/assets/tex/stone_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/stone_c.webp
-    200428  extracted/assets/tex/stone_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/stone_h.webp
-     13694  extracted/assets/tex/stucco_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/stucco_c.webp
-    134692  extracted/assets/tex/stucco_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/stucco_h.webp
-    278722  extracted/assets/tex/wheat_c.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/wheat_c.webp
-    454032  extracted/assets/tex/wheat_h.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/tex/wheat_h.webp
-     30341  extracted/css/game.css  https://github.com/LoafyHehe/Msss/blob/main/extracted/css/game.css
-      2557  extracted/index.html  https://github.com/LoafyHehe/Msss/blob/main/extracted/index.html
-     11180  extracted/js/audio/audio.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/audio/audio.js
-      5138  extracted/js/audio/music.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/audio/music.js
-     15729  extracted/js/audio/synth.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/audio/synth.js
-      2711  extracted/js/bench.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/bench.js
-      5976  extracted/js/blast.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/blast.js
-     12398  extracted/js/camera.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/camera.js
-      6048  extracted/js/crash.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/crash.js
-     11240  extracted/js/dash.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/dash.js
-      3098  extracted/js/fuel.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/fuel.js
-     26385  extracted/js/game.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/game.js
-      7243  extracted/js/hands.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/hands.js
-     14178  extracted/js/input.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/input.js
-     18771  extracted/js/main.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/main.js
-     40937  extracted/js/net.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/net.js
-     17140  extracted/js/people/armory.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/armory.js
-      4677  extracted/js/people/board.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/board.js
-     66343  extracted/js/people/crowd.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/crowd.js
-      7623  extracted/js/people/fight.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/fight.js
-     39222  extracted/js/people/folk.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/folk.js
-     44646  extracted/js/people/guns.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/guns.js
-      7804  extracted/js/people/holding.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/holding.js
-     11990  extracted/js/people/items.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/items.js
-     21706  extracted/js/people/ride.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/ride.js
-      9041  extracted/js/people/tumble.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/tumble.js
-     27625  extracted/js/people/walker.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/people/walker.js
-      5107  extracted/js/render/atlas.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/atlas.js
-     14179  extracted/js/render/engine.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/engine.js
-      5652  extracted/js/render/ground.glsl.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/ground.glsl.js
-      8838  extracted/js/render/mud.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/mud.js
-      1444  extracted/js/render/pass.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/pass.js
-     21885  extracted/js/render/post.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/post.js
-     20338  extracted/js/render/shaders.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/shaders.js
-      5570  extracted/js/render/shadows.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/shadows.js
-     23818  extracted/js/render/sky.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/sky.js
-      8433  extracted/js/render/textures.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/textures.js
-     13205  extracted/js/render/weather.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/render/weather.js
-      7008  extracted/js/room.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/room.js
-     15322  extracted/js/rounds.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/rounds.js
-     11964  extracted/js/settings.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/settings.js
-     50906  extracted/js/traffic.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/traffic.js
-      6353  extracted/js/trial.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/trial.js
-      7781  extracted/js/ui/admin.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/ui/admin.js
-      5688  extracted/js/ui/chat.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/ui/chat.js
-      1829  extracted/js/ui/dom.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/ui/dom.js
-     23164  extracted/js/ui/hud.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/ui/hud.js
-     24536  extracted/js/ui/menu.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/ui/menu.js
-      6368  extracted/js/ui/touch.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/ui/touch.js
-      3955  extracted/js/util.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/util.js
-      2211  extracted/js/vehicle/autopilot.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/autopilot.js
-     44211  extracted/js/vehicle/carModel.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/carModel.js
-     15754  extracted/js/vehicle/colliders.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/colliders.js
-      4590  extracted/js/vehicle/damage.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/damage.js
-     13837  extracted/js/vehicle/door.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/door.js
-     31380  extracted/js/vehicle/physics.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/physics.js
-      8616  extracted/js/vehicle/solid.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/solid.js
-      4778  extracted/js/vehicle/specs.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/specs.js
-      7312  extracted/js/vehicle/stick.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vehicle/stick.js
-     28012  extracted/js/vr.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/vr.js
-      4160  extracted/js/watch.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/watch.js
-     30354  extracted/js/world/architecture.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/architecture.js
-      7650  extracted/js/world/builder.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/builder.js
-     37295  extracted/js/world/fine.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/fine.js
-     37887  extracted/js/world/foliage.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/foliage.js
-     37825  extracted/js/world/furniture.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/furniture.js
-     11128  extracted/js/world/interiors.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/interiors.js
-     15312  extracted/js/world/land.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/land.js
-     41299  extracted/js/world/layouts.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/layouts.js
-     25427  extracted/js/world/network.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/network.js
-     12070  extracted/js/world/ramps.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/ramps.js
-     27789  extracted/js/world/roads.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/roads.js
-     40539  extracted/js/world/roadside.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/roadside.js
-     13126  extracted/js/world/static.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/static.js
-     14553  extracted/js/world/terrain.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/terrain.js
-     20954  extracted/js/world/town.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/town.js
-      3985  extracted/js/world/world.js  https://github.com/LoafyHehe/Msss/blob/main/extracted/js/world/world.js
+          files = []
+          dirs  = []
 
-## Directories (14)
+          for p in sorted(ROOT.rglob("*")):
+              rel = p.relative_to(ROOT)
+              if rel == Path("."):
+                  continue
+              if is_skipped(rel):
+                  continue
+              if p.is_file():
+                  try:
+                      size = p.stat().st_size
+                  except OSError:
+                      size = 0
+                  files.append((rel, size))
+              elif p.is_dir():
+                  dirs.append(rel)
 
-  .github  https://github.com/LoafyHehe/Msss/tree/main/.github
-  .github/workflows  https://github.com/LoafyHehe/Msss/tree/main/.github/workflows
-  extracted  https://github.com/LoafyHehe/Msss/tree/main/extracted
-  extracted/assets  https://github.com/LoafyHehe/Msss/tree/main/extracted/assets
-  extracted/assets/people  https://github.com/LoafyHehe/Msss/tree/main/extracted/assets/people
-  extracted/assets/tex  https://github.com/LoafyHehe/Msss/tree/main/extracted/assets/tex
-  extracted/css  https://github.com/LoafyHehe/Msss/tree/main/extracted/css
-  extracted/js  https://github.com/LoafyHehe/Msss/tree/main/extracted/js
-  extracted/js/audio  https://github.com/LoafyHehe/Msss/tree/main/extracted/js/audio
-  extracted/js/people  https://github.com/LoafyHehe/Msss/tree/main/extracted/js/people
-  extracted/js/render  https://github.com/LoafyHehe/Msss/tree/main/extracted/js/render
-  extracted/js/ui  https://github.com/LoafyHehe/Msss/tree/main/extracted/js/ui
-  extracted/js/vehicle  https://github.com/LoafyHehe/Msss/tree/main/extracted/js/vehicle
-  extracted/js/world  https://github.com/LoafyHehe/Msss/tree/main/extracted/js/world
+          out = []
+          out.append("# FILE_LISTING.txt")
+          out.append(f"# Repo:    {REPO}")
+          out.append(f"# Branch:  {BRANCH}")
+          out.append(f"# Server:  {SERVER}")
+          out.append("")
+          out.append("## Summary")
+          out.append(f"Total files:  {len(files)}")
+          out.append(f"Directories:  {len(dirs)}")
+          out.append("")
+          out.append("## Format: <size_bytes>  <path>  <github_url>")
+          out.append("")
+          out.append(f"## Files ({len(files)})")
+          out.append("")
+          for rel, size in files:
+              out.append(f"{size:>10}  {rel.as_posix()}  {url_for(rel)}")
+          out.append("")
+          out.append(f"## Directories ({len(dirs)})")
+          out.append("")
+          for d in dirs:
+              out.append(f"  {d.as_posix()}  {url_for(d, is_dir=True)}")
+
+          Path("FILE_LISTING.txt").write_text("\n".join(out) + "\n")
+          print(f"Wrote FILE_LISTING.txt: {len(out)} lines, "
+                f"{len(files)} files, {len(dirs)} dirs")
+          PY
+
+      - name: Commit FILE_LISTING.txt
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add FILE_LISTING.txt
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Update FILE_LISTING.txt"
+            git push
+          fi
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: file-listing
+          path: FILE_LISTING.txt
+          if-no-files-found: error
