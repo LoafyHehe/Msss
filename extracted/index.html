@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kestrel Lake</title>
+<meta name="claude:search" content="Open-world driving game in the browser. One 7.7 km loop through a small town, hills, a cable-stayed bridge over a lake and a divided highway. Three cars, traffic, day and night, rain and fog, Free Drive and Time Trial. Built with Three.js.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0c1013">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/game.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+  }
+}
+</script>
+</head>
+<body>
+<canvas id="view" aria-label="The road ahead"></canvas>
+
+<div id="blind" hidden></div>
+<div id="hud" hidden>
+  <div id="pain" aria-hidden="true"><i></i></div>
+  <canvas id="map" width="380" height="380" aria-hidden="true"></canvas>
+  <canvas id="tacho" width="520" height="520" aria-hidden="true"></canvas>
+  <div id="lap" hidden><div id="lap-time">0:00.00</div><div id="lap-info"></div><div id="lap-delta"></div></div>
+  <div id="count" aria-live="assertive"></div>
+  <div id="hint" role="status"></div>
+  <div id="prompt" hidden></div>
+  <div id="round" role="status" hidden><b></b><span></span></div>
+  <div id="watching" hidden></div>
+  <div id="vital" hidden><i class="hp"></i><i class="armor"></i></div>
+  <div id="gun" hidden><b></b><span></span><small></small></div>
+  <div id="scope" aria-hidden="true" hidden></div>
+  <div id="cross" aria-hidden="true" hidden><i></i><i></i><i></i><i></i><b></b></div>
+  <div id="wasted" role="status" hidden><b>WASTED</b><span></span></div>
+</div>
+<div id="touch" hidden></div>
+<pre id="perf" hidden></pre>
+<div id="ui"></div>
+<div id="toast" role="status"></div>
+
+<div id="loading">
+  <h1>Kestrel Lake</h1>
+  <div class="lane" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Loading"><div class="paint"></div></div>
+  <p><span id="load-label">Starting</span><span id="load-percent">0%</span></p>
+</div>
+<noscript>This game needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
