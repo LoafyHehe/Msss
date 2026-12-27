@@ -32,39 +32,12 @@ jobs:
           BRANCH = os.environ["GH_BRANCH"]
           ROOT   = Path.cwd()
 
-          # No caps — list every file and directory.
-          # Only skip .git internals (they are VCS metadata, not repo content).
+          # Skip ONLY the .git directory (VCS metadata, not repo content).
+          # Every other file and directory is listed regardless of extension.
           SKIP_DIRS = {".git"}
-
-          # Categories are purely for readability; any file not matched
-          # falls into OTHER and is still listed.
-          CATEGORIES = [
-              ("CONFIG",   {".cfg", ".godot", ".json", ".xml", ".gradle",
-                            ".properties", ".manifest", ".pro", ".toml",
-                            ".ini", ".yml", ".yaml"}),
-              ("SCRIPT",   {".gd", ".cs", ".sh", ".py", ".bat", ".ps1",
-                            ".java", ".kt", ".smali"}),
-              ("SCENE",    {".tscn", ".unity", ".prefab"}),
-              ("RESOURCE", {".tres", ".shader", ".gdshader", ".gdshaderinc",
-                            ".glsl", ".hlsl"}),
-              ("DOC",      {".md", ".txt", ".rst"}),
-          ]
-          SPECIAL_NAMES = {
-              "project.godot", "export_presets.cfg",
-              "Makefile", "Dockerfile", "AndroidManifest.xml",
-          }
 
           def is_skipped(rel: Path) -> bool:
               return any(part in SKIP_DIRS for part in rel.parts)
-
-          def cat_of(rel: Path) -> str:
-              if rel.name in SPECIAL_NAMES:
-                  return "CONFIG"
-              s = rel.suffix.lower()
-              for name, exts in CATEGORIES:
-                  if s in exts:
-                      return name
-              return "OTHER"
 
           def url_for(rel: Path, is_dir: bool = False) -> str:
               kind = "tree" if is_dir else "blob"
@@ -72,9 +45,8 @@ jobs:
                                  for seg in rel.as_posix().split("/"))
               return f"{SERVER}/{REPO}/{kind}/{BRANCH}/{encoded}"
 
-          files_by_cat = {"CONFIG": [], "SCRIPT": [], "SCENE": [],
-                          "RESOURCE": [], "DOC": [], "OTHER": []}
-          dirs = []
+          files = []
+          dirs  = []
 
           for p in sorted(ROOT.rglob("*")):
               rel = p.relative_to(ROOT)
@@ -87,11 +59,9 @@ jobs:
                       size = p.stat().st_size
                   except OSError:
                       size = 0
-                  files_by_cat[cat_of(rel)].append((rel, size))
+                  files.append((rel, size))
               elif p.is_dir():
                   dirs.append(rel)
-
-          total = sum(len(v) for v in files_by_cat.values())
 
           out = []
           out.append("# FILE_LISTING.txt")
@@ -100,29 +70,15 @@ jobs:
           out.append(f"# Server:  {SERVER}")
           out.append("")
           out.append("## Summary")
-          out.append(f"Total files:  {total}")
+          out.append(f"Total files:  {len(files)}")
           out.append(f"Directories:  {len(dirs)}")
-          out.append("")
-          for name in ["CONFIG", "SCRIPT", "SCENE",
-                       "RESOURCE", "DOC", "OTHER"]:
-              n = len(files_by_cat[name])
-              if n:
-                  out.append(f"  {name:<10} {n}")
           out.append("")
           out.append("## Format: <size_bytes>  <path>  <github_url>")
           out.append("")
-
-          for name in ["CONFIG", "SCRIPT", "SCENE",
-                       "RESOURCE", "DOC", "OTHER"]:
-              items = files_by_cat[name]
-              if not items:
-                  continue
-              out.append("")
-              out.append(f"## {name} ({len(items)})")
-              out.append("")
-              for rel, size in items:
-                  out.append(f"{size:>10}  {rel.as_posix()}  {url_for(rel)}")
-
+          out.append(f"## Files ({len(files)})")
+          out.append("")
+          for rel, size in files:
+              out.append(f"{size:>10}  {rel.as_posix()}  {url_for(rel)}")
           out.append("")
           out.append(f"## Directories ({len(dirs)})")
           out.append("")
@@ -131,7 +87,7 @@ jobs:
 
           Path("FILE_LISTING.txt").write_text("\n".join(out) + "\n")
           print(f"Wrote FILE_LISTING.txt: {len(out)} lines, "
-                f"{total} files, {len(dirs)} dirs")
+                f"{len(files)} files, {len(dirs)} dirs")
           PY
 
       - name: Commit FILE_LISTING.txt
