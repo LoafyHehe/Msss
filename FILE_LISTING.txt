@@ -7,26 +7,15 @@
 Total files:  179
 Directories:  14
 
-  CONFIG     3
-  DOC        2
-  OTHER      174
-
 ## Format: <size_bytes>  <path>  <github_url>
 
-
-## CONFIG (3)
+## Files (179)
 
       3368  .github/workflows/Build.yaml  https://github.com/LoafyHehe/Msss/blob/main/.github/workflows/Build.yaml
-      5340  .github/workflows/List.yaml  https://github.com/LoafyHehe/Msss/blob/main/.github/workflows/List.yaml
+      3507  .github/workflows/List.yaml  https://github.com/LoafyHehe/Msss/blob/main/.github/workflows/List.yaml
       3525  .github/workflows/Unz.yaml  https://github.com/LoafyHehe/Msss/blob/main/.github/workflows/Unz.yaml
-
-## DOC (2)
-
-      3507  FILE_LISTING.txt  https://github.com/LoafyHehe/Msss/blob/main/FILE_LISTING.txt
+     22861  FILE_LISTING.txt  https://github.com/LoafyHehe/Msss/blob/main/FILE_LISTING.txt
    7112208  extracted/assets/cars.txt  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/cars.txt
-
-## OTHER (174)
-
     522012  extracted/assets/cloudnoise.png  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/cloudnoise.png
     144074  extracted/assets/decals.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/decals.webp
    1029136  extracted/assets/foliage.webp  https://github.com/LoafyHehe/Msss/blob/main/extracted/assets/foliage.webp
