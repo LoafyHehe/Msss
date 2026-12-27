@@ -1,0 +1,455 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{9d4c148d-9835-4abf-a19b-79cd750326d8}</ProjectGuid>
+    <RootNamespace>VelocityInternalV3</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <IncludePath>$(MSBuildProjectDirectory)\vendor\include;$(MSBuildProjectDirectory)\vendor\src;$(MSBuildProjectDirectory)\src\Roblox\Luau\Ast\include;$(MSBuildProjectDirectory)\src\Roblox\Luau\Bytecode\include;$(MSBuildProjectDirectory)\src\Roblox\Luau\Common\include;$(MSBuildProjectDirectory)\src\Roblox\Luau\Compiler\include;$(MSBuildProjectDirectory)\src\Roblox\Luau\VM\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(MSBuildProjectDirectory)\vendor\lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>C:\Users\Ben\Desktop\Claude Fuckery\ScriptEditor\bin\publish\Bin</OutDir>
+    <TargetName>Module</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;VELOCITYINTERNALV3_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>zstd_static.lib;lz4.lib;d3d11.lib;dxgi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;VELOCITYINTERNALV3_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>zstd_static.lib;lz4.lib;d3d11.lib;dxgi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;VELOCITYINTERNALV3_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>zstd_static.lib;lz4.lib;d3d11.lib;dxgi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>TurnOffAllWarnings</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;VELOCITYINTERNALV3_EXPORTS;_WINDOWS;_USRDLL;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <EnableParallelCodeGeneration>true</EnableParallelCodeGeneration>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <ExceptionHandling>Async</ExceptionHandling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <EnableEnhancedInstructionSet>StreamingSIMDExtensions2</EnableEnhancedInstructionSet>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>zstd_static.lib;lz4.lib;d3d11.lib;dxgi.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+    <Manifest>
+      <EnableSegmentHeap>true</EnableSegmentHeap>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\core\Utils.cpp" />
+    <ClCompile Include="src\Environment\Modules\Debug.cpp" />
+    <ClCompile Include="src\Environment\Modules\Env.cpp" />
+    <ClCompile Include="src\Environment\Modules\File.cpp" />
+    <ClCompile Include="src\Environment\Modules\FileDialog.cpp" />
+    <ClCompile Include="src\Environment\Modules\Instances.cpp" />
+    <ClCompile Include="src\Environment\Modules\Reflection.cpp" />
+    <ClCompile Include="src\Environment\Modules\Actor.cpp" />
+    <ClCompile Include="src\Environment\Modules\Comm.cpp" />
+    <ClCompile Include="src\Environment\Modules\Cache.cpp" />
+    <ClCompile Include="src\Environment\Modules\Closure.cpp" />
+    <ClCompile Include="src\Environment\Modules\Crypt.cpp" />
+    <ClCompile Include="src\core\crypto\AES.cpp" />
+    <ClCompile Include="src\Environment\Modules\Http.cpp" />
+    <ClCompile Include="src\core\Fingerprint.cpp" />
+    <ClCompile Include="src\core\HttpClient.cpp" />
+    <ClCompile Include="src\Environment\Modules\Signal.cpp" />
+    <ClCompile Include="src\Execution\OurClosures.cpp" />
+    <ClCompile Include="src\Execution\Resume.cpp" />
+    <ClCompile Include="src\Environment\Modules\Console.cpp" />
+    <ClCompile Include="src\Environment\Modules\Drawing.cpp" />
+    <ClCompile Include="src\Environment\Modules\Raknet.cpp">
+      <ObjectFileName>$(IntDir)Modules_Raknet.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="src\Environment\Modules\WebSocket.cpp" />
+    <ClCompile Include="src\core\WebSocketClient.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\Allocator.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\Ast.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\Confusables.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\Cst.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\Lexer.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\Location.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\Parser.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Ast\src\PrettyPrinter.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Bytecode\src\BytecodeBuilder.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Bytecode\src\BytecodeDump.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Bytecode\src\BytecodeGraph.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Bytecode\src\Sccp.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Common\src\BytecodeWire.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Common\src\StringUtils.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Common\src\TimeTrace.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\BuiltinFolding.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\Builtins.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\Compiler.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\ConstantFolding.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\CostModel.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\lcode.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\TableShape.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\Types.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Compiler\src\ValueTracking.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lapi.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\laux.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lbaselib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lbitlib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lbuffer.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lbuflib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lbuiltins.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lclass.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lclasslib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lcorolib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\ldblib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\ldebug.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\ldo.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lfunc.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lgc.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lgcdebug.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\linit.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lintlib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lmathlib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lmem.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lnumprint.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lobject.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\loslib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lperf.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lstate.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lstring.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lstrlib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\ltable.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\ltablib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\ltm.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\ludata.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lutf8lib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lveclib.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lvector.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lvmexecute.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lvmload.cpp" />
+    <ClCompile Include="src\Roblox\Luau\VM\src\lvmutils.cpp" />
+    <ClCompile Include="src\Roblox\Render\Overlay.cpp" />
+    <ClCompile Include="vendor\src\imgui\imgui.cpp" />
+    <ClCompile Include="vendor\src\imgui\imgui_draw.cpp" />
+    <ClCompile Include="vendor\src\imgui\imgui_tables.cpp" />
+    <ClCompile Include="vendor\src\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="vendor\src\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="vendor\src\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="src\Environment\Modules\Input.cpp" />
+    <ClCompile Include="src\Execution\Yielder.cpp" />
+    <ClCompile Include="src\Environment\Hooks.cpp" />
+    <ClCompile Include="src\Environment\Modules\MetaTable.cpp" />
+    <ClCompile Include="src\Environment\Modules\Scripting.cpp" />
+    <ClCompile Include="src\Environment\Modules\Misc.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\Bridge\Bridge.cpp" />
+    <ClCompile Include="src\Environment\CrossVM.cpp" />
+    <ClCompile Include="src\Environment\Bindings.cpp" />
+    <ClCompile Include="src\Execution\Execution.cpp" />
+    <ClCompile Include="src\Environment\Environment.cpp" />
+    <ClCompile Include="src\Roblox\Classes\Instance.cpp" />
+    <ClCompile Include="src\Roblox\Engine\DataModelResolver.cpp" />
+    <ClCompile Include="src\Roblox\Engine\Actors.cpp" />
+    <ClCompile Include="src\Roblox\Engine\TaskScheduler.cpp" />
+    <ClCompile Include="src\Roblox\Engine\Raknet.cpp">
+      <ObjectFileName>$(IntDir)Engine_Raknet.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="src\Roblox\Luau\Decompiler\DecompilerAst.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Decompiler\bytecode.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Decompiler\decompile.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Decompiler\disasm.cpp" />
+    <ClCompile Include="src\Roblox\Luau\Decompiler\opdecode.cpp" />
+    <ClCompile Include="src\Roblox\Teleport\TeleportHandler.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\core\crypto\AES.h" />
+    <ClInclude Include="src\core\crypto\base64.h" />
+    <ClInclude Include="src\core\crypto\enc_utils.h" />
+    <ClInclude Include="src\core\crypto\force_inline.h" />
+    <ClInclude Include="src\core\crypto\keccak.h" />
+    <ClInclude Include="src\core\crypto\md5.h" />
+    <ClInclude Include="src\core\crypto\sha1.h" />
+    <ClInclude Include="src\core\crypto\sha224.h" />
+    <ClInclude Include="src\core\crypto\sha256.h" />
+    <ClInclude Include="src\core\crypto\sha384.h" />
+    <ClInclude Include="src\core\crypto\sha3_224.h" />
+    <ClInclude Include="src\core\crypto\sha3_256.h" />
+    <ClInclude Include="src\core\crypto\sha3_384.h" />
+    <ClInclude Include="src\core\crypto\sha3_512.h" />
+    <ClInclude Include="src\core\crypto\sha512.h" />
+    <ClInclude Include="src\core\crypto\sponge.h" />
+    <ClInclude Include="src\core\Log.hpp" />
+    <ClInclude Include="src\Bridge\Bridge.hpp" />
+    <ClInclude Include="src\core\ScopedGc.hpp" />
+    <ClInclude Include="src\Environment\CrossVM.hpp" />
+    <ClInclude Include="src\Environment\Bindings.hpp" />
+    <ClInclude Include="src\Environment\Modules\Actor.hpp" />
+    <ClInclude Include="src\Environment\Modules\Comm.hpp" />
+    <ClInclude Include="src\Environment\Modules\Cache.hpp" />
+    <ClInclude Include="src\Environment\Modules\Crypt.hpp" />
+    <ClInclude Include="src\Environment\Modules\MetaTable.hpp" />
+    <ClInclude Include="src\Environment\Modules\Misc.hpp" />
+    <ClInclude Include="src\Environment\Modules\Register.hpp" />
+    <ClInclude Include="src\Environment\Modules\Signal.hpp" />
+    <ClInclude Include="src\Execution\OurClosures.hpp" />
+    <ClInclude Include="src\Execution\Resume.hpp" />
+    <ClInclude Include="src\Environment\Modules\Console.hpp" />
+    <ClInclude Include="src\Environment\Modules\Drawing.hpp" />
+    <ClInclude Include="src\Environment\Modules\Raknet.hpp" />
+    <ClInclude Include="src\Environment\Modules\WebSocket.hpp" />
+    <ClInclude Include="src\core\WebSocketClient.hpp" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\Allocator.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\Ast.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\Confusables.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\Cst.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\Lexer.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\Location.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\ParseOptions.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\Parser.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\ParseResult.h" />
+    <ClInclude Include="src\Roblox\Luau\Ast\include\Luau\PrettyPrinter.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\include\Luau\BytecodeBuilder.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\include\Luau\BytecodeCallInliner.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\include\Luau\BytecodeDump.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\include\Luau\BytecodeGraph.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\include\Luau\BytecodeOps.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\include\Luau\BytecodeValidation.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\include\Luau\Sccp.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\src\BytecodeGraphParser.h" />
+    <ClInclude Include="src\Roblox\Luau\Bytecode\src\BytecodeGraphSerializer.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\Bytecode.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\BytecodeUtils.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\BytecodeWire.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\Common.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\DenseHash.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\ExperimentalFlags.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\HashUtil.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\InsertionOrderedMap.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\ScopedSeenSet.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\SmallVector.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\StringUtils.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\TimeTrace.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\Variant.h" />
+    <ClInclude Include="src\Roblox\Luau\Common\include\Luau\VecDeque.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\include\luacode.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\include\Luau\Compiler.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\BuiltinFolding.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\Builtins.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\ConstantFolding.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\CostModel.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\TableShape.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\Types.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\Utils.h" />
+    <ClInclude Include="src\Roblox\Luau\Compiler\src\ValueTracking.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\include\lua.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\include\luaconf.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\include\lualib.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lapi.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lbuffer.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lbuiltins.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lbytecode.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lclass.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lcommon.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\ldebug.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\ldo.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lfunc.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lgc.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lmem.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lnumutils.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lobject.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lstate.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lstring.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\ltable.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\ltm.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\ludata.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lvector.h" />
+    <ClInclude Include="src\Roblox\Luau\VM\src\lvm.h" />
+    <ClInclude Include="src\Roblox\Render\Overlay.hpp" />
+    <ClInclude Include="vendor\include\Roblox\Update\Luau\Flags.h" />
+    <ClInclude Include="vendor\src\stb\stb_image.h" />
+    <ClInclude Include="vendor\src\imgui\imconfig.h" />
+    <ClInclude Include="vendor\src\imgui\imgui.h" />
+    <ClInclude Include="vendor\src\imgui\imgui_internal.h" />
+    <ClInclude Include="vendor\src\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="vendor\src\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="vendor\src\imgui\imstb_rectpack.h" />
+    <ClInclude Include="vendor\src\imgui\imstb_textedit.h" />
+    <ClInclude Include="vendor\src\imgui\imstb_truetype.h" />
+    <ClInclude Include="vendor\src\imgui\fonts.hpp" />
+    <ClInclude Include="src\Environment\Modules\Input.hpp" />
+    <ClInclude Include="src\Execution\Execution.hpp" />
+    <ClInclude Include="src\Environment\Environment.hpp" />
+    <ClInclude Include="src\core\Utils.hpp" />
+    <ClInclude Include="src\Environment\Modules\Debug.hpp" />
+    <ClInclude Include="src\Environment\Modules\Env.hpp" />
+    <ClInclude Include="src\Environment\Modules\File.hpp" />
+    <ClInclude Include="src\Environment\Modules\FileDialog.hpp" />
+    <ClInclude Include="src\Environment\Modules\Instances.hpp" />
+    <ClInclude Include="src\Environment\Modules\Reflection.hpp" />
+    <ClInclude Include="src\Environment\Modules\Closure.hpp" />
+    <ClInclude Include="src\Environment\Modules\Http.hpp" />
+    <ClInclude Include="src\core\Fingerprint.hpp" />
+    <ClInclude Include="src\core\HttpClient.hpp" />
+    <ClInclude Include="src\Execution\Yielder.hpp" />
+    <ClInclude Include="src\Environment\Hooks.hpp" />
+    <ClInclude Include="src\Environment\Modules\Scripting.hpp" />
+    <ClInclude Include="src\Roblox\Classes\Instance.hpp" />
+    <ClInclude Include="src\Roblox\Engine\DataModelResolver.hpp" />
+    <ClInclude Include="src\Roblox\Engine\Actors.hpp" />
+    <ClInclude Include="src\Roblox\Engine\TaskScheduler.hpp" />
+    <ClInclude Include="src\Roblox\Engine\Raknet.hpp" />
+    <ClInclude Include="src\Roblox\Luau\Decompiler\DecompilerAst.h" />
+    <ClInclude Include="src\Roblox\Luau\Decompiler\bytecode.h" />
+    <ClInclude Include="src\Roblox\Luau\Decompiler\decompile.h" />
+    <ClInclude Include="src\Roblox\Luau\Decompiler\disasm.h" />
+    <ClInclude Include="src\Roblox\Luau\Decompiler\opcodes.h" />
+    <ClInclude Include="src\Roblox\Luau\Decompiler\opdecode.h" />
+    <ClInclude Include="src\Roblox\Teleport\TeleportHandler.hpp" />
+    <ClInclude Include="vendor\include\Roblox\Update\Client\Addresses.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Client\Definitions.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Client\Offsets.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Client\ReflectionTypes.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Client\Structs.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Client\Typedefs.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Client\UDataTags.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\EncTemplate.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Luau\Addresses.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Luau\Encryptions.h" />
+    <ClInclude Include="vendor\include\Roblox\Update\Luau\RegFreeBypass.h" />
+    <ClInclude Include="vendor\include\Threading\pool.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="vendor\include\Roblox\Update\Luau\Note.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="CLAUDE.md" />
+    <None Include="Velocity Internal V3.slnx" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
