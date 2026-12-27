@@ -32,9 +32,12 @@ jobs:
           BRANCH = os.environ["GH_BRANCH"]
           ROOT   = Path.cwd()
 
-          MAX_PER_CAT = 3000
-          MAX_DIRS    = 2000
+          # No caps — list every file and directory.
+          # Only skip .git internals (they are VCS metadata, not repo content).
+          SKIP_DIRS = {".git"}
 
+          # Categories are purely for readability; any file not matched
+          # falls into OTHER and is still listed.
           CATEGORIES = [
               ("CONFIG",   {".cfg", ".godot", ".json", ".xml", ".gradle",
                             ".properties", ".manifest", ".pro", ".toml",
@@ -50,27 +53,9 @@ jobs:
               "project.godot", "export_presets.cfg",
               "Makefile", "Dockerfile", "AndroidManifest.xml",
           }
-          SKIP_DIRS = {
-              ".git", ".godot", "node_modules", "__pycache__",
-              ".venv", "venv", ".gradle", ".idea", ".vscode",
-          }
-          SKIP_EXT = {
-              ".import", ".uid",
-              ".png", ".jpg", ".jpeg", ".webp", ".svg", ".ico",
-              ".ogg", ".wav", ".mp3", ".flac", ".mp4", ".webm", ".ogv",
-              ".ttf", ".otf", ".woff", ".woff2",
-              ".so", ".dll", ".dex", ".apk", ".aab", ".jar", ".zip",
-              ".7z", ".gz", ".tar", ".rar",
-              ".bin", ".dat", ".pak", ".res", ".scn", ".pck",
-              ".log", ".lock", ".map",
-              ".exe", ".dmg", ".iso",
-          }
 
           def is_skipped(rel: Path) -> bool:
-              for part in rel.parts:
-                  if part in SKIP_DIRS:
-                      return True
-              return rel.suffix.lower() in SKIP_EXT
+              return any(part in SKIP_DIRS for part in rel.parts)
 
           def cat_of(rel: Path) -> str:
               if rel.name in SPECIAL_NAMES:
@@ -106,16 +91,17 @@ jobs:
               elif p.is_dir():
                   dirs.append(rel)
 
+          total = sum(len(v) for v in files_by_cat.values())
+
           out = []
           out.append("# FILE_LISTING.txt")
           out.append(f"# Repo:    {REPO}")
           out.append(f"# Branch:  {BRANCH}")
           out.append(f"# Server:  {SERVER}")
           out.append("")
-          total = sum(len(v) for v in files_by_cat.values())
           out.append("## Summary")
-          out.append(f"Relevant files: {total}")
-          out.append(f"Directories:    {len(dirs)}")
+          out.append(f"Total files:  {total}")
+          out.append(f"Directories:  {len(dirs)}")
           out.append("")
           for name in ["CONFIG", "SCRIPT", "SCENE",
                        "RESOURCE", "DOC", "OTHER"]:
@@ -134,22 +120,18 @@ jobs:
               out.append("")
               out.append(f"## {name} ({len(items)})")
               out.append("")
-              for rel, size in items[:MAX_PER_CAT]:
+              for rel, size in items:
                   out.append(f"{size:>10}  {rel.as_posix()}  {url_for(rel)}")
-              if len(items) > MAX_PER_CAT:
-                  out.append(f"  ... {len(items) - MAX_PER_CAT} more "
-                             f"(capped at {MAX_PER_CAT})")
 
           out.append("")
           out.append(f"## Directories ({len(dirs)})")
           out.append("")
-          for d in dirs[:MAX_DIRS]:
+          for d in dirs:
               out.append(f"  {d.as_posix()}  {url_for(d, is_dir=True)}")
-          if len(dirs) > MAX_DIRS:
-              out.append(f"  ... {len(dirs) - MAX_DIRS} more")
 
           Path("FILE_LISTING.txt").write_text("\n".join(out) + "\n")
-          print(f"Wrote FILE_LISTING.txt: {len(out)} lines")
+          print(f"Wrote FILE_LISTING.txt: {len(out)} lines, "
+                f"{total} files, {len(dirs)} dirs")
           PY
 
       - name: Commit FILE_LISTING.txt
