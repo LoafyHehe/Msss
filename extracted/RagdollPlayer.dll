@@ -1,0 +1,66 @@
+// Detected .NET Language Dialect: C# (.NET IL)
+
+// ByteLab .NET Managed Assembly Summary (PE/CLI)
+// Assembly    : RagdollPlayer v1.3.0.0
+// CLR Version : v4.0.30319
+// Arch / Mode : x86 (32-bit / AnyCPU) • Windows Console
+// Metadata    : Streams #~, #Strings, #US, #GUID, #Blob
+// Types Found : 5 managed class/struct/enum definitions
+
+// PE Sections (3):
+//   .text      VA=0x002000 RawOff=0x000200 RawSize=10240
+//   .rsrc      VA=0x006000 RawOff=0x002A00 RawSize=1024
+//   .reloc     VA=0x008000 RawOff=0x002E00 RawSize=512
+
+// Referenced .NET Assemblies (9):
+//   using System.Runtime v6.0.0.0
+//   using MelonLoader v0.6.4.0
+//   using Il2CppSLZ.Marrow v0.0.0.0
+//   using 0Harmony v2.10.2.0
+//   using BoneLib v3.1.0.0
+//   using System.Collections v6.0.0.0
+//   using Il2CppInterop.Runtime v1.4.5.0
+//   using UnityEngine.CoreModule v0.0.0.0
+//   using Assembly-CSharp v1.0.0.0
+
+// Imported Native DLLs (1):
+//   import "mscoree.dll"
+
+// Reconstructed C# Types (select any .cs file in Explorer for full CIL decompilation):
+//   RagdollPlayer.FootstepSFXPatches (1 methods, 0 fields)
+//   RagdollPlayer.RagdollPlayerMod (45 methods, 20 fields)
+//   RagdollMode (0 methods, 3 fields)
+//   RagdollBinding (0 methods, 3 fields)
+//   RagdollHand (0 methods, 3 fields)
+
+// Interesting String Hints (30):
+//   "!This program cannot be run in DOS mode."
+//   ".text"
+//   "`.rsrc"
+//   "@.reloc"
+//   "*BSJB"
+//   "v4.0.30319"
+//   "#Strings"
+//   "#GUID"
+//   "#Blob"
+//   "Il2CppArrayBase`1"
+//   "Action`1"
+//   "List`1"
+//   "Il2CppReferenceArray`1"
+//   "MelonPreferences_Entry`1"
+//   "Vector3"
+//   "<Module>"
+//   "DOUBLE_TAP_B"
+//   "LEFT_HAND"
+//   "RIGHT_HAND"
+//   "ARM_CONTROL"
+//   "THUMBSTICK_PRESS"
+//   "FootstepSFX"
+//   "value__"
+//   "Il2CppSLZ.Bonelab"
+//   "BoneLib"
+//   "HarmonyLib"
+//   "ShutdownLimb"
+//   "PhysLimb"
+//   "System.Collections.Generic"
+//   "add_OnLevelLoaded"
