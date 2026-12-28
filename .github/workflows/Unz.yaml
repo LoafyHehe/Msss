@@ -14,14 +14,16 @@ permissions:
 jobs:
   unzip:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout Main Branch
         uses: actions/checkout@v4
+        timeout-minutes: 5
         with:
           ref: main
-          lfs: true
-          fetch-depth: 0
+          fetch-depth: 1
+          lfs: false
 
       - name: Install Dependencies
         run: |
@@ -29,8 +31,9 @@ jobs:
           sudo apt-get install -y unzip
 
       - name: Download ZIP from MediaFire
+        timeout-minutes: 5
         run: |
-          curl -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
+          curl -L --max-time 120 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
             -o CXSrc.zip \
             "https://download939.mediafire.com/69zv9f7fnxug8RECJf1ck9p4XiqrUoXIKhHbzG5V1CI5mkoJc3Snrh0W76M6JQaX0_rCXRVOGjMpmJi1x_kodyQcwZLRign1ntwVpxzEdFLk0egjAFVlm3L2tIS3aFWFnrkk1DdWOA_E9BnwqyB-orh4VId3m-N14bp8FYFwmhE/hr0evc5r5p7w9jj/CXSrc.zip"
 
@@ -46,7 +49,6 @@ jobs:
             exit 1
           fi
           unzip -t CXSrc.zip
-          # Delete any previous extraction so stale files don't survive
           rm -rf "Blood Redux"
           mkdir -p "Blood Redux"
           unzip -o CXSrc.zip -d "Blood Redux"
@@ -60,9 +62,7 @@ jobs:
       - name: Upload Extracted Files in 20MB Batches
         run: |
           python3 << 'PYTHON'
-          import os
-          import sys
-          import subprocess
+          import os, sys, subprocess
 
           folder = "Blood Redux"
           max_size = 20 * 1024 * 1024
@@ -73,76 +73,70 @@ jobs:
               for filename in sorted(filenames):
                   files.append(os.path.join(root, filename))
 
-          batch = []
-          batch_size = 0
-          batch_number = 1
+          batch, batch_size, batch_number = [], 0, 1
 
           def commit_batch(batch, number):
-              if not batch:
-                  return
+              if not batch: return
               print(f"Committing batch {number}: {len(batch)} files")
-              subprocess.run(["git", "add", "--"] + batch, check=True)
+              subprocess.run(["git", "add", "--"] + batch, check=True, timeout=120)
               if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
                   subprocess.run(
-                      ["git", "commit", "-m",
-                       f"Upload extracted files - batch {number}"],
-                      check=True
+                      ["git", "commit", "-m", f"Upload extracted files - batch {number}"],
+                      check=True, timeout=120
                   )
-              else:
-                  print(f"Batch {number}: no changes to commit")
 
-          # Build all batches and commit them locally, do NOT push yet
           for path in files:
               size = os.path.getsize(path)
               if batch and batch_size + size > max_size:
                   commit_batch(batch, batch_number)
                   batch_number += 1
-                  batch = []
-                  batch_size = 0
+                  batch, batch_size = [], 0
               batch.append(path)
               batch_size += size
-
           commit_batch(batch, batch_number)
 
-          # Push all commits at once, with retry + rebase on race conditions
           for attempt in range(5):
               print(f"--- Push attempt {attempt + 1} ---")
-              result = subprocess.run(
-                  ["git", "push", "origin", "HEAD:main"],
-                  capture_output=True, text=True
-              )
-              if result.returncode == 0:
+              try:
+                  result = subprocess.run(
+                      ["git", "push", "origin", "HEAD:main"],
+                      capture_output=True, text=True, timeout=300
+                  )
+              except subprocess.TimeoutExpired:
+                  print("Push timed out; will retry after rebase.")
+                  result = None
+
+              if result is not None and result.returncode == 0:
                   print("All batches pushed successfully!")
                   sys.exit(0)
 
-              print(f"Push failed: {result.stderr[:1500]}")
+              if result is not None:
+                  print(f"Push failed: {result.stderr[:1500]}")
 
               if attempt == 4:
                   break
 
               print("Fetching latest remote main and rebasing...")
-              subprocess.run(["git", "fetch", "origin", "main"], check=True)
+              subprocess.run(
+                  ["git", "fetch", "origin", "main"],
+                  check=True, timeout=120
+              )
 
               rebase = subprocess.run(
                   ["git", "rebase", "origin/main"],
-                  capture_output=True, text=True
+                  capture_output=True, text=True, timeout=120
               )
               if rebase.returncode != 0:
                   print(f"Rebase failed: {rebase.stderr[:1000]}")
-                  print("Aborting rebase and falling back to soft-reset + re-commit...")
                   subprocess.run(["git", "rebase", "--abort"], check=False)
-
-                  # Move HEAD to latest remote main, keeping working tree
-                  subprocess.run(["git", "reset", "--soft", "origin/main"], check=True)
-                  # Re-stage everything in Blood Redux (adds new, updates modified, deletes removed)
-                  subprocess.run(["git", "add", "-A", "Blood Redux"], check=True)
+                  subprocess.run(["git", "reset", "--soft", "origin/main"], check=True, timeout=120)
+                  subprocess.run(["git", "add", "-A", "Blood Redux"], check=True, timeout=120)
                   if subprocess.run(
                       ["git", "diff", "--cached", "--quiet"]
                   ).returncode != 0:
                       subprocess.run(
-                          ["git", "commit", "-m",
-                           "Upload extracted files (retry after race)"],
-                          check=True
+                          ["git", "commit", "-m", "Upload extracted files (retry after race)"],
+                          check=True, timeout=120
                       )
 
           print("ERROR: Push failed after 5 attempts")
