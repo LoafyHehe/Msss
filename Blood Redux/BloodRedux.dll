@@ -1,0 +1,115 @@
+// Detected .NET Language Dialect: C# (.NET IL)
+
+// ByteLab .NET Managed Assembly Summary (PE/CLI)
+// Assembly    : BloodRedux v0.0.0.0
+// CLR Version : v4.0.30319
+// Arch / Mode : x86 (32-bit / AnyCPU) • Windows Console
+// Metadata    : Streams #~, #Strings, #US, #GUID, #Blob
+// Types Found : 53 managed class/struct/enum definitions
+
+// PE Sections (3):
+//   .text      VA=0x002000 RawOff=0x000200 RawSize=67584
+//   .rsrc      VA=0x014000 RawOff=0x010A00 RawSize=1024
+//   .reloc     VA=0x016000 RawOff=0x010E00 RawSize=512
+
+// Referenced .NET Assemblies (13):
+//   using System.Runtime v6.0.0.0
+//   using MelonLoader v0.7.3.0
+//   using Il2CppInterop.Runtime v1.5.1.0
+//   using UnityEngine.CoreModule v0.0.0.0
+//   using System.Collections v6.0.0.0
+//   using UnityEngine.PhysicsModule v0.0.0.0
+//   using LabFusion v1.14.3.0
+//   using System.Console v6.0.0.0
+//   using BoneLib v3.2.2.0
+//   using 0Harmony v2.10.2.0
+//   using Il2CppSLZ.Marrow v0.0.0.0
+//   using System.Threading v6.0.0.0
+//   using System.Linq v6.0.0.0
+
+// Imported Native DLLs (1):
+//   import "mscoree.dll"
+
+// Reconstructed C# Types (select any .cs file in Explorer for full CIL decompilation):
+//   Microsoft.CodeAnalysis.EmbeddedAttribute (1 methods, 0 fields)
+//   System.Runtime.CompilerServices.RefSafetyRulesAttribute (1 methods, 1 fields)
+//   BloodRedux.Rng (3 methods, 1 fields)
+//   BloodRedux.CellGen (14 methods, 46 fields)
+//   BloodRedux.Atlas (2 methods, 11 fields)
+//   BloodRedux.Pal (6 methods, 7 fields)
+//   BloodRedux.Perf (9 methods, 3 fields)
+//   BloodRedux.BloodManager (14 methods, 9 fields)
+//   BloodRedux.Impacts (4 methods, 3 fields)
+//   BloodRedux.QualityLevel (0 methods, 6 fields)
+//   BloodRedux.StainRes (0 methods, 4 fields)
+//   BloodRedux.P (0 methods, 37 fields)
+//   BloodRedux.K (0 methods, 4 fields)
+//   BloodRedux.Def (2 methods, 13 fields)
+//   BloodRedux.Cfg (16 methods, 9 fields)
+//   BloodRedux.ColInfo (2 methods, 5 fields)
+//   BloodRedux.ColCache (5 methods, 3 fields)
+//   BloodRedux.Dec (1 methods, 16 fields)
+//   BloodRedux.Decals (16 methods, 23 fields)
+//   BloodRedux.Drops (9 methods, 18 fields)
+//   BloodRedux.FusionBridge (3 methods, 2 fields)
+//   BloodRedux.BloodModule (7 methods, 0 fields)
+//   BloodRedux.BloodHitData (3 methods, 12 fields)
+//   BloodRedux.BloodHitMessage (2 methods, 0 fields)
+//   BloodRedux.Main (5 methods, 1 fields)
+//   BloodRedux.OnOff (0 methods, 3 fields)
+//   BloodRedux.Menu (8 methods, 10 fields)
+//   BloodRedux.Net (1 methods, 0 fields)
+//   BloodRedux.Patches (6 methods, 3 fields)
+//   BloodRedux.Settings (14 methods, 1 fields)
+//   BloodRedux.Pool (1 methods, 13 fields)
+//   BloodRedux.Pools (5 methods, 2 fields)
+//   BloodRedux.Run (1 methods, 17 fields)
+//   BloodRedux.Runs (5 methods, 2 fields)
+//   BloodRedux.U (27 methods, 11 fields)
+//   BloodRedux.Npc (3 methods, 8 fields)
+//   BloodRedux.Wound (1 methods, 16 fields)
+//   BloodRedux.Wounds (20 methods, 4 fields)
+//   <PrivateImplementationDetails> (0 methods, 1 fields)
+//   Recent (0 methods, 4 fields)
+//   Particle (0 methods, 11 fields)
+//   <>O (0 methods, 1 fields)
+//   <>O (0 methods, 1 fields)
+//   <>c (3 methods, 2 fields)
+//   <>O (0 methods, 3 fields)
+//   <>c (10 methods, 9 fields)
+//   <>c__DisplayClass10_0 (4 methods, 1 fields)
+//   <>c__DisplayClass10_1 (2 methods, 2 fields)
+//   <>c__DisplayClass10_2 (2 methods, 2 fields)
+//   <>c__DisplayClass10_3 (2 methods, 3 fields)
+
+// Interesting String Hints (30):
+//   "!This program cannot be run in DOS mode."
+//   ".text"
+//   "`.rsrc"
+//   "@.reloc"
+//   "@@ZiX\"R"
+//   "@ZiX}"
+//   "@@ZiX\""
+//   "L=Y}."
+//   "\"fff?}*"
+//   "#=Y}."
+//   "L?\"fff?\""
+//   "Q8>}/"
+//   "=\"33s?"
+//   "\"333?Z[("
+//   "L=XZXZ"
+//   "L?Z[("
+//   "YZ\"33s?Z"
+//   "ZYZ\"H"
+//   "=Z\"33"
+//   "Q8=s4"
+//   "Q8=\"o"
+//   "Ga?Z("
+//   "?4&~C"
+//   "\"fff?2"
+//   ">4a~Q"
+//   ".>ZXZ\"33s?\""
+//   "\"fff?\""
+//   "p=?6\"
+//   ">4v~P"
+//   "Y?ZA["
