@@ -1,0 +1,115 @@
+// Detected .NET Language Dialect: C# (.NET IL)
+
+// ByteLab .NET Managed Assembly Summary (PE/CLI)
+// Assembly    : MadnessBlood v0.0.0.0
+// CLR Version : v4.0.30319
+// Arch / Mode : x86 (32-bit / AnyCPU) • Windows Console
+// Metadata    : Streams #~, #Strings, #US, #GUID, #Blob
+// Types Found : 71 managed class/struct/enum definitions
+
+// PE Sections (3):
+//   .text      VA=0x002000 RawOff=0x000200 RawSize=535040
+//   .rsrc      VA=0x086000 RawOff=0x082C00 RawSize=1024
+//   .reloc     VA=0x088000 RawOff=0x083000 RawSize=512
+
+// Referenced .NET Assemblies (13):
+//   using System.Runtime v6.0.0.0
+//   using MelonLoader v0.6.5.0
+//   using System.Collections v6.0.0.0
+//   using UnityEngine.CoreModule v0.0.0.0
+//   using UnityEngine.PhysicsModule v0.0.0.0
+//   using Il2CppSLZ.Marrow v0.0.0.0
+//   using Il2CppInterop.Runtime v1.4.6.0
+//   using System.IO.Compression v6.0.0.0
+//   using 0Harmony v2.10.2.0
+//   using Assembly-CSharp v1.0.0.0
+//   using UnityEngine.ParticleSystemModule v0.0.0.0
+//   using BoneLib v3.2.2.0
+//   using UnityEngine.InputLegacyModule v0.0.0.0
+
+// Imported Native DLLs (1):
+//   import "mscoree.dll"
+
+// Reconstructed C# Types (select any .cs file in Explorer for full CIL decompilation):
+//   Microsoft.CodeAnalysis.EmbeddedAttribute (1 methods, 0 fields)
+//   System.Runtime.CompilerServices.RefSafetyRulesAttribute (1 methods, 1 fields)
+//   BetterBlood.BloodColors (8 methods, 2 fields)
+//   BetterBlood.BloodMaterials (24 methods, 17 fields)
+//   BetterBlood.BloodMenu (7 methods, 3 fields)
+//   BetterBlood.Droplet (0 methods, 15 fields)
+//   BetterBlood.Wound (1 methods, 23 fields)
+//   BetterBlood.BloodHit (0 methods, 11 fields)
+//   BetterBlood.Jet (1 methods, 18 fields)
+//   BetterBlood.BloodSystem (42 methods, 37 fields)
+//   BetterBlood.BloodTextures (27 methods, 25 fields)
+//   BetterBlood.Core (10 methods, 3 fields)
+//   BetterBlood.DropletRenderer (11 methods, 30 fields)
+//   BetterBlood.LightSampler (4 methods, 4 fields)
+//   BetterBlood.Settings (2 methods, 39 fields)
+//   BetterBlood.SplatMesh (24 methods, 7 fields)
+//   BetterBlood.BakedStain (1 methods, 10 fields)
+//   BetterBlood.StainBatch (1 methods, 18 fields)
+//   BetterBlood.StainBatches (21 methods, 10 fields)
+//   BetterBlood.StainKind (0 methods, 4 fields)
+//   BetterBlood.Stain (1 methods, 37 fields)
+//   BetterBlood.StainManager (39 methods, 33 fields)
+//   BetterBlood.SurfaceKind (0 methods, 4 fields)
+//   BetterBlood.Surfaces (4 methods, 2 fields)
+//   BetterBlood.Patches.HitBridge (6 methods, 5 fields)
+//   BetterBlood.Patches.NpcDamagePatch (2 methods, 0 fields)
+//   BetterBlood.Patches.HealthDamagePatch (1 methods, 0 fields)
+//   BetterBlood.Patches.PlayerDamagePatch (1 methods, 0 fields)
+//   BetterBlood.Patches.RigReceiverPatch (2 methods, 0 fields)
+//   BetterBlood.Patches.EnemyDamagePatch (1 methods, 0 fields)
+//   BetterBlood.Patches.ImpactBridge (7 methods, 3 fields)
+//   BetterBlood.Patches.NpcImpactPatch (1 methods, 0 fields)
+//   BetterBlood.Patches.RigImpactPatch (1 methods, 0 fields)
+//   BetterBlood.Patches.VanillaBlood (10 methods, 7 fields)
+//   BetterBlood.Patches.ImpactReceivePatch (1 methods, 0 fields)
+//   BetterBlood.Patches.PooleeSpawnPatch (1 methods, 0 fields)
+//   BetterBlood.Patches.SplatterPatch (1 methods, 0 fields)
+//   BetterBlood.FastMath.V3 (34 methods, 11 fields)
+//   BetterBlood.FastMath.V2 (17 methods, 8 fields)
+//   BetterBlood.FastMath.Col (12 methods, 7 fields)
+//   BetterBlood.FastMath.MathfM (39 methods, 5 fields)
+//   BetterBlood.FastMath.Rng (8 methods, 2 fields)
+//   BetterBlood.FastMath.RectM (6 methods, 4 fields)
+//   <PrivateImplementationDetails> (0 methods, 2 fields)
+//   <>O (0 methods, 3 fields)
+//   <>c (36 methods, 35 fields)
+//   <>c (5 methods, 2 fields)
+//   <>c__DisplayClass51_0 (2 methods, 1 fields)
+//   <>c__DisplayClass54_0 (2 methods, 1 fields)
+//   Shape (0 methods, 4 fields)
+
+// Interesting String Hints (30):
+//   "!This program cannot be run in DOS mode."
+//   ".text"
+//   "`.rsrc"
+//   "@.reloc"
+//   "?Z\"333?\""
+//   "HB[*F("
+//   "\"fff?("
+//   "Z\"333@"
+//   "\"fff?"
+//   "Z\"ff&@"
+//   "Q8>Xo"
+//   ";\"B`e;"
+//   "@@[(L"
+//   "\"fff?\"ff"
+//   "\"fff?\""
+//   "ZX\"RI"
+//   ",X\"33"
+//   "ZX\"33"
+//   "\"fff?o"
+//   ",=\"fff?"
+//   "@@[(K"
+//   "@AZ(L"
+//   "[Y\"333?(\"
+//   "[\"333?\"ff"
+//   "?ZX\"ff"
+//   "<\"B`e<(r"
+//   "Y?\"33"
+//   "\"X94<+"
+//   "Z4X~k"
+//   "\"333?Z(q"

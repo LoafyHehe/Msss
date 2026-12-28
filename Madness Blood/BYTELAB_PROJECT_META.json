@@ -1,0 +1,37 @@
+{
+    "projectId": "dc34cdfb-f0c",
+    "name": "MadnessBlood.dll",
+    "packageName": "MadnessBlood",
+    "versionName": "0.0.0.0",
+    "sha256": "9b7a5109ead8ce5cdb2a0ad4f5f8e2b19f4b52a8d78d4c5ebba9719e8f53a3a8",
+    "fileSizeBytes": 537088,
+    "primaryLanguage": "C# (.NET IL)",
+    "languageScores": {
+        "C# (.NET IL)": 0.97
+    },
+    "primaryFramework": ".NET / C# Assembly",
+    "detectedFrameworks": [
+        ".NET / C# Assembly"
+    ],
+    "isUnityIl2Cpp": null,
+    "dexFiles": [],
+    "abis": [],
+    "manifestPermissions": [],
+    "confidence": {
+        "overallScore": 0.81539994,
+        "packageHierarchyScore": 0.9,
+        "frameworkMatchScore": 0.98,
+        "sourceRecoveryScore": 0.84,
+        "resourceClassificationScore": 0.45,
+        "assetExtractionScore": 0.88,
+        "notes": [
+            "Original recovered: 0 • Decompiled: 62 • Metadata: 2 • Binary/Generated: 2",
+            "Reconstructed 62 .NET type(s) from CLR BSJB metadata & CIL bytecode."
+        ]
+    },
+    "corpusVersion": "1.0.0",
+    "evidence": [
+        "1 managed .NET CLR assembly / BSJB metadata table(s) parsed",
+        "Managed CLI/.NET BSJB metadata header verified (.NET / C# Assembly)"
+    ]
+}

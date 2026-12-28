@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>MadnessBlood</AssemblyName>
+    <RootNamespace>Microsoft</RootNamespace>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+
+  <!-- External assembly references recovered from AssemblyRef table -->
+  <ItemGroup>
+    <PackageReference Include="System.Runtime v6.0.0.0" Version="*" />
+    <PackageReference Include="MelonLoader v0.6.5.0" Version="*" />
+    <PackageReference Include="System.Collections v6.0.0.0" Version="*" />
+    <PackageReference Include="UnityEngine.CoreModule v0.0.0.0" Version="*" />
+    <PackageReference Include="UnityEngine.PhysicsModule v0.0.0.0" Version="*" />
+    <PackageReference Include="Il2CppSLZ.Marrow v0.0.0.0" Version="*" />
+    <PackageReference Include="Il2CppInterop.Runtime v1.4.6.0" Version="*" />
+    <PackageReference Include="System.IO.Compression v6.0.0.0" Version="*" />
+    <PackageReference Include="0Harmony v2.10.2.0" Version="*" />
+    <PackageReference Include="Assembly-CSharp v1.0.0.0" Version="*" />
+    <PackageReference Include="UnityEngine.ParticleSystemModule v0.0.0.0" Version="*" />
+    <PackageReference Include="BoneLib v3.2.2.0" Version="*" />
+    <PackageReference Include="UnityEngine.InputLegacyModule v0.0.0.0" Version="*" />
+  </ItemGroup>
+
+</Project>
