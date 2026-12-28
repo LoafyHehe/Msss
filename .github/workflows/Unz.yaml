@@ -35,7 +35,7 @@ jobs:
         run: |
           curl -L --max-time 120 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
             -o CXSrc.zip \
-            "https://download939.mediafire.com/69zv9f7fnxug8RECJf1ck9p4XiqrUoXIKhHbzG5V1CI5mkoJc3Snrh0W76M6JQaX0_rCXRVOGjMpmJi1x_kodyQcwZLRign1ntwVpxzEdFLk0egjAFVlm3L2tIS3aFWFnrkk1DdWOA_E9BnwqyB-orh4VId3m-N14bp8FYFwmhE/hr0evc5r5p7w9jj/CXSrc.zip"
+            "https://download1582.mediafire.com/a5rwmijys8egMjUw713mtnAliLlj4parLZfhXM6Kcm1qYO4lnylcHzXFS7SqcJ3JCXtupa51luti1lsSBL8j9tG-hp1X2eDmG6Pp8f6XtPPC7k2mXBbVET1kfJYn1VW6GMBpNcgeQToOz4zB6kNq7KpfKMI-pQkfFFoKbntkflE/hr0evc5r5p7w9jj/CXSrc.zip"
 
           if [ ! -s "CXSrc.zip" ]; then
             echo "ERROR: Failed to download CXSrc.zip from MediaFire."
@@ -49,9 +49,9 @@ jobs:
             exit 1
           fi
           unzip -t CXSrc.zip
-          rm -rf "Blood Redux"
-          mkdir -p "Blood Redux"
-          unzip -o CXSrc.zip -d "Blood Redux"
+          rm -rf "Madness Blood"
+          mkdir -p "Madness Blood"
+          unzip -o CXSrc.zip -d "Madness Blood"
           echo "Extraction completed!"
 
       - name: Configure Git
@@ -64,7 +64,7 @@ jobs:
           python3 << 'PYTHON'
           import os, sys, subprocess
 
-          folder = "Blood Redux"
+          folder = "Madness Blood"
           max_size = 20 * 1024 * 1024
 
           files = []
@@ -130,7 +130,7 @@ jobs:
                   print(f"Rebase failed: {rebase.stderr[:1000]}")
                   subprocess.run(["git", "rebase", "--abort"], check=False)
                   subprocess.run(["git", "reset", "--soft", "origin/main"], check=True, timeout=120)
-                  subprocess.run(["git", "add", "-A", "Blood Redux"], check=True, timeout=120)
+                  subprocess.run(["git", "add", "-A", "Madness Blood"], check=True, timeout=120)
                   if subprocess.run(
                       ["git", "diff", "--cached", "--quiet"]
                   ).returncode != 0:
