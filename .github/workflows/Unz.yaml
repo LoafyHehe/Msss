@@ -33,7 +33,7 @@ jobs:
         run: |
           curl -L -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
             -o CXSrc.zip \
-            "https://download1472.mediafire.com/cto9ymirvzygeyiBiXwNp6Tek5OgiUga0L6-Y4Cll4kvpUL646rS6CZ6hO1ZNRuBxvbvSey2teR0VT_3Z_Cs-kKQAyfPzgo65jfyoaxwj4oaTmkachFIm6JYOERv_E8BHudD0hWs-F1TYLmP1cmRaejC-5wldNCjx6IUA6tX6J0/hr0evc5r5p7w9jj/CXSrc.zip"
+            "https://download939.mediafire.com/69zv9f7fnxug8RECJf1ck9p4XiqrUoXIKhHbzG5V1CI5mkoJc3Snrh0W76M6JQaX0_rCXRVOGjMpmJi1x_kodyQcwZLRign1ntwVpxzEdFLk0egjAFVlm3L2tIS3aFWFnrkk1DdWOA_E9BnwqyB-orh4VId3m-N14bp8FYFwmhE/hr0evc5r5p7w9jj/CXSrc.zip"
 
           # Fail the job if the download did not produce a real file
           if [ ! -s "CXSrc.zip" ]; then
@@ -49,8 +49,8 @@ jobs:
           fi
 
           unzip -t CXSrc.zip
-          mkdir -p extracted
-          unzip -o CXSrc.zip -d extracted
+          mkdir -p "Blood Redux"
+          unzip -o CXSrc.zip -d "Blood Redux"
 
           echo "Extraction completed!"
 
@@ -65,7 +65,7 @@ jobs:
           import os
           import subprocess
 
-          folder = "extracted"
+          folder = "Blood Redux"
           max_size = 20 * 1024 * 1024
 
           files = []
