@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:horizonos="http://schemas.horizonos/sdk" android:versionCode="526036" android:versionName="0.1.0" android:installLocation="0" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.playgilla.gilla" platformBuildVersionCode="34" platformBuildVersionName="14">
+  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34">
+  </uses-sdk>
+  <supports-screens android:anyDensity="true" android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true">
+  </supports-screens>
+  <queries>
+    <package android:name="com.topjohnwu.magisk">
+    </package>
+    <package android:name="eu.chainfire.supersu">
+    </package>
+    <package android:name="com.koushikdutta.superuser">
+    </package>
+    <package android:name="com.noshufou.android.su">
+    </package>
+    <package android:name="com.kingroot.kinguser">
+    </package>
+    <package android:name="com.kingo.root">
+    </package>
+    <package android:name="com.singularity.magisk">
+    </package>
+    <package android:name="org.matrix.vector.manager">
+    </package>
+    <package android:name="org.lsposed.manager">
+    </package>
+    <package android:name="tir.am.isu">
+    </package>
+    <package android:name="com.sukisu.nova">
+    </package>
+    <package android:name="com.sukisu.ultra">
+    </package>
+    <package android:name="com.resukisu.resukisu">
+    </package>
+    <package android:name="me.weishu.kernelsu">
+    </package>
+    <package android:name="com.rifsxd.ksunext">
+    </package>
+    <package android:name="me.bmax.apatch">
+    </package>
+    <package android:name="com.jamman.horizonx">
+    </package>
+    <package android:name="com.stafa.idspoofer">
+    </package>
+    <package android:name="com.islavikfx.spoof">
+    </package>
+    <package android:name="com.gilla.hwidswitcher">
+    </package>
+    <package android:name="com.lumi.singularity">
+    </package>
+    <package android:name="com.gilla.launcher">
+    </package>
+    <intent>
+      <action android:name="android.intent.action.MAIN">
+      </action>
+      <category android:name="android.intent.category.LAUNCHER">
+      </category>
+    </intent>
+    <package android:name="tv.liv.controlcenter">
+    </package>
+    <provider android:authorities="org.khronos.openxr.runtime_broker;org.khronos.openxr.system_runtime_broker">
+    </provider>
+    <intent>
+      <action android:name="org.khronos.openxr.OpenXRRuntimeService">
+      </action>
+    </intent>
+    <intent>
+      <action android:name="org.khronos.openxr.OpenXRApiLayerService">
+      </action>
+    </intent>
+  </queries>
+  <uses-permission android:name="android.permission.INTERNET">
+  </uses-permission>
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE">
+  </uses-permission>
+  <uses-permission android:name="android.permission.RECORD_AUDIO">
+  </uses-permission>
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS">
+  </uses-permission>
+  <uses-feature android:glEsVersion="0x30000">
+  </uses-feature>
+  <uses-feature android:name="android.hardware.vulkan.version" android:required="false">
+  </uses-feature>
+  <uses-feature android:name="android.hardware.microphone" android:required="false">
+  </uses-feature>
+  <uses-feature android:name="android.hardware.touchscreen" android:required="false">
+  </uses-feature>
+  <uses-feature android:name="android.hardware.touchscreen.multitouch" android:required="false">
+  </uses-feature>
+  <uses-feature android:name="android.hardware.touchscreen.multitouch.distinct" android:required="false">
+  </uses-feature>
+  <horizonos:uses-horizonos-supplement minSupplementVersion="1" name="horizonos-supplement-hzplatformclientcore" targetSupplementVersion="1">
+  </horizonos:uses-horizonos-supplement>
+  <uses-permission android:name="org.khronos.openxr.permission.OPENXR">
+  </uses-permission>
+  <uses-permission android:name="org.khronos.openxr.permission.OPENXR_SYSTEM">
+  </uses-permission>
+  <uses-feature android:name="android.hardware.vr.headtracking" android:required="true" android:version="1">
+  </uses-feature>
+  <application android:label="@0x7f040005" android:icon="@0x7f030000" android:allowBackup="false" android:extractNativeLibs="true" android:appCategory="0" android:enableOnBackInvokedCallback="true">
+    <meta-data android:name="com.oculus.supportedDevices" android:value="quest2|questpro|quest3|quest3s">
+    </meta-data>
+    <provider android:name="com.gilla.guard.GillaObbGuard" android:exported="false" android:authorities="com.playgilla.gilla.gillaobbguard" android:initOrder="1000">
+    </provider>
+    <meta-data android:name="unity.splash-mode" android:value="0">
+    </meta-data>
+    <meta-data android:name="unity.splash-enable" android:value="true">
+    </meta-data>
+    <meta-data android:name="unity.requested-visible-insets" android:value="">
+    </meta-data>
+    <meta-data android:name="unity.system-bars-behavior" android:value="ShowTransientBarsBySwipe">
+    </meta-data>
+    <meta-data android:name="unity.render-outside-safearea" android:value="true">
+    </meta-data>
+    <meta-data android:name="notch.config" android:value="portrait|landscape">
+    </meta-data>
+    <meta-data android:name="unity.auto-report-fully-drawn" android:value="true">
+    </meta-data>
+    <meta-data android:name="unity.strip-engine-code" android:value="true">
+    </meta-data>
+    <meta-data android:name="unity.run-without-focus" android:value="true">
+    </meta-data>
+    <meta-data android:name="unity.auto-set-game-state" android:value="true">
+    </meta-data>
+    <activity android:theme="@0x7f050001" android:name="com.gilla.guard.GillaGameActivity" android:enabled="true" android:exported="true" android:excludeFromRecents="true" android:launchMode="2" android:screenOrientation="0" android:configChanges="0x40003fff" android:hardwareAccelerated="false" android:resizeableActivity="true">
+      <intent-filter>
+        <category android:name="android.intent.category.LAUNCHER">
+        </category>
+        <action android:name="android.intent.action.MAIN">
+        </action>
+        <category android:name="com.oculus.intent.category.VR">
+        </category>
+      </intent-filter>
+      <meta-data android:name="unityplayer.UnityActivity" android:value="true">
+      </meta-data>
+      <meta-data android:name="WindowManagerPreference:FreeformWindowSize" android:value="@0x7f040002">
+      </meta-data>
+      <meta-data android:name="WindowManagerPreference:FreeformWindowOrientation" android:value="@0x7f040000">
+      </meta-data>
+      <meta-data android:name="notch_support" android:value="true">
+      </meta-data>
+      <layout android:minWidth="0x19000" android:minHeight="0x12c00">
+      </layout>
+      <meta-data android:name="com.oculus.vr.focusaware" android:value="true">
+      </meta-data>
+    </activity>
+    <meta-data android:name="com.oculus.ossplash" android:value="true">
+    </meta-data>
+  </application>
+</manifest>

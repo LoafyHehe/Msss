@@ -1,0 +1,73 @@
+{
+    "projectId": "app-com.playgilla.gilla",
+    "name": "Gilla (0.1.0)",
+    "packageName": "com.playgilla.gilla",
+    "versionName": "0.1.0",
+    "sha256": "275eda5a9f5f67c3d66f386ceedc0a480a3003d3b812e078fbf6c4cb1f10ccf6",
+    "fileSizeBytes": 674787591,
+    "primaryLanguage": "Java / Dalvik",
+    "languageScores": {
+        "Java / Dalvik": 0.95,
+        "C# (Unity)": 0.94,
+        "C / C++ (ELF)": 0.83
+    },
+    "primaryFramework": "Unity (IL2CPP)",
+    "detectedFrameworks": [
+        "Unity (IL2CPP)",
+        "Native C++ (NDK)",
+        "Unity (Mono)",
+        "Java Android"
+    ],
+    "isUnityIl2Cpp": true,
+    "dexFiles": [
+        {
+            "dexEntryName": "classes.dex",
+            "version": "039",
+            "fileSizeBytes": 240380,
+            "stringCount": 2914,
+            "typeCount": 637,
+            "protoCount": 719,
+            "fieldCount": 763,
+            "methodCount": 2246,
+            "classCount": 267,
+            "kotlinAnnotatedCount": 0,
+            "composeClassCount": 0
+        }
+    ],
+    "abis": [
+        "arm64-v8a"
+    ],
+    "manifestPermissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "org.khronos.openxr.permission.OPENXR",
+        "org.khronos.openxr.permission.OPENXR_SYSTEM"
+    ],
+    "confidence": {
+        "overallScore": 0.8196,
+        "packageHierarchyScore": 0.9,
+        "frameworkMatchScore": 0.99,
+        "sourceRecoveryScore": 0.65999997,
+        "resourceClassificationScore": 0.68,
+        "assetExtractionScore": 0.96,
+        "notes": [
+            "Original recovered: 82 • Decompiled: 271 • Metadata: 6 • Binary/Generated: 18",
+            "Unity IL2CPP strips C# IL bodies into native machine code; metadata headers only.",
+            "Native .so ELF symbols and JNI entrypoints are inspected honestly without fabricating C++ bodies.",
+            "Original comments, local variable names, and exact source formatting were stripped during compilation."
+        ]
+    },
+    "corpusVersion": "1.0.0",
+    "evidence": [
+        "1 DEX file(s) with 267 indexed class defs",
+        "Detected Unity IL2CPP metadata",
+        "17 native .so library(s) across arm64-v8a",
+        "IL2CPP binary / global-metadata.dat detected",
+        "Corpus match [fp-java-android]: 0 path / 1 symbol marker(s)",
+        "Corpus match [fp-unity-il2cpp]: 3 path / 1 symbol marker(s)",
+        "Corpus match [fp-unity-mono]: 1 path / 0 symbol marker(s)",
+        "Corpus match [fp-native-cpp]: 2 path / 1 symbol marker(s)"
+    ]
+}
