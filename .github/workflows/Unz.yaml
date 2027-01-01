@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
   push:
     branches:
-- main
+      - main
     paths:
-- 'CXSrc.zip'
+      - 'CXSrc.zip'
 
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 15
 
     steps:
-- name: Checkout Main Branch
+      - name: Checkout Main Branch
         uses: actions/checkout@v4
         timeout-minutes: 5
         with:
@@ -25,12 +25,12 @@ jobs:
           fetch-depth: 1
           lfs: false
 
-- name: Install Dependencies
+      - name: Install Dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y unzip
 
-- name: Download ZIP from MediaFire
+      - name: Download ZIP from MediaFire
         timeout-minutes: 5
         run: |
           curl -L --max-time 120 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
@@ -42,7 +42,7 @@ jobs:
             exit 1
           fi
 
-- name: Validate and Extract ZIP
+      - name: Validate and Extract ZIP
         run: |
           if [ ! -f "CXSrc.zip" ]; then
             echo "ERROR: CXSrc.zip not found!"
@@ -54,12 +54,12 @@ jobs:
           unzip -o CXSrc.zip -d "gila"
           echo "Extraction completed!"
 
-- name: Configure Git
+      - name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-- name: Upload Extracted Files in 20MB Batches
+      - name: Upload Extracted Files in 20MB Batches
         run: |
           python3 << 'PYTHON'
           import os, sys, subprocess
