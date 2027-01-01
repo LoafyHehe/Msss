@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - main
+- main
     paths:
-      - 'CXSrc.zip'
+- 'CXSrc.zip'
 
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 15
 
     steps:
-      - name: Checkout Main Branch
+- name: Checkout Main Branch
         uses: actions/checkout@v4
         timeout-minutes: 5
         with:
@@ -25,120 +25,44 @@ jobs:
           fetch-depth: 1
           lfs: false
 
-      - name: Install Dependencies
+- name: Install Dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y unzip
 
-      - name: Download ZIP from MediaFire
+- name: Download ZIP from MediaFire
         timeout-minutes: 5
         run: |
           curl -L --max-time 120 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36" \
             -o CXSrc.zip \
-            "https://download1582.mediafire.com/a5rwmijys8egMjUw713mtnAliLlj4parLZfhXM6Kcm1qYO4lnylcHzXFS7SqcJ3JCXtupa51luti1lsSBL8j9tG-hp1X2eDmG6Pp8f6XtPPC7k2mXBbVET1kfJYn1VW6GMBpNcgeQToOz4zB6kNq7KpfKMI-pQkfFFoKbntkflE/hr0evc5r5p7w9jj/CXSrc.zip"
+            "https://download1980.mediafire.com/4xdqou5v7s1gqm_KeFYCgMVWoiV-Rtx6BRWqvcGwmkmcvY1pBW0DHCGbXpyWCPxZvFnvAfYP3xr5njddnI9xoNWH0C-ws7cKt1s6m480BHKDP5US7MJF1duIgii8DdX_9FRMZvc4ZRPLR_3NRN0i5_7VXB1wLJI8hyD3JbSaXkg/hr0evc5r5p7w9jj/CXSrc.zip"
 
           if [ ! -s "CXSrc.zip" ]; then
             echo "ERROR: Failed to download CXSrc.zip from MediaFire."
             exit 1
           fi
 
-      - name: Validate and Extract ZIP
+- name: Validate and Extract ZIP
         run: |
           if [ ! -f "CXSrc.zip" ]; then
             echo "ERROR: CXSrc.zip not found!"
             exit 1
           fi
           unzip -t CXSrc.zip
-          rm -rf "Madness Blood"
-          mkdir -p "Madness Blood"
-          unzip -o CXSrc.zip -d "Madness Blood"
+          rm -rf "gila"
+          mkdir -p "gila"
+          unzip -o CXSrc.zip -d "gila"
           echo "Extraction completed!"
 
-      - name: Configure Git
+- name: Configure Git
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-      - name: Upload Extracted Files in 20MB Batches
+- name: Upload Extracted Files in 20MB Batches
         run: |
           python3 << 'PYTHON'
           import os, sys, subprocess
 
-          folder = "Madness Blood"
+          folder = "gila"
           max_size = 20 * 1024 * 1024
-
-          files = []
-          for root, dirs, filenames in os.walk(folder):
-              dirs.sort()
-              for filename in sorted(filenames):
-                  files.append(os.path.join(root, filename))
-
-          batch, batch_size, batch_number = [], 0, 1
-
-          def commit_batch(batch, number):
-              if not batch: return
-              print(f"Committing batch {number}: {len(batch)} files")
-              subprocess.run(["git", "add", "--"] + batch, check=True, timeout=120)
-              if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
-                  subprocess.run(
-                      ["git", "commit", "-m", f"Upload extracted files - batch {number}"],
-                      check=True, timeout=120
-                  )
-
-          for path in files:
-              size = os.path.getsize(path)
-              if batch and batch_size + size > max_size:
-                  commit_batch(batch, batch_number)
-                  batch_number += 1
-                  batch, batch_size = [], 0
-              batch.append(path)
-              batch_size += size
-          commit_batch(batch, batch_number)
-
-          for attempt in range(5):
-              print(f"--- Push attempt {attempt + 1} ---")
-              try:
-                  result = subprocess.run(
-                      ["git", "push", "origin", "HEAD:main"],
-                      capture_output=True, text=True, timeout=300
-                  )
-              except subprocess.TimeoutExpired:
-                  print("Push timed out; will retry after rebase.")
-                  result = None
-
-              if result is not None and result.returncode == 0:
-                  print("All batches pushed successfully!")
-                  sys.exit(0)
-
-              if result is not None:
-                  print(f"Push failed: {result.stderr[:1500]}")
-
-              if attempt == 4:
-                  break
-
-              print("Fetching latest remote main and rebasing...")
-              subprocess.run(
-                  ["git", "fetch", "origin", "main"],
-                  check=True, timeout=120
-              )
-
-              rebase = subprocess.run(
-                  ["git", "rebase", "origin/main"],
-                  capture_output=True, text=True, timeout=120
-              )
-              if rebase.returncode != 0:
-                  print(f"Rebase failed: {rebase.stderr[:1000]}")
-                  subprocess.run(["git", "rebase", "--abort"], check=False)
-                  subprocess.run(["git", "reset", "--soft", "origin/main"], check=True, timeout=120)
-                  subprocess.run(["git", "add", "-A", "Madness Blood"], check=True, timeout=120)
-                  if subprocess.run(
-                      ["git", "diff", "--cached", "--quiet"]
-                  ).returncode != 0:
-                      subprocess.run(
-                          ["git", "commit", "-m", "Upload extracted files (retry after race)"],
-                          check=True, timeout=120
-                      )
-
-          print("ERROR: Push failed after 5 attempts")
-          sys.exit(1)
-          PYTHON
