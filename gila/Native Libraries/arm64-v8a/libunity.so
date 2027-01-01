@@ -1,0 +1,33 @@
+// ByteLab NativeCppBackend — STRUCTURED ELF & C++ RECONSTRUCTION REPORT
+// Library       : libunity.so
+// Archive Path  : lib/arm64-v8a/libunity.so
+// Format        : ELF64 (Little Endian), ET_DYN (Shared Object)
+// Architecture  : ARM64 (AArch64) (ABI: arm64-v8a)
+// Parse Mode    : Header + bounded fallback
+// Program Hdrs  : 10   Section Hdrs: 29
+// Debug Symbols : STRIPPED
+
+// --- Shared Library Dependencies (DT_NEEDED: 11) ---
+//   DT_NEEDED: libunity.so
+//   DT_NEEDED: libm.so
+//   DT_NEEDED: libdl.so
+//   DT_NEEDED: libc.so
+//   DT_NEEDED: libmain.so
+//   DT_NEEDED: libandroid.so
+//   DT_NEEDED: liblog.so
+//   DT_NEEDED: libz.so
+//   DT_NEEDED: libEGL.so
+//   DT_NEEDED: libmediandk.so
+//   DT_NEEDED: libvulkan.so
+
+// --- JNI Entrypoints (2) ---
+extern "C" /* JNI symbol stub */ void JNI_OnLoad();
+extern "C" /* JNI symbol stub */ void JNI_OnUnload();
+
+// --- Exported Symbols (4) ---
+//   EXP: JNI_OnLoad
+//   EXP: JNI_OnUnload
+//   EXP: _ZTH15gDeferredAction
+//   EXP: _ZBufferParams
+
+// --- Imported Symbols (0) ---

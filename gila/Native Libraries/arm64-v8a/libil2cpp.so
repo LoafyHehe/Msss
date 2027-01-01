@@ -1,0 +1,69 @@
+// ByteLab UnityBackend — IL2CPP (AOT native)
+// Library: lib/arm64-v8a/libil2cpp.so
+// Parser : Bounded Fallback
+// Arch   : ARM64 (AArch64) / ABI arm64-v8a (ELF64)
+// Debug  : Stripped
+// Needed : libm.so, libdl.so, libc.so, libgmw.so, libil2cpp.so
+
+// sym: _ZSt9terminatev
+// sym: _ZTVN10__cxxabiv117__class_type_infoE
+// sym: _ZTVNSt6__ndk113basic_fstreamIcNS_11char_traitsIcEEEE
+// sym: _ZTCNSt6__ndk113basic_fstreamIcNS_11char_traitsIcEEEE0_NS_13basic_istreamIcS2_EE
+// sym: _ZTTNSt6__ndk113basic_fstreamIcNS_11char_traitsIcEEEE
+// sym: _ZTISt12length_error
+// sym: _ZTCNSt6__ndk113basic_fstreamIcNS_11char_traitsIcEEEE0_NS_14basic_iostreamIcS2_EE
+// sym: _ZTCNSt6__ndk113basic_fstreamIcNS_11char_traitsIcEEEE16_NS_13basic_ostreamIcS2_EE
+// sym: _ZTSSt12length_error
+// sym: _ZTSSt11logic_error
+// sym: _ZTSSt9exception
+// sym: _ZTISt9exception
+// sym: _ZTISt11logic_error
+// sym: _ZdlPv
+// sym: _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKc
+// sym: _Znwm
+// sym: _ZNSt12length_errorD1Ev
+// sym: _ZNSt11logic_errorC2EPKc
+// sym: _ZTVSt12length_error
+// sym: _ZTVN10__cxxabiv120__si_class_type_infoE
+// sym: _ZNSt6__ndk18ios_base4initEPv
+// sym: _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEEC1Ev
+// sym: _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEElsEm
+// sym: _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEE5closeEv
+// sym: _ZNSt6__ndk18ios_base5clearEj
+// sym: _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEED1Ev
+// sym: _ZNSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED2Ev
+// sym: _ZNSt6__ndk19basic_iosIcNS_11char_traitsIcEEED2Ev
+// sym: _ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEE4openEPKcj
+// sym: _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE6sentryC1ERS3_
+// sym: _ZNKSt6__ndk18ios_base6getlocEv
+// sym: _ZNSt6__ndk15ctypeIcE2idE
+// sym: _ZNKSt6__ndk16locale9use_facetERNS0_2idE
+// sym: _ZNSt6__ndk16localeD1Ev
+// sym: _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEE6sentryD1Ev
+// sym: _ZNSt6__ndk18ios_base33__set_badbit_and_consider_rethrowEv
+// sym: _ZNSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED1Ev
+// sym: _ZNSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED0Ev
+// sym: _ZThn16_NSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED1Ev
+// sym: _ZThn16_NSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED0Ev
+// sym: _ZTv0_n24_NSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED1Ev
+// sym: _ZTv0_n24_NSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEED0Ev
+// sym: _ZNSt6__ndk113basic_istreamIcNS_11char_traitsIcEEED1Ev
+// sym: _ZNSt6__ndk113basic_istreamIcNS_11char_traitsIcEEED0Ev
+// sym: _ZTv0_n24_NSt6__ndk113basic_istreamIcNS_11char_traitsIcEEED1Ev
+// sym: _ZTv0_n24_NSt6__ndk113basic_istreamIcNS_11char_traitsIcEEED0Ev
+// sym: _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED1Ev
+// sym: _ZNSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED0Ev
+// sym: _ZTv0_n24_NSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED1Ev
+// sym: _ZTv0_n24_NSt6__ndk113basic_ostreamIcNS_11char_traitsIcEEED0Ev
+// sym: _ZNSt20bad_array_new_lengthC1Ev
+// sym: _ZTISt20bad_array_new_length
+// sym: _ZNSt20bad_array_new_lengthD1Ev
+// sym: _ZTSSt20bad_array_new_length
+// sym: _ZTSSt9bad_alloc
+// sym: _ZTISt9bad_alloc
+// sym: _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm
+// sym: _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEm
+// sym: _ZNSt6__ndk112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEmc
+// sym: _ZNSt6__ndk1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_
+
+// Note: IL2CPP compiles C# IL into native code; original C# method bodies are unavailable.
